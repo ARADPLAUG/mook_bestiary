@@ -1,0 +1,308 @@
+[
+[
+"m9tegqpr56c.44093",
+[
+"ST 4 · CO 7 · PR 6 · IN 3 · AR 0 · CH 3 · HT 12",
+"HP 3 · Speed 3.25 · Move 8 · Dodge 6 · Vision 12 · SM −1",
+"Butt 7: 1d−5 cr · DR 0",
+"Traits: Cowardice (6)"
+]
+],
+[
+".49648",
+[
+"ST 3 · CO 5 · PR 7 · IN 3 · AR 0 · CH 2 · HT 10",
+"HP 3 · Speed 3.00 · Move 12 · Dodge 6 · Vision 12 · SM −3",
+"Butt 5: 1d−5 cr · DR 0",
+"Traits: Cowardice (12)"
+]
+],
+[
+".49985",
+[
+"ST 4 · CO 6 · PR 6 · IN 3 · AR 0 · CH 3 · HT 12",
+"HP 3 · Speed 3.00 · Move 8 · Dodge 6 · Vision 12 · SM −2",
+"Butt 6: 1d−5 cr · DR 0",
+"Traits: Cowardice (9)"
+]
+],
+[
+".103369",
+[
+"ST 3 · CO 6 · PR 6 · IN 2 · AR 0 · CH 2 · HT 11",
+"HP 3 · Speed 3.00 · Move 8 · Dodge 6 · Vision 14 · SM −2",
+"Wing buffet 6: 1d−5 cr · DR 0",
+"Traits: Cowardice (6)"
+]
+],
+[
+".45406",
+[
+"ST 5 · CO 6 · PR 6 · IN 3 · AR 0 · CH 3 · HT 12",
+"HP 5 · Speed 3.00 · Move 6 · Dodge 6 · Vision 11 · SM 0",
+"Kick 6: 1d−4 cr · DR 0",
+"Traits: Cowardice (9)"
+]
+],
+[
+".45709",
+[
+"ST 5 · CO 6 · PR 6 · IN 3 · AR 0 · CH 3 · HT 12",
+"HP 3 · Speed 3.00 · Move 10 · Dodge 6 · Vision 11 · SM −1",
+"Kick 6: 1d−4 cr · DR 0",
+"Traits: Cowardice (6)"
+]
+],
+[
+".104077",
+[
+"ST 6 · CO 7 · PR 6 · IN 1 · AR 0 · CH 1 · HT 12",
+"HP 7 · Speed 3.25 · Move 5 · Dodge 6 · Vision 11 · SM −3",
+"Tail lash 8: 1d−4 cr · DR 1 (spiny scales)",
+"Traits: Cowardice (6)"
+]
+],
+[
+".104436",
+[
+"ST 8 · CO 7 · PR 6 · IN 1 · AR 0 · CH 1 · HT 13",
+"HP 9 · Speed 3.25 · Move 5 · Dodge 6 · Vision 11 · SM −2",
+"Tail lash 8: 1d−3 cr · DR 1 (spiny scales)",
+"Traits: Cowardice (6)"
+]
+],
+[
+".34080",
+[
+"ST 8 · CO 11 · PR 6 · IN 3 · AR 0 · CH 3 · HT 12",
+"HP 8 · Speed 4.25 · Move 8 · Dodge 7 · Vision 11 · SM +1",
+"Kick 11: 1d−2 cr · DR 0",
+"Traits: Cowardice (9)"
+]
+],
+[
+".45982",
+[
+"ST 9 · CO 9 · PR 6 · IN 3 · AR 0 · CH 3 · HT 12",
+"HP 8 · Speed 3.75 · Move 10 · Dodge 6 · Vision 11 · SM 0",
+"Kick 9: 1d−1 cr · DR 0",
+"Traits: Cowardice (9)"
+]
+],
+[
+".46323",
+[
+"ST 9 · CO 9 · PR 7 · IN 3 · AR 0 · CH 3 · HT 12",
+"HP 8 · Speed 4.00 · Move 10 · Dodge 7 · Vision 12 · SM 0",
+"Butt 9: 1d−2 cr · DR 0",
+"Traits: Cowardice (9)"
+]
+],
+[
+".46623",
+[
+"ST 8 · CO 12 · PR 8 · IN 3 · AR 0 · CH 3 · HT 11",
+"HP 8 · Speed 5.00 · Move 14 · Dodge 8 · Vision 13 · SM 0",
+"Butt 12: 1d−3 cr · DR 0",
+"Traits: Cowardice (6)"
+]
+],
+[
+".104696",
+[
+"ST 4 · CO 9 · PR 7 · IN 2 · AR 0 · CH 3 · HT 12",
+"HP 4 · Speed 4.00 · Move 16 · Dodge 7 · Vision 14 · SM −1",
+"Kick 10: 1d−3 cut · DR 0",
+"Traits: Cowardice (9)"
+]
+],
+[
+".35326",
+[
+"ST 5 · CO 12 · PR 8 · IN 3 · AR 0 · CH 3 · HT 11",
+"HP 6 · Speed 5.00 · Move 14 · Dodge 8 · Vision 13 · SM 0",
+"Horns 12: 1d−4 imp · DR 0",
+"Traits: Cowardice (6)"
+]
+],
+[
+".36097",
+[
+"ST 5 · CO 11 · PR 9 · IN 4 · AR 2 · CH 4 · HT 13",
+"HP 7 · Speed 5.00 · Move 9 · Dodge 9 · Vision 13 · SM −1",
+"Bite 13: 1d−3 cut · DR 1",
+"Traits: Combat Reflexes, Cowardice (12)"
+]
+],
+[
+".97642",
+[
+"ST 4 · CO 11 · PR 9 · IN 4 · AR 2 · CH 1 · HT 13",
+"HP 5 · Speed 5.00 · Move 6 · Dodge 9 · Vision 11 · SM −2",
+"Bite 13: 1d−5 cut · DR 2 (hide)",
+"Traits: Combat Reflexes, Flexibility (+3 to break free), High Pain Threshold. No Cowardice."
+]
+],
+[
+".98665",
+[
+"ST 9 · CO 11 · PR 8 · IN 3 · AR 0 · CH 3 · HT 12",
+"HP 8 · Speed 4.75 · Move 12 · Dodge 7 · Vision 13 · SM 0",
+"Horns 11: 1d−2 imp · DR 1",
+"Traits: Cowardice (9)"
+]
+],
+[
+".99668",
+[
+"ST 10 · CO 9 · PR 6 · IN 3 · AR 0 · CH 3 · HT 12",
+"HP 12 · Speed 3.75 · Move 10 · Dodge 6 · Vision 11 · SM 0",
+"Kick 9: 1d−1 cr · DR 0",
+"Traits: Cowardice (6)"
+]
+],
+[
+".36794",
+[
+"ST 10 · CO 11 · PR 7 · IN 2 · AR 0 · CH 3 · HT 12",
+"HP 11 · Speed 4.50 · Move 16 · Dodge 7 · Vision 14 · SM +1",
+"Kick 12: 1d cut · DR 0",
+"Traits: Cowardice (9)"
+]
+],
+[
+".46953",
+[
+"ST 10 · CO 11 · PR 9 · IN 4 · AR 2 · CH 4 · HT 13",
+"HP 10 · Speed 5.00 · Move 9 · Dodge 9 · Vision 13 · SM −1",
+"Bite 13: 1d−1 cut · DR 1",
+"Traits: Combat Reflexes, Cowardice (12)"
+]
+],
+[
+".89526",
+[
+"ST 7 · CO 11 · PR 9 · IN 4 · AR 2 · CH 1 · HT 13",
+"HP 9 · Speed 5.00 · Move 6 · Dodge 9 · Vision 11 · SM −2",
+"Bite 13: 1d−3 cut · DR 2 (hide)",
+"Traits: Combat Reflexes, Flexibility, High Pain Threshold. No Cowardice."
+]
+],
+[
+".93607",
+[
+"ST 7 · CO 9 · PR 7 · IN 2 · AR 0 · CH 2 · HT 12",
+"HP 9 · Speed 4.00 · Move 5 · Dodge 7 · Vision 11 · SM −3",
+"Bite 10: 1d−3 cut · DR 1 (scales)",
+"Traits: Cowardice (12)"
+]
+],
+[
+".93954",
+[
+"ST 4 · CO 13 · PR 9 · IN 4 · AR 2 · CH 4 · HT 12",
+"HP 5 · Speed 5.50 · Move 11 · Dodge 9 · Vision 13 · SM −1",
+"Bite 14: 1d−5 cut · DR 0",
+"Traits: Combat Reflexes, Cowardice (12)"
+]
+],
+[
+".94642",
+[
+"ST 4 · CO 13 · PR 10 · IN 4 · AR 2 · CH 5 · HT 13",
+"HP 6 · Speed 5.75 · Move 11 · Dodge 9 · Vision 13 · SM −1",
+"Bite 14: 1d−5 cut · DR 1",
+"Traits: Combat Reflexes, Cowardice (15)"
+]
+],
+[
+".38838",
+[
+"ST 22 · CO 11 · PR 7 · IN 2 · AR 0 · CH 3 · HT 12",
+"HP 22 · Speed 4.50 · Move 16 · Dodge 7 · Vision 14 · SM +1",
+"Kick 12: 2d+2 cut · DR 0",
+"Traits: Cowardice (9)"
+]
+],
+[
+".47720",
+[
+"ST 29 · CO 9 · PR 6 · IN 3 · AR 0 · CH 3 · HT 13",
+"HP 28 · Speed 3.75 · Move 10 · Dodge 6 · Vision 11 · SM +2",
+"Bite/trample 9: 3d+1 cr · DR 0",
+"Traits: No Cowardice."
+]
+],
+[
+".48007",
+[
+"ST 15 · CO 11 · PR 8 · IN 3 · AR 0 · CH 3 · HT 12",
+"HP 16 · Speed 4.75 · Move 12 · Dodge 7 · Vision 13 · SM 0",
+"Horns 11: 1d+1 imp · DR 1",
+"Traits: Cowardice (9)"
+]
+],
+[
+".95794",
+[
+"ST 9 · CO 14 · PR 11 · IN 4 · AR 0 · CH 3 · HT 11",
+"HP 7 · Speed 6.25 · Move 20 · Dodge 10 · Vision 14 · SM 0",
+"Claws/bite 16: 1d−2 cut · DR 0",
+"Traits: Combat Reflexes, Cowardice (12)"
+]
+],
+[
+".95129",
+[
+"ST 9 · CO 14 · PR 10 · IN 3 · AR 0 · CH 2 · HT 12",
+"HP 10 · Speed 6.00 · Move 11 · Dodge 10 · Vision 14 · SM −1",
+"Claws/bite 16: 1d−2 cut · DR 0",
+"Traits: Combat Reflexes, Cowardice (15)"
+]
+],
+[
+".95490",
+[
+"ST 9 · CO 13 · PR 9 · IN 4 · AR 2 · CH 4 · HT 12",
+"HP 10 · Speed 5.50 · Move 11 · Dodge 9 · Vision 13 · SM −1",
+"Bite 14: 1d−2 cut · DR 0",
+"Traits: Combat Reflexes, Cowardice (12)"
+]
+],
+[
+".39255",
+[
+"ST 7 · CO 8 · PR 6 · IN 2 · AR 0 · CH 1 · HT 13",
+"HP 9 · Speed 3.50 · Move 4 · Dodge 6 · Vision 10 · SM −2",
+"Quill rush 8: 1d imp · DR 0",
+"Traits: Cowardice (12)"
+]
+],
+[
+".37774",
+[
+"ST 11 · CO 14 · PR 11 · IN 4 · AR 0 · CH 2 · HT 13",
+"HP 11 · Speed 6.25 · Move 11 · Dodge 10 · Vision 14 · SM 0",
+"Claws/bite 16: 1d cut · DR 1",
+"Traits: Combat Reflexes, Cowardice (15)"
+]
+],
+[
+".38186",
+[
+"ST 14 · CO 14 · PR 11 · IN 4 · AR 0 · CH 2 · HT 13",
+"HP 14 · Speed 6.25 · Move 11 · Dodge 10 · Vision 14 · SM 0",
+"Claws/bite 16: 1d+1 cut · DR 1",
+"Traits: Combat Reflexes, Cowardice (15)"
+]
+],
+[
+".38480",
+[
+"ST 19 · CO 13 · PR 10 · IN 4 · AR 0 · CH 4 · HT 13",
+"HP 20 · Speed 5.75 · Move 11 · Dodge 9 · Vision 13 · SM +1",
+"Claws/bite 15: 2d+1 cut · DR 1",
+"Traits: Combat Reflexes. No Cowardice."
+]
+]
+]

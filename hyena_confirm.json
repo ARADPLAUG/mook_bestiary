@@ -1,0 +1,79 @@
+[
+ {
+  "name": "Striped hyena (yearling)",
+  "tier": "Apex",
+  "u": {
+   "HP": 7
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 5,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 7,
+  "dmg": [
+   1,
+   -2,
+   "cut"
+  ],
+  "p": 0.478,
+  "death": 0.13,
+  "stall": 0.0,
+  "solo": 0.038,
+  "firm": 0.807
+ },
+ {
+  "name": "Striped hyena",
+  "tier": "Boss",
+  "u": {
+   "HP": 9,
+   "SST": 7
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 10,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 9,
+  "dmg": [
+   1,
+   -2,
+   "cut"
+  ],
+  "p": 0.397,
+  "death": 0.28,
+  "stall": 0.001,
+  "solo": 0.007,
+  "firm": 0.895
+ },
+ {
+  "name": "Striped hyena",
+  "tier": "Boss",
+  "u": {
+   "HP": 9,
+   "LST": 9
+  },
+  "ST": 8,
+  "SST": 8,
+  "LST": 9,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 9,
+  "dmg": [
+   1,
+   -2,
+   "cut"
+  ],
+  "p": 0.833,
+  "death": 0.15,
+  "stall": 0.0,
+  "solo": 0.038,
+  "firm": 0.986
+ }
+]

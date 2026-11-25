@@ -1,0 +1,83 @@
+{
+ "Caracal": {
+  "win": 0.0,
+  "death": 0.023,
+  "down": 0.818,
+  "inj": 6.908,
+  "fled": 0.0,
+  "rounds": 2.537,
+  "surprised": 0.998
+ },
+ "Cheetah": {
+  "win": 0.004,
+  "death": 0.038,
+  "down": 0.82,
+  "inj": 7.16,
+  "fled": 0.004,
+  "rounds": 2.191,
+  "surprised": 0.977
+ },
+ "Camel bull (in rut)": {
+  "win": 0.001,
+  "death": 0.327,
+  "down": 0.915,
+  "inj": 11.158,
+  "fled": 0.001,
+  "rounds": 3.415,
+  "surprised": 0.0
+ },
+ "Jackal (big male)": {
+  "win": 0.003,
+  "death": 0.084,
+  "down": 0.865,
+  "inj": 7.829,
+  "fled": 0.002,
+  "rounds": 1.75,
+  "surprised": 0.964
+ },
+ "Desert wolf (young)": {
+  "win": 0.006,
+  "death": 0.038,
+  "down": 0.809,
+  "inj": 7.111,
+  "fled": 0.002,
+  "rounds": 2.303,
+  "surprised": 0.898
+ },
+ "Jackal (young)": {
+  "win": 0.005,
+  "death": 0.041,
+  "down": 0.814,
+  "inj": 7.292,
+  "fled": 0.005,
+  "rounds": 2.266,
+  "surprised": 0.905
+ },
+ "Oryx (yearling)": {
+  "win": 0.014,
+  "death": 0.234,
+  "down": 0.892,
+  "inj": 9.099,
+  "fled": 0.014,
+  "rounds": 3.041,
+  "surprised": 0.0
+ },
+ "Striped hyena": {
+  "win": 0.007,
+  "death": 0.067,
+  "down": 0.828,
+  "inj": 7.581,
+  "fled": 0.001,
+  "rounds": 3.248,
+  "surprised": 0.0
+ },
+ "Oryx bull": {
+  "win": 0.011,
+  "death": 0.38,
+  "down": 0.897,
+  "inj": 11.151,
+  "fled": 0.011,
+  "rounds": 2.383,
+  "surprised": 0.0
+ }
+}

@@ -1,0 +1,482 @@
+[
+ {
+  "name": "Striped hyena",
+  "tier": "Boss",
+  "knobs": {
+   "k": -1,
+   "dL": 1,
+   "dS": 0,
+   "hpx": 1,
+   "dCO": 0
+  },
+  "ST": 8,
+  "SST": 8,
+  "LST": 10,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 7,
+  "dmg": [
+   1,
+   -2,
+   "cut"
+  ],
+  "p": 0.403,
+  "surprise": 0.0,
+  "death": 0.27,
+  "stall": 0.0,
+  "estimate": false,
+  "adapted": "",
+  "scan": {
+   "-1/0": 0.84,
+   "0/0": 0.32
+  },
+  "solo": 0.008,
+  "firm": 0.91
+ },
+ {
+  "name": "Honey badger",
+  "tier": "Boss",
+  "knobs": {
+   "k": 0,
+   "dL": 0,
+   "dS": 0,
+   "hpx": 1,
+   "dCO": 0
+  },
+  "ST": 6,
+  "SST": 6,
+  "LST": 7,
+  "HT": 14,
+  "ATH": 12,
+  "FORT": 14,
+  "FP": 12,
+  "HP": 10,
+  "dmg": [
+   1,
+   -4,
+   "cut"
+  ],
+  "p": 0.334,
+  "surprise": 0.0,
+  "death": 0.06,
+  "stall": 0.0,
+  "estimate": true,
+  "adapted": "",
+  "scan": {
+   "-1/0": 0.78,
+   "0/0": 0.37
+  },
+  "solo": 0.012,
+  "firm": 0.848
+ },
+ {
+  "name": "Cheetah",
+  "tier": "Boss",
+  "knobs": {
+   "k": 0,
+   "dL": 0,
+   "dS": -1,
+   "hpx": -1,
+   "dCO": 0
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 8,
+  "HT": 9,
+  "ATH": 12,
+  "FORT": 9,
+  "FP": 12,
+  "HP": 4,
+  "dmg": [
+   1,
+   -3,
+   "cut"
+  ],
+  "p": 0.593,
+  "surprise": 0.89,
+  "death": 0.17,
+  "stall": 0.0,
+  "estimate": true,
+  "adapted": "",
+  "scan": {
+   "-1/0": 0.64,
+   "0/0": 0.56
+  },
+  "head": 0.91,
+  "solo": 0.055,
+  "firm": 0.786
+ },
+ {
+  "name": "Feral donkey (yearling)",
+  "tier": "Elite",
+  "knobs": {
+   "k": -1,
+   "dL": 0,
+   "dS": -1,
+   "hpx": 2,
+   "dCO": 0
+  },
+  "ST": 8,
+  "SST": 8,
+  "LST": 10,
+  "HT": 13,
+  "ATH": 12,
+  "FORT": 13,
+  "FP": 12,
+  "HP": 12,
+  "dmg": [
+   1,
+   -2,
+   "cr"
+  ],
+  "p": 0.468,
+  "surprise": 0.0,
+  "death": 0.01,
+  "stall": 0.001,
+  "estimate": true,
+  "adapted": "",
+  "scan": {
+   "-1/0": 0.32,
+   "0/0": 0.4
+  },
+  "solo": 0.145,
+  "firm": 0.645
+ },
+ {
+  "name": "Feral donkey foal",
+  "tier": "Standard",
+  "knobs": {
+   "k": 0,
+   "dL": 0,
+   "dS": -1,
+   "hpx": 0,
+   "dCO": 0
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 7,
+  "HT": 12,
+  "ATH": 11,
+  "FORT": 12,
+  "FP": 8,
+  "HP": 3,
+  "dmg": [
+   1,
+   -2,
+   "cr"
+  ],
+  "p": 0.573,
+  "surprise": 0.0,
+  "death": 0.0,
+  "stall": 0.0,
+  "estimate": true,
+  "adapted": "",
+  "scan": {
+   "-1/0": 0.58,
+   "0/0": 0.56,
+   "1/0": 0.41
+  },
+  "solo": 0.565,
+  "firm": 0.566
+ },
+ {
+  "name": "Oryx calf",
+  "tier": "Standard",
+  "knobs": {
+   "k": 0,
+   "dL": 1,
+   "dS": 0,
+   "hpx": 0,
+   "dCO": 0
+  },
+  "ST": 6,
+  "SST": 6,
+  "LST": 7,
+  "HT": 11,
+  "ATH": 12,
+  "FORT": 11,
+  "FP": 8,
+  "HP": 3,
+  "dmg": [
+   1,
+   -4,
+   "cr"
+  ],
+  "p": 0.563,
+  "surprise": 0.0,
+  "death": 0.0,
+  "stall": 0.0,
+  "estimate": true,
+  "adapted": "TA",
+  "scan": {
+   "-1/0": 0.61,
+   "0/0": 0.58,
+   "1/0": 0.34
+  },
+  "solo": 0.55,
+  "firm": 0.866
+ },
+ {
+  "name": "Goat kid (weaned, strayed)",
+  "tier": "Weak",
+  "knobs": {
+   "k": -1,
+   "dL": 0,
+   "dS": 0,
+   "hpx": 1,
+   "dCO": 0
+  },
+  "ST": 5,
+  "SST": 5,
+  "LST": 6,
+  "HT": 12,
+  "ATH": 11,
+  "FORT": 12,
+  "FP": 8,
+  "HP": 6,
+  "dmg": [
+   1,
+   -4,
+   "cr"
+  ],
+  "p": 0.457,
+  "surprise": 0.0,
+  "death": 0.0,
+  "stall": 0.024,
+  "estimate": false,
+  "adapted": "",
+  "scan": {
+   "-3/0": 0.71,
+   "-2/0": 0.64,
+   "-1/0": 0.54,
+   "0/0": 0.48,
+   "1/0": 0.31
+  },
+  "solo": 0.807,
+  "firm": 0.2
+ },
+ {
+  "name": "Oryx calf (newborn)",
+  "tier": "Weak",
+  "knobs": {
+   "k": 0,
+   "dL": 0,
+   "dS": -1,
+   "hpx": 0,
+   "dCO": 0
+  },
+  "ST": 2,
+  "SST": 2,
+  "LST": 3,
+  "HT": 9,
+  "ATH": 8,
+  "FORT": 9,
+  "FP": 4,
+  "HP": 3,
+  "dmg": [
+   1,
+   -6,
+   "cr"
+  ],
+  "p": 0.16,
+  "surprise": 0.0,
+  "death": 0.0,
+  "stall": 0.134,
+  "estimate": true,
+  "adapted": "TA",
+  "scan": {
+   "-1/0": 0.14,
+   "0/0": 0.11,
+   "1/0": 0.08,
+   "2/0": 0.04
+  },
+  "solo": 0.447,
+  "firm": 0.927
+ },
+ {
+  "name": "Lamb (weaned, strayed)",
+  "tier": "Weak",
+  "knobs": {
+   "k": 0,
+   "dL": 1,
+   "dS": 0,
+   "hpx": -1,
+   "dCO": 0
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 8,
+  "HT": 11,
+  "ATH": 10,
+  "FORT": 11,
+  "FP": 8,
+  "HP": 7,
+  "dmg": [
+   1,
+   -3,
+   "cr"
+  ],
+  "p": 0.497,
+  "surprise": 0.0,
+  "death": 0.0,
+  "stall": 0.009,
+  "estimate": true,
+  "adapted": "",
+  "scan": {
+   "-3/0": 0.8,
+   "-2/0": 0.67,
+   "-1/0": 0.64,
+   "0/0": 0.56,
+   "1/0": 0.48
+  },
+  "solo": 0.848,
+  "firm": 0.205
+ },
+ {
+  "name": "Feral dog",
+  "tier": "Elite",
+  "knobs": {
+   "k": 0,
+   "dL": 0,
+   "dS": 0,
+   "hpx": 0,
+   "dCO": -1
+  },
+  "ST": 4,
+  "SST": 4,
+  "LST": 4,
+  "HT": 11,
+  "ATH": 13,
+  "FORT": 11,
+  "FP": 13,
+  "HP": 5,
+  "dmg": [
+   1,
+   -5,
+   "cut"
+  ],
+  "CO": 10,
+  "speed": 4.5,
+  "dodge": 7,
+  "skill": 11,
+  "p": 0.489,
+  "surprise": 0.0,
+  "death": 0.0,
+  "stall": 0.0,
+  "estimate": true,
+  "adapted": "",
+  "scan": {
+   "-1/-1": 0.45,
+   "0/-1": 0.44,
+   "1/-1": 0.4,
+   "2/-1": 0.39,
+   "-1/0": 0.48,
+   "0/0": 0.41,
+   "1/0": 0.38,
+   "2/0": 0.38,
+   "-1/1": 0.36,
+   "0/1": 0.36,
+   "1/1": 0.3,
+   "2/1": 0.29
+  },
+  "solo": 0.158,
+  "firm": 0.816
+ },
+ {
+  "name": "Donkey foal (weeks old)",
+  "tier": "Weak",
+  "knobs": {
+   "k": 0,
+   "dL": 0,
+   "dS": 0,
+   "hpx": 0,
+   "dCO": 0
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 5,
+  "HT": 11,
+  "ATH": 10,
+  "FORT": 11,
+  "FP": 8,
+  "HP": 5,
+  "dmg": [
+   1,
+   -3,
+   "cr"
+  ],
+  "p": 0.527,
+  "surprise": 0.0,
+  "death": 0.0,
+  "stall": 0.002,
+  "estimate": true,
+  "adapted": "",
+  "scan": {
+   "-3/0": 0.9,
+   "-2/0": 0.68,
+   "-1/0": 0.68,
+   "0/0": 0.53,
+   "1/0": 0.59
+  },
+  "solo": 0.85,
+  "firm": 0.199
+ },
+ {
+  "name": "Ram (herder's, fat-tailed)",
+  "tier": "Elite",
+  "knobs": {
+   "k": 0,
+   "dL": 0,
+   "dS": -1,
+   "hpx": 0,
+   "dCO": -1
+  },
+  "ST": 9,
+  "SST": 9,
+  "LST": 10,
+  "HT": 12,
+  "ATH": 11,
+  "FORT": 12,
+  "FP": 11,
+  "HP": 10,
+  "dmg": [
+   1,
+   -1,
+   "cr"
+  ],
+  "CO": 7,
+  "speed": 3.25,
+  "dodge": 6,
+  "skill": 8,
+  "p": 0.381,
+  "surprise": 0.0,
+  "death": 0.02,
+  "stall": 0.001,
+  "estimate": true,
+  "adapted": "",
+  "scan": {
+   "-3/-1": 0.94,
+   "-2/-1": 0.94,
+   "-1/-1": 0.86,
+   "0/-1": 0.4,
+   "1/-1": 0.21,
+   "2/-1": 0.12,
+   "-3/0": 0.86,
+   "-2/0": 0.9,
+   "-1/0": 0.83,
+   "0/0": 0.32,
+   "1/0": 0.19,
+   "2/0": 0.12,
+   "-3/1": 0.76,
+   "-2/1": 0.82,
+   "-1/1": 0.69,
+   "0/1": 0.22,
+   "1/1": 0.12,
+   "2/1": 0.08
+  },
+  "solo": 0.17,
+  "firm": 0.598
+ }
+]

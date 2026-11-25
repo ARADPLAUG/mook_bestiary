@@ -1,0 +1,242 @@
+[
+ [
+  [
+   "Diadem snake"
+  ],
+  false,
+  {
+   "win": 0.347,
+   "death": 0.0,
+   "down": 0.058,
+   "inj": 4.613,
+   "fled": 0.317,
+   "rounds": 12.965,
+   "surprised": 0.0
+  }
+ ],
+ [
+  [
+   "Addax calf (newborn)",
+   "Addax calf (newborn)"
+  ],
+  false,
+  {
+   "win": 0.7,
+   "death": 0.0,
+   "down": 0.197,
+   "inj": 2.385,
+   "fled": 0.604,
+   "rounds": 31.062,
+   "surprised": 0.0
+  }
+ ],
+ [
+  [
+   "Addax calf (newborn)",
+   "Addax calf (newborn)",
+   "Addax calf (newborn)"
+  ],
+  false,
+  {
+   "win": 0.43,
+   "death": 0.0,
+   "down": 0.307,
+   "inj": 3.767,
+   "fled": 0.458,
+   "rounds": 34.855,
+   "surprised": 0.0
+  }
+ ],
+ [
+  [
+   "Dorcas fawn",
+   "Dorcas fawn"
+  ],
+  false,
+  {
+   "win": 0.458,
+   "death": 0.0,
+   "down": 0.278,
+   "inj": 3.708,
+   "fled": 0.423,
+   "rounds": 39.41,
+   "surprised": 0.0
+  }
+ ],
+ [
+  [
+   "Dorcas fawn",
+   "Dorcas fawn"
+  ],
+  true,
+  {
+   "win": 0.23,
+   "death": 0.0,
+   "down": 0.392,
+   "inj": 4.44,
+   "fled": 0.224,
+   "rounds": 22.54,
+   "surprised": 0.568
+  }
+ ],
+ [
+  [
+   "Addax calf (newborn)",
+   "Dorcas fawn"
+  ],
+  false,
+  {
+   "win": 0.583,
+   "death": 0.0,
+   "down": 0.212,
+   "inj": 3.032,
+   "fled": 0.522,
+   "rounds": 36.352,
+   "surprised": 0.0
+  }
+ ],
+ [
+  [
+   "Addax calf (newborn)",
+   "Dorcas fawn"
+  ],
+  true,
+  {
+   "win": 0.607,
+   "death": 0.0,
+   "down": 0.225,
+   "inj": 2.967,
+   "fled": 0.569,
+   "rounds": 36.573,
+   "surprised": 0.0
+  }
+ ],
+ [
+  [
+   "Arabian bustard",
+   "Addax calf (newborn)"
+  ],
+  false,
+  {
+   "win": 0.543,
+   "death": 0.0,
+   "down": 0.24,
+   "inj": 3.43,
+   "fled": 0.512,
+   "rounds": 38.282,
+   "surprised": 0.0
+  }
+ ],
+ [
+  [
+   "Arabian bustard",
+   "Addax calf (newborn)"
+  ],
+  true,
+  {
+   "win": 0.498,
+   "death": 0.0,
+   "down": 0.25,
+   "inj": 3.46,
+   "fled": 0.472,
+   "rounds": 36.928,
+   "surprised": 0.0
+  }
+ ],
+ [
+  [
+   "Cape hare",
+   "Dorcas fawn"
+  ],
+  false,
+  {
+   "win": 0.463,
+   "death": 0.0,
+   "down": 0.252,
+   "inj": 3.51,
+   "fled": 0.388,
+   "rounds": 45.058,
+   "surprised": 0.0
+  }
+ ],
+ [
+  [
+   "Cape hare",
+   "Dorcas fawn"
+  ],
+  true,
+  {
+   "win": 0.193,
+   "death": 0.0,
+   "down": 0.407,
+   "inj": 4.515,
+   "fled": 0.165,
+   "rounds": 24.775,
+   "surprised": 0.618
+  }
+ ],
+ [
+  [
+   "Spurred tortoise (young)",
+   "Diadem snake"
+  ],
+  false,
+  {
+   "win": 0.108,
+   "death": 0.0,
+   "down": 0.233,
+   "inj": 5.447,
+   "fled": 0.111,
+   "rounds": 22.552,
+   "surprised": 0.0
+  }
+ ],
+ [
+  [
+   "Cape hare",
+   "Cape hare"
+  ],
+  false,
+  {
+   "win": 0.478,
+   "death": 0.0,
+   "down": 0.292,
+   "inj": 3.062,
+   "fled": 0.314,
+   "rounds": 49.432,
+   "surprised": 0.0
+  }
+ ],
+ [
+  [
+   "Cape hare",
+   "Cape hare"
+  ],
+  true,
+  {
+   "win": 0.275,
+   "death": 0.0,
+   "down": 0.328,
+   "inj": 4.255,
+   "fled": 0.158,
+   "rounds": 32.583,
+   "surprised": 0.568
+  }
+ ],
+ [
+  [
+   "Arabian bustard",
+   "Arabian bustard"
+  ],
+  false,
+  {
+   "win": 0.338,
+   "death": 0.0,
+   "down": 0.263,
+   "inj": 4.128,
+   "fled": 0.347,
+   "rounds": 37.882,
+   "surprised": 0.0
+  }
+ ]
+]

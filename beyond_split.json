@@ -1,0 +1,147 @@
+[
+ {
+  "name": "Crested porcupine",
+  "k": 8,
+  "p": 0.258,
+  "surprise": 0.0,
+  "death": 0.66
+ },
+ {
+  "name": "Desert leopard (young)",
+  "k": 4,
+  "p": 0.003,
+  "surprise": 0.98,
+  "death": 0.63,
+  "head": 0.295
+ },
+ {
+  "name": "Desert leopard (young)",
+  "k": 8,
+  "p": 0.057,
+  "surprise": 0.97,
+  "death": 0.84,
+  "head": 0.695
+ },
+ {
+  "name": "Desert leopard (young)",
+  "k": 12,
+  "p": 0.367,
+  "surprise": 0.97,
+  "death": 0.87
+ },
+ {
+  "name": "Desert leopard (young)",
+  "k": 16,
+  "p": 0.74,
+  "surprise": 0.97,
+  "death": 0.87
+ },
+ {
+  "name": "Desert leopard (young)",
+  "k": 20,
+  "p": 0.927,
+  "surprise": 0.93,
+  "death": 0.84
+ },
+ {
+  "name": "Crested porcupine",
+  "k": 16,
+  "p": 0.36,
+  "surprise": 0.0,
+  "death": 0.76
+ },
+ {
+  "name": "Desert leopard (young)",
+  "k": 1,
+  "solo": 0.0
+ },
+ {
+  "name": "Desert leopard (young)",
+  "k": 24,
+  "p": 0.987,
+  "surprise": 0.95,
+  "death": 0.8
+ },
+ {
+  "name": "Desert leopard",
+  "k": 12,
+  "p": 0.067,
+  "surprise": 1.0,
+  "death": 0.98
+ },
+ {
+  "name": "Desert leopard",
+  "k": 8,
+  "p": 0.007,
+  "surprise": 1.0,
+  "death": 0.92,
+  "head": 0.255
+ },
+ {
+  "name": "Desert leopard",
+  "k": 16,
+  "p": 0.27,
+  "surprise": 1.0,
+  "death": 0.99
+ },
+ {
+  "name": "Desert leopard",
+  "k": 20,
+  "p": 0.463,
+  "surprise": 0.99,
+  "death": 0.98
+ },
+ {
+  "name": "Desert leopard",
+  "k": 1,
+  "solo": 0.003
+ },
+ {
+  "name": "Desert leopard",
+  "k": 24,
+  "p": 0.653,
+  "surprise": 0.99,
+  "death": 0.99
+ },
+ {
+  "name": "Erg lioness",
+  "k": 12,
+  "p": 0.047,
+  "surprise": 0.96,
+  "death": 1.0
+ },
+ {
+  "name": "Erg lioness",
+  "k": 8,
+  "p": 0.007,
+  "surprise": 0.98,
+  "death": 1.0,
+  "head": 0.365
+ },
+ {
+  "name": "Erg lioness",
+  "k": 16,
+  "p": 0.347,
+  "surprise": 0.97,
+  "death": 1.0
+ },
+ {
+  "name": "Erg lioness",
+  "k": 20,
+  "p": 0.683,
+  "surprise": 0.97,
+  "death": 1.0
+ },
+ {
+  "name": "Erg lioness",
+  "k": 1,
+  "solo": 0.0
+ },
+ {
+  "name": "Erg lioness",
+  "k": 24,
+  "p": 0.923,
+  "surprise": 0.95,
+  "death": 1.0
+ }
+]

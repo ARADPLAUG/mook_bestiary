@@ -1,0 +1,118 @@
+[
+ {
+  "name": "Nubian ibex (yearling)",
+  "tier": "Elite",
+  "knobs": {
+   "k": 1,
+   "dL": 0,
+   "dS": -1,
+   "hpx": 1,
+   "dCO": 0
+  },
+  "ST": 9,
+  "SST": 9,
+  "LST": 9,
+  "HT": 12,
+  "ATH": 12,
+  "FORT": 12,
+  "FP": 12,
+  "HP": 10,
+  "dmg": [
+   1,
+   -2,
+   "cr"
+  ],
+  "p": 0.567,
+  "surprise": 0.0,
+  "death": 0.01,
+  "stall": 0.0,
+  "estimate": true,
+  "adapted": "",
+  "scan": {
+   "-1/0": 0.8,
+   "0/0": 0.6,
+   "1/0": 0.55,
+   "2/0": 0.15
+  },
+  "solo": 0.2,
+  "firm": 0.731
+ },
+ {
+  "name": "Feral donkey (yearling)",
+  "tier": "Elite",
+  "knobs": {
+   "k": 0,
+   "dL": 0,
+   "dS": 0,
+   "hpx": -1,
+   "dCO": 0
+  },
+  "ST": 8,
+  "SST": 8,
+  "LST": 10,
+  "HT": 13,
+  "ATH": 12,
+  "FORT": 13,
+  "FP": 12,
+  "HP": 11,
+  "dmg": [
+   1,
+   -2,
+   "cr"
+  ],
+  "p": 0.475,
+  "surprise": 0.0,
+  "death": 0.01,
+  "stall": 0.001,
+  "estimate": true,
+  "adapted": "",
+  "scan": {
+   "-3/0": 0.96,
+   "-2/0": 0.96,
+   "-1/0": 0.91,
+   "0/0": 0.43
+  },
+  "solo": 0.133,
+  "firm": 0.701
+ },
+ {
+  "name": "Ostrich chick",
+  "tier": "Apex",
+  "knobs": {
+   "k": 2,
+   "dL": 0,
+   "dS": 0,
+   "hpx": 0,
+   "dCO": 0
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 5,
+  "HT": 10,
+  "ATH": 12,
+  "FORT": 10,
+  "FP": 8,
+  "HP": 6,
+  "dmg": [
+   1,
+   -1,
+   "cut"
+  ],
+  "p": 0.482,
+  "surprise": 0.17,
+  "death": 0.08,
+  "stall": 0.0,
+  "estimate": false,
+  "adapted": "TA",
+  "scan": {
+   "-1/0": 0.68,
+   "0/0": 0.57,
+   "1/0": 0.55,
+   "2/0": 0.52,
+   "3/0": 0.48
+  },
+  "head": 0.57,
+  "solo": 0.063,
+  "firm": 0.797
+ }
+]

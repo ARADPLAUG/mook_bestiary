@@ -1,0 +1,395 @@
+[
+ {
+  "name": "Camel calf",
+  "tier": "Standard",
+  "stealth": 6,
+  "base": 0.442,
+  "amb": 0.271,
+  "surprise": 0.445,
+  "death_amb": 0.003
+ },
+ {
+  "name": "Egyptian dabb",
+  "tier": "Standard",
+  "stealth": 9,
+  "base": 0.502,
+  "amb": 0.277,
+  "surprise": 0.71,
+  "death_amb": 0.004
+ },
+ {
+  "name": "Ostrich chick",
+  "tier": "Elite",
+  "stealth": 6,
+  "base": 0.471,
+  "amb": 0.335,
+  "surprise": 0.283,
+  "death_amb": 0.019
+ },
+ {
+  "name": "Desert monitor (young)",
+  "tier": "Elite",
+  "stealth": 10,
+  "base": 0.497,
+  "amb": 0.187,
+  "surprise": 0.677,
+  "death_amb": 0.003,
+  "ladder": [
+   [
+    2,
+    0.19
+   ],
+   [
+    4,
+    0.62
+   ]
+  ],
+  "k50": 3.294574211891954
+ },
+ {
+  "name": "Jackal (young)",
+  "tier": "Elite",
+  "stealth": 13,
+  "base": 0.526,
+  "amb": 0.07,
+  "surprise": 0.895,
+  "death_amb": 0.025,
+  "ladder": [
+   [
+    2,
+    0.07
+   ],
+   [
+    4,
+    0.35
+   ],
+   [
+    8,
+    0.91
+   ]
+  ],
+  "k50": 4.820660296871083
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "tier": "Elite",
+  "stealth": 11,
+  "base": 0.516,
+  "amb": 0.117,
+  "surprise": 0.796,
+  "death_amb": 0.061
+ },
+ {
+  "name": "Sand gazelle",
+  "tier": "Elite",
+  "stealth": 11,
+  "base": 0.484,
+  "amb": 0.136,
+  "surprise": 0.776,
+  "death_amb": 0.013
+ },
+ {
+  "name": "Desert wolf (young)",
+  "tier": "Elite",
+  "stealth": 13,
+  "base": 0.522,
+  "amb": 0.067,
+  "surprise": 0.899,
+  "death_amb": 0.027,
+  "ladder": [
+   [
+    2,
+    0.07
+   ],
+   [
+    4,
+    0.34
+   ],
+   [
+    8,
+    0.93
+   ]
+  ],
+  "k50": 4.806401822328974
+ },
+ {
+  "name": "Ostrich (yearling)",
+  "tier": "Apex",
+  "stealth": 6,
+  "base": 0.52,
+  "amb": 0.431,
+  "surprise": 0.164,
+  "death_amb": 0.147
+ },
+ {
+  "name": "Caracal",
+  "tier": "Apex",
+  "stealth": 18,
+  "base": 0.394,
+  "amb": 0.067,
+  "surprise": 0.99,
+  "death_amb": 0.077,
+  "ladder": [
+   [
+    4,
+    0.07
+   ],
+   [
+    8,
+    0.53
+   ]
+  ],
+  "k50": 7.61329178544942
+ },
+ {
+  "name": "Desert leopard (young)",
+  "tier": "Apex",
+  "stealth": 17,
+  "base": 0.423,
+  "amb": 0.011,
+  "surprise": 0.984,
+  "death_amb": 0.629,
+  "ladder": [
+   [
+    4,
+    0.01
+   ],
+   [
+    8,
+    0.08
+   ],
+   [
+    16,
+    0.86
+   ]
+  ],
+  "k50": 11.610139750610438
+ },
+ {
+  "name": "Jackal (big male)",
+  "tier": "Apex",
+  "stealth": 14,
+  "base": 0.527,
+  "amb": 0.07,
+  "surprise": 0.907,
+  "death_amb": 0.247,
+  "ladder": [
+   [
+    4,
+    0.07
+   ],
+   [
+    8,
+    0.41
+   ],
+   [
+    16,
+    0.99
+   ]
+  ],
+  "k50": 8.926199041639297
+ },
+ {
+  "name": "Erg lioness",
+  "tier": "Boss",
+  "stealth": 17,
+  "base": 0.447,
+  "amb": 0.016,
+  "surprise": 0.972,
+  "death_amb": 0.998,
+  "ladder": [
+   [
+    8,
+    0.02
+   ],
+   [
+    16,
+    0.38
+   ],
+   [
+    32,
+    0.98
+   ]
+  ],
+  "k50": 18.441933734231554
+ },
+ {
+  "name": "Desert leopard",
+  "tier": "Boss",
+  "stealth": 20,
+  "base": 0.479,
+  "amb": 0.011,
+  "surprise": 1.0,
+  "death_amb": 0.943,
+  "ladder": [
+   [
+    8,
+    0.01
+   ],
+   [
+    16,
+    0.48
+   ],
+   [
+    32,
+    0.93
+   ]
+  ],
+  "k50": 16.42241035208341
+ },
+ {
+  "name": "Ostrich (big male)",
+  "tier": "Boss",
+  "stealth": 6,
+  "base": 0.554,
+  "amb": 0.502,
+  "surprise": 0.08,
+  "death_amb": 0.824
+ },
+ {
+  "name": "Oryx calf (newborn)",
+  "tier": "Weak",
+  "stealth": 2,
+  "base": 0.518,
+  "amb": 0.472,
+  "surprise": 0.058,
+  "death_amb": 0.0
+ },
+ {
+  "name": "Gazelle fawn (newborn)",
+  "tier": "Weak",
+  "stealth": 9,
+  "base": 0.594,
+  "amb": 0.492,
+  "surprise": 0.593,
+  "death_amb": 0.0
+ },
+ {
+  "name": "Goat kid (newborn, strayed)",
+  "tier": "Weak",
+  "stealth": 1,
+  "base": 0.569,
+  "amb": 0.54,
+  "surprise": 0.033,
+  "death_amb": 0.0
+ },
+ {
+  "name": "Houbara bustard",
+  "tier": "Weak",
+  "stealth": 9,
+  "base": 0.54,
+  "amb": 0.399,
+  "surprise": 0.581,
+  "death_amb": 0.0
+ },
+ {
+  "name": "Camel calf (newborn)",
+  "tier": "Weak",
+  "stealth": 1,
+  "base": 0.586,
+  "amb": 0.566,
+  "surprise": 0.032,
+  "death_amb": 0.0
+ },
+ {
+  "name": "Feral donkey foal",
+  "tier": "Standard",
+  "stealth": 4,
+  "base": 0.5,
+  "amb": 0.337,
+  "surprise": 0.275,
+  "death_amb": 0.003
+ },
+ {
+  "name": "Oryx calf",
+  "tier": "Standard",
+  "stealth": 8,
+  "base": 0.547,
+  "amb": 0.227,
+  "surprise": 0.622,
+  "death_amb": 0.004
+ },
+ {
+  "name": "Sand gazelle (doe)",
+  "tier": "Standard",
+  "stealth": 11,
+  "base": 0.403,
+  "amb": 0.099,
+  "surprise": 0.847,
+  "death_amb": 0.002
+ },
+ {
+  "name": "Striped hyena",
+  "tier": "Apex",
+  "stealth": 12,
+  "base": 0.498,
+  "amb": 0.13,
+  "surprise": 0.747,
+  "death_amb": 0.374
+ },
+ {
+  "name": "Donkey foal (newborn)",
+  "tier": "Weak",
+  "stealth": 1,
+  "base": 0.474,
+  "amb": 0.447,
+  "surprise": 0.037,
+  "death_amb": 0.0
+ },
+ {
+  "name": "Honey badger",
+  "tier": "Apex",
+  "stealth": 11,
+  "base": 0.517,
+  "amb": 0.235,
+  "surprise": 0.621,
+  "death_amb": 0.121
+ },
+ {
+  "name": "Oryx bull",
+  "tier": "Boss",
+  "stealth": 10,
+  "base": 0.563,
+  "amb": 0.335,
+  "surprise": 0.456,
+  "death_amb": 0.789
+ },
+ {
+  "name": "Cheetah",
+  "tier": "Boss",
+  "stealth": 15,
+  "base": 0.602,
+  "amb": 0.112,
+  "surprise": 0.903,
+  "death_amb": 0.818,
+  "ladder": [
+   [
+    8,
+    0.11
+   ],
+   [
+    16,
+    0.69
+   ]
+  ],
+  "k50": 12.705939878474856
+ },
+ {
+  "name": "Dabb lizard",
+  "tier": "Standard",
+  "stealth": 9,
+  "base": 0.483,
+  "amb": 0.329,
+  "surprise": 0.712,
+  "death_amb": 0.0
+ },
+ {
+  "name": "Camel bull (in rut)",
+  "tier": "Boss",
+  "stealth": 4,
+  "base": 0.455,
+  "amb": 0.455,
+  "surprise": 0.024,
+  "death_amb": 0.687
+ }
+]

@@ -1,0 +1,324 @@
+[
+ {
+  "name": "Houbara bustard",
+  "kp": 1,
+  "ke": 1,
+  "p": 0.662,
+  "stall": 0.003
+ },
+ {
+  "name": "Houbara bustard",
+  "kp": 1,
+  "ke": 2,
+  "p": 0.168,
+  "stall": 0.02
+ },
+ {
+  "name": "Houbara bustard",
+  "kp": 2,
+  "ke": 1,
+  "p": 0.95,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (doe)",
+  "kp": 1,
+  "ke": 1,
+  "p": 0.265,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (doe)",
+  "kp": 2,
+  "ke": 1,
+  "p": 0.657,
+  "stall": 0.0
+ },
+ {
+  "name": "Houbara bustard",
+  "kp": 4,
+  "ke": 1,
+  "p": 0.995,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (doe)",
+  "kp": 4,
+  "ke": 1,
+  "p": 0.983,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (doe)",
+  "kp": 8,
+  "ke": 1,
+  "p": 1.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Ostrich chick",
+  "kp": 2,
+  "ke": 1,
+  "p": 0.233,
+  "stall": 0.0
+ },
+ {
+  "name": "Ostrich chick",
+  "kp": 4,
+  "ke": 1,
+  "p": 0.632,
+  "stall": 0.0
+ },
+ {
+  "name": "Ostrich chick",
+  "kp": 8,
+  "ke": 1,
+  "p": 0.955,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (buck)",
+  "kp": 2,
+  "ke": 1,
+  "p": 0.158,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (buck)",
+  "kp": 4,
+  "ke": 1,
+  "p": 0.485,
+  "stall": 0.0
+ },
+ {
+  "name": "Ostrich chick",
+  "kp": 16,
+  "ke": 1,
+  "p": 1.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (buck)",
+  "kp": 8,
+  "ke": 1,
+  "p": 0.848,
+  "stall": 0.0
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "kp": 2,
+  "ke": 1,
+  "p": 0.273,
+  "stall": 0.0
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "kp": 4,
+  "ke": 1,
+  "p": 0.635,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (buck)",
+  "kp": 16,
+  "ke": 1,
+  "p": 0.98,
+  "stall": 0.0
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "kp": 8,
+  "ke": 1,
+  "p": 0.943,
+  "stall": 0.0
+ },
+ {
+  "name": "Honey badger (young)",
+  "kp": 2,
+  "ke": 1,
+  "p": 0.21,
+  "stall": 0.0
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "kp": 16,
+  "ke": 1,
+  "p": 0.998,
+  "stall": 0.0
+ },
+ {
+  "name": "Honey badger (young)",
+  "kp": 4,
+  "ke": 1,
+  "p": 0.505,
+  "stall": 0.0
+ },
+ {
+  "name": "Honey badger (young)",
+  "kp": 8,
+  "ke": 1,
+  "p": 0.843,
+  "stall": 0.0
+ },
+ {
+  "name": "Oryx (yearling)",
+  "kp": 2,
+  "ke": 1,
+  "p": 0.21,
+  "stall": 0.0
+ },
+ {
+  "name": "Oryx (yearling)",
+  "kp": 4,
+  "ke": 1,
+  "p": 0.507,
+  "stall": 0.0
+ },
+ {
+  "name": "Oryx (yearling)",
+  "kp": 8,
+  "ke": 1,
+  "p": 0.868,
+  "stall": 0.0
+ },
+ {
+  "name": "Honey badger (young)",
+  "kp": 16,
+  "ke": 1,
+  "p": 0.983,
+  "stall": 0.0
+ },
+ {
+  "name": "Feral donkey (yearling)",
+  "kp": 2,
+  "ke": 1,
+  "p": 0.338,
+  "stall": 0.0
+ },
+ {
+  "name": "Oryx (yearling)",
+  "kp": 16,
+  "ke": 1,
+  "p": 0.998,
+  "stall": 0.0
+ },
+ {
+  "name": "Feral donkey (yearling)",
+  "kp": 4,
+  "ke": 1,
+  "p": 0.848,
+  "stall": 0.0
+ },
+ {
+  "name": "Feral donkey (yearling)",
+  "kp": 8,
+  "ke": 1,
+  "p": 0.995,
+  "stall": 0.0
+ },
+ {
+  "name": "Jackal (young)",
+  "kp": 4,
+  "ke": 1,
+  "p": 0.268,
+  "stall": 0.0
+ },
+ {
+  "name": "Jackal (young)",
+  "kp": 8,
+  "ke": 1,
+  "p": 0.785,
+  "stall": 0.0
+ },
+ {
+  "name": "Feral donkey (yearling)",
+  "kp": 16,
+  "ke": 1,
+  "p": 1.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Jackal (young)",
+  "kp": 16,
+  "ke": 1,
+  "p": 0.995,
+  "stall": 0.0
+ },
+ {
+  "name": "Desert wolf (young)",
+  "kp": 4,
+  "ke": 1,
+  "p": 0.245,
+  "stall": 0.0
+ },
+ {
+  "name": "Desert wolf (young)",
+  "kp": 8,
+  "ke": 1,
+  "p": 0.812,
+  "stall": 0.0
+ },
+ {
+  "name": "Jackal (young)",
+  "kp": 32,
+  "ke": 1,
+  "p": 1.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Desert wolf (young)",
+  "kp": 16,
+  "ke": 1,
+  "p": 0.998,
+  "stall": 0.0
+ },
+ {
+  "name": "Desert wolf (young)",
+  "kp": 32,
+  "ke": 1,
+  "p": 1.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Ostrich (big male)",
+  "kp": 8,
+  "ke": 1,
+  "p": 0.217,
+  "stall": 0.0
+ },
+ {
+  "name": "Ostrich (big male)",
+  "kp": 16,
+  "ke": 1,
+  "p": 0.285,
+  "stall": 0.0
+ },
+ {
+  "name": "Camel bull (in rut)",
+  "kp": 8,
+  "ke": 1,
+  "p": 0.022,
+  "stall": 0.0
+ },
+ {
+  "name": "Ostrich (big male)",
+  "kp": 32,
+  "ke": 1,
+  "p": 0.367,
+  "stall": 0.005
+ },
+ {
+  "name": "Camel bull (in rut)",
+  "kp": 16,
+  "ke": 1,
+  "p": 0.058,
+  "stall": 0.062
+ },
+ {
+  "name": "Camel bull (in rut)",
+  "kp": 32,
+  "ke": 1,
+  "p": 0.062,
+  "stall": 0.93
+ }
+]

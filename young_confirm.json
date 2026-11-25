@@ -1,0 +1,52 @@
+[
+ {
+  "name": "Feral donkey foal",
+  "tier": "Standard",
+  "u": {
+   "HP": 6
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 7,
+  "HT": 12,
+  "ATH": 11,
+  "FORT": 12,
+  "FP": 8,
+  "HP": 6,
+  "dmg": [
+   1,
+   -2,
+   "cr"
+  ],
+  "p": 0.533,
+  "death": 0.01,
+  "stall": 0.0,
+  "solo": 0.523,
+  "firm": 0.539
+ },
+ {
+  "name": "Camel calf",
+  "tier": "Standard",
+  "u": {
+   "HP": 7
+  },
+  "ST": 4,
+  "SST": 4,
+  "LST": 6,
+  "HT": 11,
+  "ATH": 11,
+  "FORT": 11,
+  "FP": 8,
+  "HP": 7,
+  "dmg": [
+   1,
+   -4,
+   "cr"
+  ],
+  "p": 0.534,
+  "death": 0.0,
+  "stall": 0.0,
+  "solo": 0.565,
+  "firm": 0.815
+ }
+]

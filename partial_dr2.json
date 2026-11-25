@@ -1,0 +1,179 @@
+[
+ {
+  "name": "Striped hyena (yearling)",
+  "u": {
+   "SST": 6,
+   "LST": 6
+  },
+  "ST": 6,
+  "SST": 6,
+  "LST": 6,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 7,
+  "dmg": [
+   1,
+   -3,
+   "cut"
+  ],
+  "p": 0.642,
+  "surprise": 0.0,
+  "death": 0.04,
+  "stall": 0.0,
+  "solo": 0.083,
+  "firm": 0.916
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "u": {
+   "SST": 6
+  },
+  "ST": 6,
+  "SST": 6,
+  "LST": 5,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 7,
+  "dmg": [
+   1,
+   -3,
+   "cut"
+  ],
+  "p": 0.636,
+  "surprise": 0.0,
+  "death": 0.05,
+  "stall": 0.0,
+  "solo": 0.078,
+  "firm": 0.924
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "u": {
+   "SST": 6,
+   "HP": 8
+  },
+  "ST": 6,
+  "SST": 6,
+  "LST": 5,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 8,
+  "dmg": [
+   1,
+   -3,
+   "cut"
+  ],
+  "p": 0.637,
+  "surprise": 0.0,
+  "death": 0.05,
+  "stall": 0.0,
+  "solo": 0.078,
+  "firm": 0.912
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "u": {
+   "SST": 6,
+   "LST": 6,
+   "HP": 8
+  },
+  "ST": 6,
+  "SST": 6,
+  "LST": 6,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 8,
+  "dmg": [
+   1,
+   -3,
+   "cut"
+  ],
+  "p": 0.657,
+  "surprise": 0.0,
+  "death": 0.04,
+  "stall": 0.0,
+  "solo": 0.095,
+  "firm": 0.895
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "u": {},
+  "ST": 7,
+  "SST": 7,
+  "LST": 5,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 7,
+  "dmg": [
+   1,
+   -2,
+   "cut"
+  ],
+  "p": 0.503,
+  "surprise": 0.0,
+  "death": 0.14,
+  "stall": 0.0,
+  "solo": 0.037,
+  "firm": 0.799
+ },
+ {
+  "name": "Desert wolf (young)",
+  "u": {},
+  "ST": 7,
+  "SST": 7,
+  "LST": 7,
+  "HT": 12,
+  "ATH": 14,
+  "FORT": 12,
+  "FP": 14,
+  "HP": 10,
+  "dmg": [
+   1,
+   -3,
+   "cut"
+  ],
+  "p": 0.489,
+  "surprise": 0.67,
+  "death": 0.15,
+  "stall": 0.0,
+  "head": 0.756,
+  "solo": 0.045,
+  "firm": 0.785
+ },
+ {
+  "name": "Striped hyena",
+  "u": {
+   "SST": 6,
+   "HP": 11
+  },
+  "ST": 6,
+  "SST": 6,
+  "LST": 10,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 11,
+  "dmg": [
+   1,
+   -3,
+   "cut"
+  ],
+  "p": 0.504,
+  "surprise": 0.0,
+  "death": 0.14,
+  "stall": 0.0,
+  "solo": 0.007,
+  "firm": 0.966
+ }
+]

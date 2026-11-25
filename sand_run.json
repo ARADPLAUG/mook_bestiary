@@ -1,0 +1,422 @@
+[
+ {
+  "name": "Ostrich (big male)",
+  "sand": true,
+  "p": 0.196,
+  "death": 1.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Ostrich (big male)",
+  "sand": false,
+  "p": 0.547,
+  "death": 0.91,
+  "stall": 0.0
+ },
+ {
+  "name": "Oryx bull",
+  "sand": false,
+  "p": 0.507,
+  "death": 0.78,
+  "stall": 0.001
+ },
+ {
+  "name": "Oryx bull",
+  "sand": true,
+  "p": 0.03,
+  "death": 0.97,
+  "stall": 0.0
+ },
+ {
+  "name": "Cheetah",
+  "sand": false,
+  "p": 0.468,
+  "death": 0.38,
+  "stall": 0.0
+ },
+ {
+  "name": "Cheetah",
+  "sand": true,
+  "p": 0.388,
+  "death": 0.38,
+  "stall": 0.0
+ },
+ {
+  "name": "Caracal",
+  "sand": false,
+  "p": 0.491,
+  "death": 0.08,
+  "stall": 0.0
+ },
+ {
+  "name": "Jackal (big male)",
+  "sand": false,
+  "p": 0.523,
+  "death": 0.32,
+  "stall": 0.0
+ },
+ {
+  "name": "Caracal",
+  "sand": true,
+  "p": 0.315,
+  "death": 0.12,
+  "stall": 0.0
+ },
+ {
+  "name": "Jackal (big male)",
+  "sand": true,
+  "p": 0.24,
+  "death": 0.44,
+  "stall": 0.0
+ },
+ {
+  "name": "Camel bull (in rut)",
+  "sand": true,
+  "p": 0.026,
+  "death": 0.94,
+  "stall": 0.003
+ },
+ {
+  "name": "Ostrich (yearling)",
+  "sand": false,
+  "p": 0.504,
+  "death": 0.45,
+  "stall": 0.0
+ },
+ {
+  "name": "Ostrich (yearling)",
+  "sand": true,
+  "p": 0.144,
+  "death": 0.66,
+  "stall": 0.001
+ },
+ {
+  "name": "Striped hyena",
+  "sand": false,
+  "p": 0.452,
+  "death": 0.26,
+  "stall": 0.0
+ },
+ {
+  "name": "Striped hyena",
+  "sand": true,
+  "p": 0.119,
+  "death": 0.28,
+  "stall": 0.0
+ },
+ {
+  "name": "Honey badger",
+  "sand": false,
+  "p": 0.565,
+  "death": 0.03,
+  "stall": 0.0
+ },
+ {
+  "name": "Honey badger",
+  "sand": true,
+  "p": 0.19,
+  "death": 0.04,
+  "stall": 0.0
+ },
+ {
+  "name": "Desert monitor (young)",
+  "sand": false,
+  "p": 0.453,
+  "death": 0.02,
+  "stall": 0.0
+ },
+ {
+  "name": "Desert monitor (young)",
+  "sand": true,
+  "p": 0.377,
+  "death": 0.02,
+  "stall": 0.0
+ },
+ {
+  "name": "Jackal (young)",
+  "sand": false,
+  "p": 0.512,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Jackal (young)",
+  "sand": true,
+  "p": 0.241,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Desert wolf (young)",
+  "sand": false,
+  "p": 0.501,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Desert wolf (young)",
+  "sand": true,
+  "p": 0.268,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Ostrich chick",
+  "sand": false,
+  "p": 0.468,
+  "death": 0.01,
+  "stall": 0.0
+ },
+ {
+  "name": "Camel bull (in rut)",
+  "sand": false,
+  "p": 0.508,
+  "death": 0.77,
+  "stall": 0.064
+ },
+ {
+  "name": "Ostrich chick",
+  "sand": true,
+  "p": 0.267,
+  "death": 0.01,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (buck)",
+  "sand": false,
+  "p": 0.478,
+  "death": 0.01,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (buck)",
+  "sand": true,
+  "p": 0.163,
+  "death": 0.03,
+  "stall": 0.0
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "sand": false,
+  "p": 0.517,
+  "death": 0.03,
+  "stall": 0.0
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "sand": true,
+  "p": 0.247,
+  "death": 0.05,
+  "stall": 0.0
+ },
+ {
+  "name": "Honey badger (young)",
+  "sand": false,
+  "p": 0.474,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Oryx (yearling)",
+  "sand": false,
+  "p": 0.516,
+  "death": 0.06,
+  "stall": 0.0
+ },
+ {
+  "name": "Honey badger (young)",
+  "sand": true,
+  "p": 0.197,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Oryx (yearling)",
+  "sand": true,
+  "p": 0.198,
+  "death": 0.12,
+  "stall": 0.0
+ },
+ {
+  "name": "Feral donkey (yearling)",
+  "sand": false,
+  "p": 0.537,
+  "death": 0.01,
+  "stall": 0.0
+ },
+ {
+  "name": "Feral donkey (yearling)",
+  "sand": true,
+  "p": 0.363,
+  "death": 0.01,
+  "stall": 0.0
+ },
+ {
+  "name": "Oryx calf (newborn)",
+  "sand": false,
+  "p": 0.465,
+  "death": 0.0,
+  "stall": 0.024
+ },
+ {
+  "name": "Oryx calf (newborn)",
+  "sand": true,
+  "p": 0.66,
+  "death": 0.0,
+  "stall": 0.058
+ },
+ {
+  "name": "Gazelle fawn (newborn)",
+  "sand": true,
+  "p": 0.524,
+  "death": 0.0,
+  "stall": 0.002
+ },
+ {
+  "name": "Gazelle fawn (newborn)",
+  "sand": false,
+  "p": 0.507,
+  "death": 0.0,
+  "stall": 0.059
+ },
+ {
+  "name": "Goat kid (newborn, strayed)",
+  "sand": true,
+  "p": 0.671,
+  "death": 0.0,
+  "stall": 0.039
+ },
+ {
+  "name": "Goat kid (newborn, strayed)",
+  "sand": false,
+  "p": 0.489,
+  "death": 0.0,
+  "stall": 0.058
+ },
+ {
+  "name": "Houbara bustard",
+  "sand": true,
+  "p": 0.144,
+  "death": 0.0,
+  "stall": 0.007
+ },
+ {
+  "name": "Houbara bustard",
+  "sand": false,
+  "p": 0.471,
+  "death": 0.0,
+  "stall": 0.022
+ },
+ {
+  "name": "Camel calf (newborn)",
+  "sand": false,
+  "p": 0.597,
+  "death": 0.0,
+  "stall": 0.003
+ },
+ {
+  "name": "Camel calf (newborn)",
+  "sand": true,
+  "p": 0.267,
+  "death": 0.0,
+  "stall": 0.009
+ },
+ {
+  "name": "Donkey foal (newborn)",
+  "sand": false,
+  "p": 0.522,
+  "death": 0.0,
+  "stall": 0.001
+ },
+ {
+  "name": "Dabb lizard",
+  "sand": false,
+  "p": 0.53,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Dabb lizard",
+  "sand": true,
+  "p": 0.328,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Egyptian dabb",
+  "sand": false,
+  "p": 0.459,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Donkey foal (newborn)",
+  "sand": true,
+  "p": 0.761,
+  "death": 0.0,
+  "stall": 0.011
+ },
+ {
+  "name": "Camel calf",
+  "sand": false,
+  "p": 0.466,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Camel calf",
+  "sand": true,
+  "p": 0.194,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Egyptian dabb",
+  "sand": true,
+  "p": 0.468,
+  "death": 0.0,
+  "stall": 0.003
+ },
+ {
+  "name": "Feral donkey foal",
+  "sand": false,
+  "p": 0.446,
+  "death": 0.01,
+  "stall": 0.0
+ },
+ {
+  "name": "Feral donkey foal",
+  "sand": true,
+  "p": 0.434,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Oryx calf",
+  "sand": false,
+  "p": 0.492,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Oryx calf",
+  "sand": true,
+  "p": 0.257,
+  "death": 0.01,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (doe)",
+  "sand": false,
+  "p": 0.588,
+  "death": 0.0,
+  "stall": 0.0
+ },
+ {
+  "name": "Sand gazelle (doe)",
+  "sand": true,
+  "p": 0.283,
+  "death": 0.0,
+  "stall": 0.0
+ }
+]

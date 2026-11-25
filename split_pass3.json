@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Camel calf",
+  "tier": "Standard",
+  "ST": 7,
+  "SST": 7,
+  "LST": 8,
+  "HT": 11,
+  "ATH": 11,
+  "FORT": 11,
+  "FP": 8,
+  "HP": 7,
+  "dmg": [
+   1,
+   -2,
+   "cr"
+  ],
+  "p": 0.458,
+  "surprise": 0.0,
+  "death": 0.0,
+  "stall": 0.0,
+  "pins": 0.43,
+  "estimate": true,
+  "solo": 0.465
+ },
+ {
+  "name": "Striped hyena",
+  "tier": "Apex",
+  "ST": 10,
+  "SST": 10,
+  "LST": 10,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 8,
+  "dmg": [
+   1,
+   -1,
+   "cut"
+  ],
+  "p": 0.453,
+  "surprise": 0.0,
+  "death": 0.22,
+  "stall": 0.0,
+  "pins": 0.45,
+  "estimate": false,
+  "solo": 0.01
+ },
+ {
+  "name": "Sand gazelle (doe)",
+  "tier": "Standard",
+  "ST": 6,
+  "SST": 6,
+  "LST": 6,
+  "HT": 10,
+  "ATH": 12,
+  "FORT": 10,
+  "FP": 12,
+  "HP": 8,
+  "dmg": [
+   1,
+   -4,
+   "cr"
+  ],
+  "p": 0.585,
+  "surprise": 0.0,
+  "death": 0.0,
+  "stall": 0.0,
+  "pins": 0.58,
+  "estimate": true,
+  "solo": 0.607
+ },
+ {
+  "name": "Camel calf (newborn)",
+  "tier": "Weak",
+  "ST": 6,
+  "SST": 6,
+  "LST": 9,
+  "HT": 10,
+  "ATH": 8,
+  "FORT": 10,
+  "FP": 4,
+  "HP": 8,
+  "dmg": [
+   1,
+   -4,
+   "cr"
+  ],
+  "p": 0.595,
+  "surprise": 0.0,
+  "death": 0.0,
+  "stall": 0.002,
+  "pins": 1.59,
+  "estimate": true,
+  "solo": 0.932
+ }
+]

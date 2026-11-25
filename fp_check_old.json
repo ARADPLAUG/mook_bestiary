@@ -1,0 +1,163 @@
+[
+ {
+  "name": "Oryx calf (newborn)",
+  "tier": "Weak",
+  "p": 0.496
+ },
+ {
+  "name": "Gazelle fawn (newborn)",
+  "tier": "Weak",
+  "p": 0.469,
+  "head": 0.588
+ },
+ {
+  "name": "Goat kid (newborn, strayed)",
+  "tier": "Weak",
+  "p": 0.564
+ },
+ {
+  "name": "Houbara bustard",
+  "tier": "Weak",
+  "p": 0.465,
+  "head": 0.558
+ },
+ {
+  "name": "Camel calf (newborn)",
+  "tier": "Weak",
+  "p": 0.593
+ },
+ {
+  "name": "Donkey foal (newborn)",
+  "tier": "Weak",
+  "p": 0.479
+ },
+ {
+  "name": "Dabb lizard",
+  "tier": "Standard",
+  "p": 0.54,
+  "head": 0.676
+ },
+ {
+  "name": "Egyptian dabb",
+  "tier": "Standard",
+  "p": 0.479,
+  "head": 0.69
+ },
+ {
+  "name": "Camel calf",
+  "tier": "Standard",
+  "p": 0.441
+ },
+ {
+  "name": "Feral donkey foal",
+  "tier": "Standard",
+  "p": 0.471
+ },
+ {
+  "name": "Oryx calf",
+  "tier": "Standard",
+  "p": 0.557
+ },
+ {
+  "name": "Sand gazelle (doe)",
+  "tier": "Standard",
+  "p": 0.436
+ },
+ {
+  "name": "Ostrich chick",
+  "tier": "Elite",
+  "p": 0.534,
+  "head": 0.698
+ },
+ {
+  "name": "Sand gazelle (buck)",
+  "tier": "Elite",
+  "p": 0.534
+ },
+ {
+  "name": "Striped hyena (yearling)",
+  "tier": "Elite",
+  "p": 0.521
+ },
+ {
+  "name": "Honey badger (young)",
+  "tier": "Elite",
+  "p": 0.435
+ },
+ {
+  "name": "Oryx (yearling)",
+  "tier": "Elite",
+  "p": 0.539
+ },
+ {
+  "name": "Feral donkey (yearling)",
+  "tier": "Elite",
+  "p": 0.425
+ },
+ {
+  "name": "Ostrich (yearling)",
+  "tier": "Apex",
+  "p": 0.502
+ },
+ {
+  "name": "Striped hyena",
+  "tier": "Apex",
+  "p": 0.466
+ },
+ {
+  "name": "Honey badger",
+  "tier": "Apex",
+  "p": 0.501
+ },
+ {
+  "name": "Desert monitor (young)",
+  "tier": "Apex",
+  "p": 0.509,
+  "head": 0.756
+ },
+ {
+  "name": "Jackal (young)",
+  "tier": "Apex",
+  "p": 0.465,
+  "head": 0.972
+ },
+ {
+  "name": "Desert wolf (young)",
+  "tier": "Apex",
+  "p": 0.455,
+  "head": 0.968
+ },
+ {
+  "name": "Ostrich (big male)",
+  "tier": "Boss",
+  "p": 0.538
+ },
+ {
+  "name": "Camel bull (in rut)",
+  "tier": "Boss",
+  "p": 0.463
+ },
+ {
+  "name": "Oryx bull",
+  "tier": "Boss",
+  "p": 0.527
+ },
+ {
+  "name": "Cheetah",
+  "tier": "Boss",
+  "p": 0.454,
+  "head": 0.968
+ },
+ {
+  "name": "Caracal",
+  "tier": "Boss",
+  "p": 0.525,
+  "head": 0.836
+ },
+ {
+  "name": "Jackal (big male)",
+  "tier": "Boss",
+  "p": 0.529,
+  "head": 0.98
+ }
+]

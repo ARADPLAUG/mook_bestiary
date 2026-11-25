@@ -1,0 +1,718 @@
+[
+ [
+  "Two Camel calf",
+  [
+   "Camel calf",
+   "Camel calf"
+  ],
+  {
+   "win": 0.028,
+   "death": 0.0,
+   "down": 0.125,
+   "inj": 6.372,
+   "fled": 0.075,
+   "rounds": 5.0,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Camel calf (newborn)",
+  [
+   "Camel calf (newborn)",
+   "Camel calf (newborn)"
+  ],
+  {
+   "win": 0.512,
+   "death": 0.0,
+   "down": 0.207,
+   "inj": 3.722,
+   "fled": 0.502,
+   "rounds": 25.052,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Dabb lizard",
+  [
+   "Dabb lizard",
+   "Dabb lizard"
+  ],
+  {
+   "win": 0.002,
+   "death": 0.0,
+   "down": 0.38,
+   "inj": 5.662,
+   "fled": 0.0,
+   "rounds": 11.327,
+   "surprised": 0.58
+  }
+ ],
+ [
+  "Three Camel calf (newborn)",
+  [
+   "Camel calf (newborn)",
+   "Camel calf (newborn)",
+   "Camel calf (newborn)"
+  ],
+  {
+   "win": 0.205,
+   "death": 0.0,
+   "down": 0.252,
+   "inj": 4.968,
+   "fled": 0.319,
+   "rounds": 22.043,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Donkey foal (weeks old)",
+  [
+   "Donkey foal (weeks old)",
+   "Donkey foal (weeks old)"
+  ],
+  {
+   "win": 0.847,
+   "death": 0.002,
+   "down": 0.125,
+   "inj": 1.328,
+   "fled": 0.826,
+   "rounds": 21.408,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Egyptian dabb",
+  [
+   "Egyptian dabb",
+   "Egyptian dabb"
+  ],
+  {
+   "win": 0.007,
+   "death": 0.0,
+   "down": 0.323,
+   "inj": 5.972,
+   "fled": 0.001,
+   "rounds": 22.48,
+   "surprised": 0.568
+  }
+ ],
+ [
+  "Two Feral dog",
+  [
+   "Feral dog",
+   "Feral dog"
+  ],
+  {
+   "win": 0.045,
+   "death": 0.0,
+   "down": 0.278,
+   "inj": 6.155,
+   "fled": 0.087,
+   "rounds": 4.918,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Three Donkey foal (weeks old)",
+  [
+   "Donkey foal (weeks old)",
+   "Donkey foal (weeks old)",
+   "Donkey foal (weeks old)"
+  ],
+  {
+   "win": 0.713,
+   "death": 0.0,
+   "down": 0.215,
+   "inj": 2.127,
+   "fled": 0.742,
+   "rounds": 29.028,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Three Feral dog",
+  [
+   "Feral dog",
+   "Feral dog",
+   "Feral dog"
+  ],
+  {
+   "win": 0.003,
+   "death": 0.002,
+   "down": 0.458,
+   "inj": 6.54,
+   "fled": 0.013,
+   "rounds": 3.045,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Feral donkey (yearling)",
+  [
+   "Feral donkey (yearling)",
+   "Feral donkey (yearling)"
+  ],
+  {
+   "win": 0.335,
+   "death": 0.005,
+   "down": 0.425,
+   "inj": 4.89,
+   "fled": 0.431,
+   "rounds": 8.883,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Three Feral donkey (yearling)",
+  [
+   "Feral donkey (yearling)",
+   "Feral donkey (yearling)",
+   "Feral donkey (yearling)"
+  ],
+  {
+   "win": 0.105,
+   "death": 0.02,
+   "down": 0.535,
+   "inj": 6.372,
+   "fled": 0.22,
+   "rounds": 7.807,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Feral donkey foal",
+  [
+   "Feral donkey foal",
+   "Feral donkey foal"
+  ],
+  {
+   "win": 0.213,
+   "death": 0.01,
+   "down": 0.483,
+   "inj": 5.555,
+   "fled": 0.269,
+   "rounds": 10.073,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Three Feral donkey foal",
+  [
+   "Feral donkey foal",
+   "Feral donkey foal",
+   "Feral donkey foal"
+  ],
+  {
+   "win": 0.043,
+   "death": 0.03,
+   "down": 0.582,
+   "inj": 6.825,
+   "fled": 0.129,
+   "rounds": 7.427,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Gazelle fawn (newborn)",
+  [
+   "Gazelle fawn (newborn)",
+   "Gazelle fawn (newborn)"
+  ],
+  {
+   "win": 0.383,
+   "death": 0.0,
+   "down": 0.327,
+   "inj": 3.672,
+   "fled": 0.176,
+   "rounds": 34.218,
+   "surprised": 0.597
+  }
+ ],
+ [
+  "Three Gazelle fawn (newborn)",
+  [
+   "Gazelle fawn (newborn)",
+   "Gazelle fawn (newborn)",
+   "Gazelle fawn (newborn)"
+  ],
+  {
+   "win": 0.272,
+   "death": 0.0,
+   "down": 0.36,
+   "inj": 4.167,
+   "fled": 0.147,
+   "rounds": 34.222,
+   "surprised": 0.508
+  }
+ ],
+ [
+  "Two Goat kid (weaned, strayed)",
+  [
+   "Goat kid (weaned, strayed)",
+   "Goat kid (weaned, strayed)"
+  ],
+  {
+   "win": 0.62,
+   "death": 0.0,
+   "down": 0.243,
+   "inj": 2.458,
+   "fled": 0.562,
+   "rounds": 45.288,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Houbara bustard",
+  [
+   "Houbara bustard",
+   "Houbara bustard"
+  ],
+  {
+   "win": 0.208,
+   "death": 0.002,
+   "down": 0.273,
+   "inj": 5.14,
+   "fled": 0.253,
+   "rounds": 17.195,
+   "surprised": 0.4
+  }
+ ],
+ [
+  "Three Houbara bustard",
+  [
+   "Houbara bustard",
+   "Houbara bustard",
+   "Houbara bustard"
+  ],
+  {
+   "win": 0.048,
+   "death": 0.0,
+   "down": 0.32,
+   "inj": 5.847,
+   "fled": 0.114,
+   "rounds": 13.878,
+   "surprised": 0.325
+  }
+ ],
+ [
+  "Three Goat kid (weaned, strayed)",
+  [
+   "Goat kid (weaned, strayed)",
+   "Goat kid (weaned, strayed)",
+   "Goat kid (weaned, strayed)"
+  ],
+  {
+   "win": 0.395,
+   "death": 0.0,
+   "down": 0.412,
+   "inj": 3.488,
+   "fled": 0.451,
+   "rounds": 47.107,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Lamb (weaned, strayed)",
+  [
+   "Lamb (weaned, strayed)",
+   "Lamb (weaned, strayed)"
+  ],
+  {
+   "win": 0.775,
+   "death": 0.0,
+   "down": 0.178,
+   "inj": 1.77,
+   "fled": 0.708,
+   "rounds": 35.162,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Lappet-faced vulture",
+  [
+   "Lappet-faced vulture",
+   "Lappet-faced vulture"
+  ],
+  {
+   "win": 0.032,
+   "death": 0.068,
+   "down": 0.835,
+   "inj": 7.617,
+   "fled": 0.092,
+   "rounds": 4.767,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Nubian ibex (yearling)",
+  [
+   "Nubian ibex (yearling)",
+   "Nubian ibex (yearling)"
+  ],
+  {
+   "win": 0.018,
+   "death": 0.022,
+   "down": 0.563,
+   "inj": 7.018,
+   "fled": 0.06,
+   "rounds": 3.963,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Oryx calf",
+  [
+   "Oryx calf",
+   "Oryx calf"
+  ],
+  {
+   "win": 0.065,
+   "death": 0.002,
+   "down": 0.112,
+   "inj": 6.048,
+   "fled": 0.118,
+   "rounds": 8.01,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Three Lamb (weaned, strayed)",
+  [
+   "Lamb (weaned, strayed)",
+   "Lamb (weaned, strayed)",
+   "Lamb (weaned, strayed)"
+  ],
+  {
+   "win": 0.553,
+   "death": 0.0,
+   "down": 0.307,
+   "inj": 2.887,
+   "fled": 0.568,
+   "rounds": 40.645,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Three Oryx calf",
+  [
+   "Oryx calf",
+   "Oryx calf",
+   "Oryx calf"
+  ],
+  {
+   "win": 0.003,
+   "death": 0.003,
+   "down": 0.29,
+   "inj": 6.505,
+   "fled": 0.031,
+   "rounds": 5.228,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Oryx calf (weeks old)",
+  [
+   "Oryx calf (weeks old)",
+   "Oryx calf (weeks old)"
+  ],
+  {
+   "win": 0.805,
+   "death": 0.0,
+   "down": 0.142,
+   "inj": 2.085,
+   "fled": 0.783,
+   "rounds": 21.153,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Three Oryx calf (weeks old)",
+  [
+   "Oryx calf (weeks old)",
+   "Oryx calf (weeks old)",
+   "Oryx calf (weeks old)"
+  ],
+  {
+   "win": 0.595,
+   "death": 0.0,
+   "down": 0.218,
+   "inj": 3.15,
+   "fled": 0.657,
+   "rounds": 26.943,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Ram (herder's, fat-tailed)",
+  [
+   "Ram (herder's, fat-tailed)",
+   "Ram (herder's, fat-tailed)"
+  ],
+  {
+   "win": 0.018,
+   "death": 0.02,
+   "down": 0.793,
+   "inj": 6.575,
+   "fled": 0.04,
+   "rounds": 24.913,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Sand gazelle (buck)",
+  [
+   "Sand gazelle (buck)",
+   "Sand gazelle (buck)"
+  ],
+  {
+   "win": 0.0,
+   "death": 0.097,
+   "down": 0.765,
+   "inj": 7.82,
+   "fled": 0.007,
+   "rounds": 2.158,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two Sand gazelle (doe)",
+  [
+   "Sand gazelle (doe)",
+   "Sand gazelle (doe)"
+  ],
+  {
+   "win": 0.005,
+   "death": 0.017,
+   "down": 0.182,
+   "inj": 7.03,
+   "fled": 0.029,
+   "rounds": 3.657,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Newborn camel calf + donkey foal (weeks old)",
+  [
+   "Camel calf (newborn)",
+   "Donkey foal (weeks old)"
+  ],
+  {
+   "win": 0.675,
+   "death": 0.0,
+   "down": 0.193,
+   "inj": 2.5,
+   "fled": 0.62,
+   "rounds": 25.027,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Goat kid + lamb",
+  [
+   "Goat kid (weaned, strayed)",
+   "Lamb (weaned, strayed)"
+  ],
+  {
+   "win": 0.658,
+   "death": 0.0,
+   "down": 0.243,
+   "inj": 2.267,
+   "fled": 0.611,
+   "rounds": 40.562,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Feral donkey foal + donkey foal (weeks old)",
+  [
+   "Feral donkey foal",
+   "Donkey foal (weeks old)"
+  ],
+  {
+   "win": 0.403,
+   "death": 0.002,
+   "down": 0.382,
+   "inj": 4.295,
+   "fled": 0.441,
+   "rounds": 16.093,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Yearling feral donkey + feral donkey foal",
+  [
+   "Feral donkey (yearling)",
+   "Feral donkey foal"
+  ],
+  {
+   "win": 0.27,
+   "death": 0.005,
+   "down": 0.435,
+   "inj": 5.373,
+   "fled": 0.333,
+   "rounds": 10.055,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Gazelle doe + fawn",
+  [
+   "Sand gazelle (doe)",
+   "Gazelle fawn (newborn)"
+  ],
+  {
+   "win": 0.053,
+   "death": 0.0,
+   "down": 0.197,
+   "inj": 5.945,
+   "fled": 0.058,
+   "rounds": 7.513,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Gazelle buck + doe",
+  [
+   "Sand gazelle (buck)",
+   "Sand gazelle (doe)"
+  ],
+  {
+   "win": 0.005,
+   "death": 0.052,
+   "down": 0.58,
+   "inj": 7.602,
+   "fled": 0.023,
+   "rounds": 2.845,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Vulture + yearling hyena",
+  [
+   "Lappet-faced vulture",
+   "Striped hyena (yearling)"
+  ],
+  {
+   "win": 0.0,
+   "death": 0.12,
+   "down": 0.898,
+   "inj": 8.34,
+   "fled": 0.003,
+   "rounds": 2.435,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Honey badger + young",
+  [
+   "Honey badger",
+   "Honey badger (young)"
+  ],
+  {
+   "win": 0.0,
+   "death": 0.007,
+   "down": 0.462,
+   "inj": 6.502,
+   "fled": 0.001,
+   "rounds": 3.128,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Oryx calf + oryx calf (weeks old)",
+  [
+   "Oryx calf",
+   "Oryx calf (weeks old)"
+  ],
+  {
+   "win": 0.218,
+   "death": 0.0,
+   "down": 0.165,
+   "inj": 5.202,
+   "fled": 0.269,
+   "rounds": 14.832,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Two ostrich chicks",
+  [
+   "Ostrich chick",
+   "Ostrich chick"
+  ],
+  {
+   "win": 0.003,
+   "death": 0.107,
+   "down": 0.908,
+   "inj": 8.045,
+   "fled": 0.017,
+   "rounds": 2.207,
+   "surprised": 0.298
+  }
+ ],
+ [
+  "Ram + lamb + goat kid",
+  [
+   "Ram (herder's, fat-tailed)",
+   "Lamb (weaned, strayed)",
+   "Goat kid (weaned, strayed)"
+  ],
+  {
+   "win": 0.087,
+   "death": 0.01,
+   "down": 0.683,
+   "inj": 5.725,
+   "fled": 0.193,
+   "rounds": 30.455,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Dabb lizard + Egyptian dabb",
+  [
+   "Dabb lizard",
+   "Egyptian dabb"
+  ],
+  {
+   "win": 0.002,
+   "death": 0.0,
+   "down": 0.35,
+   "inj": 5.82,
+   "fled": 0.0,
+   "rounds": 15.202,
+   "surprised": 0.617
+  }
+ ],
+ [
+  "Two yearling hyenas",
+  [
+   "Striped hyena (yearling)",
+   "Striped hyena (yearling)"
+  ],
+  {
+   "win": 0.0,
+   "death": 0.137,
+   "down": 0.902,
+   "inj": 8.45,
+   "fled": 0.002,
+   "rounds": 1.848,
+   "surprised": 0.0
+  }
+ ],
+ [
+  "Camel calf + newborn camel calf",
+  [
+   "Camel calf",
+   "Camel calf (newborn)"
+  ],
+  {
+   "win": 0.153,
+   "death": 0.0,
+   "down": 0.153,
+   "inj": 5.573,
+   "fled": 0.183,
+   "rounds": 9.927,
+   "surprised": 0.0
+  }
+ ]
+]

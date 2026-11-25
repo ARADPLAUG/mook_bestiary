@@ -1,0 +1,3857 @@
+{
+ "sweep": [
+  [
+   "Oryx calf (weeks old)",
+   [
+    "Oryx calf (weeks old)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.91,
+      "death": 0.0,
+      "down": 0.047,
+      "inj": 0.937,
+      "fled": 0.847,
+      "rounds": 15.207,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Goat kid (weaned, strayed)",
+   [
+    "Goat kid (weaned, strayed)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.81,
+      "death": 0.0,
+      "down": 0.117,
+      "inj": 1.197,
+      "fled": 0.63,
+      "rounds": 29.89,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Gazelle fawn (newborn)",
+   [
+    "Gazelle fawn (newborn)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.667,
+      "death": 0.0,
+      "down": 0.19,
+      "inj": 2.74,
+      "fled": 0.227,
+      "rounds": 32.767,
+      "surprised": 0.717
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.957,
+      "death": 0.0,
+      "down": 0.127,
+      "inj": 1.007,
+      "fled": 0.36,
+      "rounds": 27.477,
+      "surprised": 0.56
+     }
+    ]
+   ]
+  ],
+  [
+   "Lamb (weaned, strayed)",
+   [
+    "Lamb (weaned, strayed)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.843,
+      "death": 0.0,
+      "down": 0.087,
+      "inj": 0.97,
+      "fled": 0.7,
+      "rounds": 22.743,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Camel calf (newborn)",
+   [
+    "Camel calf (newborn)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.883,
+      "death": 0.0,
+      "down": 0.083,
+      "inj": 1.317,
+      "fled": 0.623,
+      "rounds": 15.833,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Donkey foal (weeks old)",
+   [
+    "Donkey foal (weeks old)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.933,
+      "death": 0.0,
+      "down": 0.06,
+      "inj": 0.577,
+      "fled": 0.863,
+      "rounds": 13.89,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Dabb lizard",
+   [
+    "Dabb lizard"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.153,
+      "death": 0.0,
+      "down": 0.277,
+      "inj": 4.95,
+      "fled": 0.0,
+      "rounds": 19.937,
+      "surprised": 0.71
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.453,
+      "death": 0.0,
+      "down": 0.337,
+      "inj": 3.767,
+      "fled": 0.003,
+      "rounds": 28.7,
+      "surprised": 0.58
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.853,
+      "death": 0.0,
+      "down": 0.293,
+      "inj": 1.939,
+      "fled": 0.003,
+      "rounds": 26.51,
+      "surprised": 0.44
+     }
+    ]
+   ]
+  ],
+  [
+   "Camel calf",
+   [
+    "Camel calf"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.307,
+      "death": 0.0,
+      "down": 0.067,
+      "inj": 4.973,
+      "fled": 0.283,
+      "rounds": 7.597,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.833,
+      "death": 0.0,
+      "down": 0.07,
+      "inj": 2.075,
+      "fled": 0.573,
+      "rounds": 7.727,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Egyptian dabb",
+   [
+    "Egyptian dabb"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.33,
+      "death": 0.0,
+      "down": 0.22,
+      "inj": 4.67,
+      "fled": 0.023,
+      "rounds": 37.247,
+      "surprised": 0.683
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.673,
+      "death": 0.003,
+      "down": 0.233,
+      "inj": 2.913,
+      "fled": 0.02,
+      "rounds": 39.18,
+      "surprised": 0.593
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.977,
+      "death": 0.003,
+      "down": 0.153,
+      "inj": 1.177,
+      "fled": 0.027,
+      "rounds": 26.713,
+      "surprised": 0.417
+     }
+    ]
+   ]
+  ],
+  [
+   "Feral donkey foal",
+   [
+    "Feral donkey foal"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.63,
+      "death": 0.0,
+      "down": 0.257,
+      "inj": 2.98,
+      "fled": 0.487,
+      "rounds": 10.353,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.893,
+      "death": 0.0,
+      "down": 0.183,
+      "inj": 1.247,
+      "fled": 0.61,
+      "rounds": 8.803,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Oryx calf",
+   [
+    "Oryx calf"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.413,
+      "death": 0.0,
+      "down": 0.1,
+      "inj": 4.38,
+      "fled": 0.357,
+      "rounds": 10.893,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.883,
+      "death": 0.0,
+      "down": 0.06,
+      "inj": 1.705,
+      "fled": 0.65,
+      "rounds": 9.283,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Houbara bustard",
+   [
+    "Houbara bustard"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.44,
+      "death": 0.0,
+      "down": 0.203,
+      "inj": 3.953,
+      "fled": 0.38,
+      "rounds": 15.987,
+      "surprised": 0.563
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.867,
+      "death": 0.0,
+      "down": 0.147,
+      "inj": 1.808,
+      "fled": 0.823,
+      "rounds": 16.97,
+      "surprised": 0.38
+     }
+    ]
+   ]
+  ],
+  [
+   "Feral donkey (yearling)",
+   [
+    "Feral donkey (yearling)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.71,
+      "death": 0.0,
+      "down": 0.22,
+      "inj": 2.557,
+      "fled": 0.703,
+      "rounds": 7.783,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.903,
+      "death": 0.003,
+      "down": 0.163,
+      "inj": 1.11,
+      "fled": 0.883,
+      "rounds": 6.577,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Sand gazelle (doe)",
+   [
+    "Sand gazelle (doe)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.167,
+      "death": 0.0,
+      "down": 0.07,
+      "inj": 5.853,
+      "fled": 0.157,
+      "rounds": 6.383,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.667,
+      "death": 0.0,
+      "down": 0.053,
+      "inj": 3.217,
+      "fled": 0.64,
+      "rounds": 6.82,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.96,
+      "death": 0.0,
+      "down": 0.033,
+      "inj": 1.004,
+      "fled": 0.873,
+      "rounds": 4.34,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Nubian ibex (yearling)",
+   [
+    "Nubian ibex (yearling)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.25,
+      "death": 0.0,
+      "down": 0.42,
+      "inj": 5.263,
+      "fled": 0.23,
+      "rounds": 5.97,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.677,
+      "death": 0.0,
+      "down": 0.367,
+      "inj": 2.88,
+      "fled": 0.543,
+      "rounds": 7.003,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.95,
+      "death": 0.0,
+      "down": 0.267,
+      "inj": 1.133,
+      "fled": 0.633,
+      "rounds": 6.193,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Lappet-faced vulture",
+   [
+    "Lappet-faced vulture"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.283,
+      "death": 0.02,
+      "down": 0.62,
+      "inj": 5.287,
+      "fled": 0.243,
+      "rounds": 5.997,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.59,
+      "death": 0.013,
+      "down": 0.513,
+      "inj": 3.445,
+      "fled": 0.447,
+      "rounds": 7.35,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.963,
+      "death": 0.01,
+      "down": 0.267,
+      "inj": 0.893,
+      "fled": 0.59,
+      "rounds": 5.703,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Feral dog",
+   [
+    "Feral dog"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.41,
+      "death": 0.0,
+      "down": 0.113,
+      "inj": 4.237,
+      "fled": 0.377,
+      "rounds": 7.573,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.75,
+      "death": 0.0,
+      "down": 0.143,
+      "inj": 2.213,
+      "fled": 0.617,
+      "rounds": 7.523,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.957,
+      "death": 0.0,
+      "down": 0.1,
+      "inj": 0.822,
+      "fled": 0.637,
+      "rounds": 5.927,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Desert monitor (young)",
+   [
+    "Desert monitor (young)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.027,
+      "death": 0.003,
+      "down": 0.263,
+      "inj": 6.06,
+      "fled": 0.0,
+      "rounds": 5.843,
+      "surprised": 0.85
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.1,
+      "death": 0.003,
+      "down": 0.44,
+      "inj": 5.815,
+      "fled": 0.0,
+      "rounds": 11.747,
+      "surprised": 0.723
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.473,
+      "death": 0.007,
+      "down": 0.507,
+      "inj": 4.281,
+      "fled": 0.0,
+      "rounds": 19.54,
+      "surprised": 0.56
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.913,
+      "death": 0.0,
+      "down": 0.33,
+      "inj": 1.857,
+      "fled": 0.0,
+      "rounds": 17.09,
+      "surprised": 0.407
+     }
+    ]
+   ]
+  ],
+  [
+   "Ostrich chick",
+   [
+    "Ostrich chick"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.047,
+      "death": 0.02,
+      "down": 0.817,
+      "inj": 6.72,
+      "fled": 0.033,
+      "rounds": 3.183,
+      "surprised": 0.537
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.223,
+      "death": 0.057,
+      "down": 0.813,
+      "inj": 5.852,
+      "fled": 0.19,
+      "rounds": 5.767,
+      "surprised": 0.307
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.62,
+      "death": 0.063,
+      "down": 0.713,
+      "inj": 3.808,
+      "fled": 0.46,
+      "rounds": 7.797,
+      "surprised": 0.18
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.96,
+      "death": 0.023,
+      "down": 0.4,
+      "inj": 1.026,
+      "fled": 0.593,
+      "rounds": 5.343,
+      "surprised": 0.097
+     }
+    ]
+   ]
+  ],
+  [
+   "Sand gazelle (buck)",
+   [
+    "Sand gazelle (buck)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.11,
+      "death": 0.017,
+      "down": 0.597,
+      "inj": 6.34,
+      "fled": 0.107,
+      "rounds": 3.75,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.397,
+      "death": 0.007,
+      "down": 0.647,
+      "inj": 4.562,
+      "fled": 0.387,
+      "rounds": 5.18,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.89,
+      "death": 0.007,
+      "down": 0.377,
+      "inj": 1.65,
+      "fled": 0.83,
+      "rounds": 3.803,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Striped hyena (yearling)",
+   [
+    "Striped hyena (yearling)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.05,
+      "death": 0.057,
+      "down": 0.777,
+      "inj": 7.13,
+      "fled": 0.003,
+      "rounds": 3.843,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.153,
+      "death": 0.083,
+      "down": 0.863,
+      "inj": 6.722,
+      "fled": 0.0,
+      "rounds": 5.547,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.467,
+      "death": 0.14,
+      "down": 0.83,
+      "inj": 4.939,
+      "fled": 0.007,
+      "rounds": 8.37,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.953,
+      "death": 0.053,
+      "down": 0.62,
+      "inj": 1.567,
+      "fled": 0.007,
+      "rounds": 6.757,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Ram (herder's, fat-tailed)",
+   [
+    "Ram (herder's, fat-tailed)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.243,
+      "death": 0.01,
+      "down": 0.617,
+      "inj": 5.003,
+      "fled": 0.15,
+      "rounds": 41.353,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.47,
+      "death": 0.003,
+      "down": 0.59,
+      "inj": 3.982,
+      "fled": 0.273,
+      "rounds": 63.487,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.85,
+      "death": 0.007,
+      "down": 0.42,
+      "inj": 1.756,
+      "fled": 0.52,
+      "rounds": 59.613,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Honey badger (young)",
+   [
+    "Honey badger (young)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.053,
+      "death": 0.0,
+      "down": 0.317,
+      "inj": 5.943,
+      "fled": 0.0,
+      "rounds": 5.597,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.16,
+      "death": 0.0,
+      "down": 0.5,
+      "inj": 5.387,
+      "fled": 0.0,
+      "rounds": 9.993,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.53,
+      "death": 0.0,
+      "down": 0.513,
+      "inj": 3.788,
+      "fled": 0.013,
+      "rounds": 14.35,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.937,
+      "death": 0.0,
+      "down": 0.367,
+      "inj": 1.532,
+      "fled": 0.013,
+      "rounds": 12.01,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Honey badger",
+   [
+    "Honey badger"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.05,
+      "death": 0.0,
+      "down": 0.373,
+      "inj": 5.97,
+      "fled": 0.0,
+      "rounds": 5.823,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.187,
+      "death": 0.0,
+      "down": 0.48,
+      "inj": 5.302,
+      "fled": 0.0,
+      "rounds": 9.71,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.553,
+      "death": 0.003,
+      "down": 0.513,
+      "inj": 3.731,
+      "fled": 0.01,
+      "rounds": 13.9,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.93,
+      "death": 0.0,
+      "down": 0.367,
+      "inj": 1.589,
+      "fled": 0.01,
+      "rounds": 11.997,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Jackal (young)",
+   [
+    "Jackal (young)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.003,
+      "death": 0.023,
+      "down": 0.837,
+      "inj": 7.253,
+      "fled": 0.003,
+      "rounds": 2.28,
+      "surprised": 0.89
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.047,
+      "death": 0.09,
+      "down": 0.94,
+      "inj": 7.02,
+      "fled": 0.037,
+      "rounds": 4.373,
+      "surprised": 0.86
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.19,
+      "death": 0.113,
+      "down": 0.92,
+      "inj": 6.223,
+      "fled": 0.09,
+      "rounds": 8.42,
+      "surprised": 0.747
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.547,
+      "death": 0.123,
+      "down": 0.867,
+      "inj": 4.56,
+      "fled": 0.24,
+      "rounds": 12.413,
+      "surprised": 0.667
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.973,
+      "death": 0.133,
+      "down": 0.757,
+      "inj": 1.594,
+      "fled": 0.317,
+      "rounds": 9.547,
+      "surprised": 0.567
+     }
+    ]
+   ]
+  ],
+  [
+   "Desert wolf (young)",
+   [
+    "Desert wolf (young)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.057,
+      "down": 0.82,
+      "inj": 7.29,
+      "fled": 0.0,
+      "rounds": 2.22,
+      "surprised": 0.907
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.027,
+      "death": 0.083,
+      "down": 0.95,
+      "inj": 7.132,
+      "fled": 0.0,
+      "rounds": 4.45,
+      "surprised": 0.853
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.153,
+      "death": 0.123,
+      "down": 0.943,
+      "inj": 6.553,
+      "fled": 0.01,
+      "rounds": 8.477,
+      "surprised": 0.727
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.557,
+      "death": 0.167,
+      "down": 0.883,
+      "inj": 4.69,
+      "fled": 0.007,
+      "rounds": 13.387,
+      "surprised": 0.693
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.987,
+      "death": 0.073,
+      "down": 0.777,
+      "inj": 1.564,
+      "fled": 0.003,
+      "rounds": 10.183,
+      "surprised": 0.52
+     }
+    ]
+   ]
+  ],
+  [
+   "Ostrich (yearling)",
+   [
+    "Ostrich (yearling)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.037,
+      "death": 0.303,
+      "down": 0.89,
+      "inj": 10.44,
+      "fled": 0.037,
+      "rounds": 1.947,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.21,
+      "death": 0.467,
+      "down": 0.843,
+      "inj": 8.97,
+      "fled": 0.21,
+      "rounds": 2.963,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.547,
+      "death": 0.503,
+      "down": 0.73,
+      "inj": 6.134,
+      "fled": 0.523,
+      "rounds": 4.25,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.907,
+      "death": 0.28,
+      "down": 0.54,
+      "inj": 1.9,
+      "fled": 0.653,
+      "rounds": 4.143,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Cheetah",
+   [
+    "Cheetah"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.003,
+      "death": 0.043,
+      "down": 0.797,
+      "inj": 7.257,
+      "fled": 0.003,
+      "rounds": 2.28,
+      "surprised": 0.957
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.01,
+      "death": 0.093,
+      "down": 0.957,
+      "inj": 7.167,
+      "fled": 0.007,
+      "rounds": 4.543,
+      "surprised": 0.957
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.123,
+      "death": 0.107,
+      "down": 0.963,
+      "inj": 6.668,
+      "fled": 0.093,
+      "rounds": 9.19,
+      "surprised": 0.923
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.62,
+      "death": 0.173,
+      "down": 0.933,
+      "inj": 4.724,
+      "fled": 0.247,
+      "rounds": 13.333,
+      "surprised": 0.89
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.997,
+      "death": 0.123,
+      "down": 0.877,
+      "inj": 1.738,
+      "fled": 0.257,
+      "rounds": 10.173,
+      "surprised": 0.847
+     }
+    ]
+   ]
+  ],
+  [
+   "Striped hyena",
+   [
+    "Striped hyena"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.017,
+      "death": 0.06,
+      "down": 0.83,
+      "inj": 7.683,
+      "fled": 0.003,
+      "rounds": 3.203,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.037,
+      "death": 0.103,
+      "down": 0.963,
+      "inj": 7.533,
+      "fled": 0.007,
+      "rounds": 6.07,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.14,
+      "death": 0.16,
+      "down": 0.95,
+      "inj": 6.666,
+      "fled": 0.003,
+      "rounds": 10.897,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.72,
+      "death": 0.133,
+      "down": 0.693,
+      "inj": 3.154,
+      "fled": 0.01,
+      "rounds": 12.237,
+      "surprised": 0.0
+     }
+    ],
+    [
+     16,
+     {
+      "win": 1.0,
+      "death": 0.04,
+      "down": 0.467,
+      "inj": 0.462,
+      "fled": 0.01,
+      "rounds": 5.273,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Oryx (yearling)",
+   [
+    "Oryx (yearling)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.013,
+      "death": 0.18,
+      "down": 0.907,
+      "inj": 8.9,
+      "fled": 0.013,
+      "rounds": 3.207,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.047,
+      "death": 0.393,
+      "down": 0.963,
+      "inj": 8.865,
+      "fled": 0.023,
+      "rounds": 5.517,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.177,
+      "death": 0.593,
+      "down": 0.93,
+      "inj": 8.094,
+      "fled": 0.02,
+      "rounds": 10.28,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.827,
+      "death": 0.313,
+      "down": 0.703,
+      "inj": 2.658,
+      "fled": 0.01,
+      "rounds": 9.127,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Ostrich (big male)",
+   [
+    "Ostrich (big male)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.07,
+      "death": 0.59,
+      "down": 0.85,
+      "inj": 14.367,
+      "fled": 0.07,
+      "rounds": 1.83,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.183,
+      "death": 0.763,
+      "down": 0.86,
+      "inj": 13.362,
+      "fled": 0.18,
+      "rounds": 2.783,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.497,
+      "death": 0.74,
+      "down": 0.77,
+      "inj": 9.456,
+      "fled": 0.497,
+      "rounds": 3.9,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.7,
+      "death": 0.513,
+      "down": 0.567,
+      "inj": 5.379,
+      "fled": 0.637,
+      "rounds": 7.287,
+      "surprised": 0.0
+     }
+    ],
+    [
+     16,
+     {
+      "win": 1.0,
+      "death": 0.363,
+      "down": 0.483,
+      "inj": 0.651,
+      "fled": 0.587,
+      "rounds": 3.07,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Oryx bull",
+   [
+    "Oryx bull"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.027,
+      "death": 0.343,
+      "down": 0.91,
+      "inj": 10.87,
+      "fled": 0.027,
+      "rounds": 2.397,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.04,
+      "death": 0.617,
+      "down": 0.98,
+      "inj": 11.057,
+      "fled": 0.04,
+      "rounds": 5.243,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.097,
+      "death": 0.847,
+      "down": 0.997,
+      "inj": 10.864,
+      "fled": 0.09,
+      "rounds": 9.423,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.313,
+      "death": 0.83,
+      "down": 0.893,
+      "inj": 8.842,
+      "fled": 0.067,
+      "rounds": 17.107,
+      "surprised": 0.0
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.997,
+      "death": 0.317,
+      "down": 0.597,
+      "inj": 0.857,
+      "fled": 0.0,
+      "rounds": 6.927,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Caracal",
+   [
+    "Caracal"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.023,
+      "down": 0.863,
+      "inj": 6.75,
+      "fled": 0.0,
+      "rounds": 2.43,
+      "surprised": 1.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.003,
+      "death": 0.053,
+      "down": 0.97,
+      "inj": 7.007,
+      "fled": 0.0,
+      "rounds": 5.127,
+      "surprised": 1.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.053,
+      "death": 0.087,
+      "down": 0.99,
+      "inj": 6.723,
+      "fled": 0.003,
+      "rounds": 10.627,
+      "surprised": 0.987
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.34,
+      "death": 0.133,
+      "down": 0.993,
+      "inj": 5.868,
+      "fled": 0.0,
+      "rounds": 19.22,
+      "surprised": 0.993
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.93,
+      "death": 0.097,
+      "down": 0.973,
+      "inj": 2.626,
+      "fled": 0.007,
+      "rounds": 18.483,
+      "surprised": 0.98
+     }
+    ]
+   ]
+  ],
+  [
+   "Camel bull (in rut)",
+   [
+    "Camel bull (in rut)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.003,
+      "death": 0.37,
+      "down": 0.92,
+      "inj": 11.44,
+      "fled": 0.003,
+      "rounds": 3.63,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.0,
+      "death": 0.53,
+      "down": 0.983,
+      "inj": 11.243,
+      "fled": 0.0,
+      "rounds": 7.48,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.02,
+      "death": 0.773,
+      "down": 0.993,
+      "inj": 10.988,
+      "fled": 0.007,
+      "rounds": 17.797,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.697,
+      "death": 0.703,
+      "down": 0.9,
+      "inj": 6.012,
+      "fled": 0.01,
+      "rounds": 58.343,
+      "surprised": 0.0
+     }
+    ],
+    [
+     16,
+     {
+      "win": 1.0,
+      "death": 0.077,
+      "down": 0.22,
+      "inj": 0.195,
+      "fled": 0.017,
+      "rounds": 11.917,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Jackal (big male)",
+   [
+    "Jackal (big male)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.077,
+      "down": 0.833,
+      "inj": 7.753,
+      "fled": 0.0,
+      "rounds": 1.777,
+      "surprised": 0.96
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.017,
+      "death": 0.173,
+      "down": 0.973,
+      "inj": 7.753,
+      "fled": 0.013,
+      "rounds": 3.47,
+      "surprised": 0.933
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.063,
+      "death": 0.307,
+      "down": 0.977,
+      "inj": 7.369,
+      "fled": 0.027,
+      "rounds": 6.973,
+      "surprised": 0.893
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.313,
+      "death": 0.423,
+      "down": 0.967,
+      "inj": 6.38,
+      "fled": 0.073,
+      "rounds": 12.683,
+      "surprised": 0.827
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.88,
+      "death": 0.353,
+      "down": 0.903,
+      "inj": 3.207,
+      "fled": 0.037,
+      "rounds": 14.31,
+      "surprised": 0.78
+     }
+    ]
+   ]
+  ],
+  [
+   "Crested porcupine",
+   [
+    "Crested porcupine"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.067,
+      "death": 0.157,
+      "down": 0.893,
+      "inj": 7.78,
+      "fled": 0.113,
+      "rounds": 10.357,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.19,
+      "death": 0.313,
+      "down": 0.95,
+      "inj": 7.205,
+      "fled": 0.197,
+      "rounds": 19.103,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.337,
+      "death": 0.34,
+      "down": 0.9,
+      "inj": 5.793,
+      "fled": 0.27,
+      "rounds": 32.137,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.847,
+      "death": 0.28,
+      "down": 0.883,
+      "inj": 3.421,
+      "fled": 0.433,
+      "rounds": 24.407,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Desert leopard (young)",
+   [
+    "Desert leopard (young)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.187,
+      "down": 0.933,
+      "inj": 9.1,
+      "fled": 0.0,
+      "rounds": 1.21,
+      "surprised": 0.997
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.0,
+      "death": 0.383,
+      "down": 1.0,
+      "inj": 9.272,
+      "fled": 0.0,
+      "rounds": 2.453,
+      "surprised": 0.997
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.0,
+      "death": 0.62,
+      "down": 1.0,
+      "inj": 9.374,
+      "fled": 0.0,
+      "rounds": 5.05,
+      "surprised": 0.98
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.03,
+      "death": 0.837,
+      "down": 1.0,
+      "inj": 9.185,
+      "fled": 0.003,
+      "rounds": 10.327,
+      "surprised": 0.973
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.533,
+      "death": 0.867,
+      "down": 0.99,
+      "inj": 6.791,
+      "fled": 0.0,
+      "rounds": 19.097,
+      "surprised": 0.953
+     }
+    ],
+    [
+     32,
+     {
+      "win": 1.0,
+      "death": 0.713,
+      "down": 0.98,
+      "inj": 1.902,
+      "fled": 0.0,
+      "rounds": 11.64,
+      "surprised": 0.94
+     }
+    ]
+   ]
+  ],
+  [
+   "Desert leopard",
+   [
+    "Desert leopard"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.293,
+      "down": 0.953,
+      "inj": 10.48,
+      "fled": 0.0,
+      "rounds": 1.113,
+      "surprised": 1.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.0,
+      "death": 0.467,
+      "down": 0.993,
+      "inj": 10.025,
+      "fled": 0.0,
+      "rounds": 2.27,
+      "surprised": 1.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.003,
+      "death": 0.737,
+      "down": 1.0,
+      "inj": 10.57,
+      "fled": 0.0,
+      "rounds": 4.493,
+      "surprised": 1.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.0,
+      "death": 0.933,
+      "down": 1.0,
+      "inj": 10.465,
+      "fled": 0.0,
+      "rounds": 9.253,
+      "surprised": 1.0
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.097,
+      "death": 0.987,
+      "down": 1.0,
+      "inj": 9.888,
+      "fled": 0.007,
+      "rounds": 20.643,
+      "surprised": 0.993
+     }
+    ],
+    [
+     32,
+     {
+      "win": 0.997,
+      "death": 0.92,
+      "down": 1.0,
+      "inj": 2.797,
+      "fled": 0.003,
+      "rounds": 15.003,
+      "surprised": 1.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Camel calf (newborn) + donkey foal (weeks old)",
+   [
+    "Camel calf (newborn)",
+    "Donkey foal (weeks old)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.727,
+      "death": 0.0,
+      "down": 0.137,
+      "inj": 2.46,
+      "fled": 0.683,
+      "rounds": 25.02,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.983,
+      "death": 0.0,
+      "down": 0.067,
+      "inj": 0.627,
+      "fled": 0.797,
+      "rounds": 15.15,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Erg lioness",
+   [
+    "Erg lioness"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.683,
+      "down": 0.967,
+      "inj": 14.947,
+      "fled": 0.0,
+      "rounds": 1.02,
+      "surprised": 0.98
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.007,
+      "death": 0.907,
+      "down": 0.993,
+      "inj": 15.828,
+      "fled": 0.007,
+      "rounds": 2.34,
+      "surprised": 0.997
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.0,
+      "death": 0.997,
+      "down": 1.0,
+      "inj": 15.599,
+      "fled": 0.0,
+      "rounds": 4.667,
+      "surprised": 0.987
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.013,
+      "death": 0.993,
+      "down": 1.0,
+      "inj": 14.819,
+      "fled": 0.003,
+      "rounds": 8.787,
+      "surprised": 0.97
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.067,
+      "death": 0.993,
+      "down": 0.997,
+      "inj": 13.955,
+      "fled": 0.0,
+      "rounds": 20.647,
+      "surprised": 0.963
+     }
+    ],
+    [
+     32,
+     {
+      "win": 1.0,
+      "death": 0.963,
+      "down": 0.983,
+      "inj": 3.512,
+      "fled": 0.01,
+      "rounds": 14.147,
+      "surprised": 0.93
+     }
+    ]
+   ]
+  ],
+  [
+   "Goat kid + lamb (strays)",
+   [
+    "Goat kid (weaned, strayed)",
+    "Lamb (weaned, strayed)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.65,
+      "death": 0.0,
+      "down": 0.237,
+      "inj": 2.333,
+      "fled": 0.587,
+      "rounds": 38.627,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.937,
+      "death": 0.0,
+      "down": 0.15,
+      "inj": 0.94,
+      "fled": 0.795,
+      "rounds": 31.783,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Two oryx calves (weeks old)",
+   [
+    "Oryx calf (weeks old)",
+    "Oryx calf (weeks old)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.78,
+      "death": 0.0,
+      "down": 0.17,
+      "inj": 1.94,
+      "fled": 0.782,
+      "rounds": 20.14,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.993,
+      "death": 0.0,
+      "down": 0.067,
+      "inj": 0.46,
+      "fled": 0.972,
+      "rounds": 10.407,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Feral donkey foal + donkey foal (weeks old)",
+   [
+    "Feral donkey foal",
+    "Donkey foal (weeks old)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.41,
+      "death": 0.01,
+      "down": 0.357,
+      "inj": 4.407,
+      "fled": 0.418,
+      "rounds": 17.74,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.863,
+      "death": 0.003,
+      "down": 0.217,
+      "inj": 1.635,
+      "fled": 0.763,
+      "rounds": 14.327,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Two dabb lizards",
+   [
+    "Dabb lizard",
+    "Dabb lizard"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.0,
+      "down": 0.367,
+      "inj": 5.753,
+      "fled": 0.0,
+      "rounds": 11.37,
+      "surprised": 0.59
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.053,
+      "death": 0.0,
+      "down": 0.493,
+      "inj": 5.477,
+      "fled": 0.0,
+      "rounds": 22.943,
+      "surprised": 0.4
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.473,
+      "death": 0.0,
+      "down": 0.5,
+      "inj": 3.888,
+      "fled": 0.0,
+      "rounds": 35.977,
+      "surprised": 0.253
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.94,
+      "death": 0.0,
+      "down": 0.37,
+      "inj": 1.591,
+      "fled": 0.002,
+      "rounds": 25.587,
+      "surprised": 0.127
+     }
+    ]
+   ]
+  ],
+  [
+   "Two feral dogs",
+   [
+    "Feral dog",
+    "Feral dog"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.07,
+      "death": 0.0,
+      "down": 0.303,
+      "inj": 5.993,
+      "fled": 0.115,
+      "rounds": 4.873,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.267,
+      "death": 0.0,
+      "down": 0.447,
+      "inj": 5.08,
+      "fled": 0.335,
+      "rounds": 9.237,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.737,
+      "death": 0.0,
+      "down": 0.363,
+      "inj": 2.744,
+      "fled": 0.598,
+      "rounds": 11.143,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 1.0,
+      "death": 0.0,
+      "down": 0.247,
+      "inj": 0.685,
+      "fled": 0.695,
+      "rounds": 6.197,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Three feral dogs",
+   [
+    "Feral dog",
+    "Feral dog",
+    "Feral dog"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.003,
+      "down": 0.487,
+      "inj": 6.763,
+      "fled": 0.013,
+      "rounds": 3.057,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.037,
+      "death": 0.02,
+      "down": 0.667,
+      "inj": 6.33,
+      "fled": 0.108,
+      "rounds": 6.593,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.383,
+      "death": 0.003,
+      "down": 0.737,
+      "inj": 4.932,
+      "fled": 0.459,
+      "rounds": 13.17,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.967,
+      "death": 0.007,
+      "down": 0.42,
+      "inj": 1.424,
+      "fled": 0.756,
+      "rounds": 9.43,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Gazelle doe + fawn",
+   [
+    "Sand gazelle (doe)",
+    "Gazelle fawn (newborn)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.047,
+      "death": 0.003,
+      "down": 0.21,
+      "inj": 6.14,
+      "fled": 0.06,
+      "rounds": 7.263,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.35,
+      "death": 0.0,
+      "down": 0.223,
+      "inj": 4.898,
+      "fled": 0.285,
+      "rounds": 16.523,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.817,
+      "death": 0.003,
+      "down": 0.187,
+      "inj": 2.265,
+      "fled": 0.535,
+      "rounds": 16.513,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Two lappet-faced vultures",
+   [
+    "Lappet-faced vulture",
+    "Lappet-faced vulture"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.047,
+      "death": 0.083,
+      "down": 0.82,
+      "inj": 7.56,
+      "fled": 0.092,
+      "rounds": 4.663,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.163,
+      "death": 0.11,
+      "down": 0.88,
+      "inj": 6.605,
+      "fled": 0.228,
+      "rounds": 8.617,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.68,
+      "death": 0.037,
+      "down": 0.657,
+      "inj": 3.402,
+      "fled": 0.535,
+      "rounds": 11.303,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.99,
+      "death": 0.02,
+      "down": 0.437,
+      "inj": 0.797,
+      "fled": 0.662,
+      "rounds": 6.053,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Feral donkey (yearling) + feral donkey foal",
+   [
+    "Feral donkey (yearling)",
+    "Feral donkey foal"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.253,
+      "death": 0.01,
+      "down": 0.457,
+      "inj": 5.31,
+      "fled": 0.332,
+      "rounds": 10.247,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.697,
+      "death": 0.0,
+      "down": 0.347,
+      "inj": 2.772,
+      "fled": 0.667,
+      "rounds": 12.25,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.967,
+      "death": 0.003,
+      "down": 0.233,
+      "inj": 0.903,
+      "fled": 0.823,
+      "rounds": 8.94,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Ram + lamb + goat kid",
+   [
+    "Ram (herder's, fat-tailed)",
+    "Lamb (weaned, strayed)",
+    "Goat kid (weaned, strayed)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.053,
+      "death": 0.013,
+      "down": 0.737,
+      "inj": 5.913,
+      "fled": 0.159,
+      "rounds": 28.317,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.273,
+      "death": 0.01,
+      "down": 0.74,
+      "inj": 4.925,
+      "fled": 0.409,
+      "rounds": 60.47,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.703,
+      "death": 0.007,
+      "down": 0.67,
+      "inj": 2.987,
+      "fled": 0.671,
+      "rounds": 82.823,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.95,
+      "death": 0.0,
+      "down": 0.363,
+      "inj": 0.858,
+      "fled": 0.748,
+      "rounds": 53.287,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Vulture + striped hyena (yearling) at a carcass",
+   [
+    "Lappet-faced vulture",
+    "Striped hyena (yearling)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.107,
+      "down": 0.88,
+      "inj": 7.907,
+      "fled": 0.005,
+      "rounds": 2.37,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.013,
+      "death": 0.173,
+      "down": 0.98,
+      "inj": 7.803,
+      "fled": 0.048,
+      "rounds": 4.403,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.233,
+      "death": 0.24,
+      "down": 0.933,
+      "inj": 6.507,
+      "fled": 0.177,
+      "rounds": 8.783,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.723,
+      "death": 0.183,
+      "down": 0.807,
+      "inj": 3.49,
+      "fled": 0.31,
+      "rounds": 10.513,
+      "surprised": 0.0
+     }
+    ],
+    [
+     16,
+     {
+      "win": 1.0,
+      "death": 0.053,
+      "down": 0.707,
+      "inj": 0.749,
+      "fled": 0.31,
+      "rounds": 5.73,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Two striped hyena yearlings",
+   [
+    "Striped hyena (yearling)",
+    "Striped hyena (yearling)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.12,
+      "down": 0.893,
+      "inj": 8.0,
+      "fled": 0.0,
+      "rounds": 1.723,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.003,
+      "death": 0.287,
+      "down": 0.98,
+      "inj": 8.543,
+      "fled": 0.002,
+      "rounds": 3.21,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.05,
+      "death": 0.407,
+      "down": 0.993,
+      "inj": 7.908,
+      "fled": 0.002,
+      "rounds": 6.453,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.413,
+      "death": 0.487,
+      "down": 0.967,
+      "inj": 6.019,
+      "fled": 0.008,
+      "rounds": 11.67,
+      "surprised": 0.0
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.98,
+      "death": 0.193,
+      "down": 0.847,
+      "inj": 1.492,
+      "fled": 0.012,
+      "rounds": 7.573,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Honey badger + young",
+   [
+    "Honey badger",
+    "Honey badger (young)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.003,
+      "death": 0.01,
+      "down": 0.487,
+      "inj": 6.587,
+      "fled": 0.007,
+      "rounds": 3.087,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.0,
+      "death": 0.013,
+      "down": 0.67,
+      "inj": 6.487,
+      "fled": 0.007,
+      "rounds": 5.857,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.06,
+      "death": 0.02,
+      "down": 0.877,
+      "inj": 6.222,
+      "fled": 0.003,
+      "rounds": 12.227,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.533,
+      "death": 0.01,
+      "down": 0.75,
+      "inj": 4.178,
+      "fled": 0.012,
+      "rounds": 20.29,
+      "surprised": 0.0
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.98,
+      "death": 0.003,
+      "down": 0.6,
+      "inj": 1.281,
+      "fled": 0.012,
+      "rounds": 13.267,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ],
+  [
+   "Two young jackals",
+   [
+    "Jackal (young)",
+    "Jackal (young)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.107,
+      "down": 0.93,
+      "inj": 8.317,
+      "fled": 0.002,
+      "rounds": 1.427,
+      "surprised": 0.83
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.007,
+      "death": 0.24,
+      "down": 0.993,
+      "inj": 8.142,
+      "fled": 0.02,
+      "rounds": 2.77,
+      "surprised": 0.71
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.017,
+      "death": 0.377,
+      "down": 0.99,
+      "inj": 8.043,
+      "fled": 0.05,
+      "rounds": 5.803,
+      "surprised": 0.58
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.253,
+      "death": 0.483,
+      "down": 0.97,
+      "inj": 6.818,
+      "fled": 0.152,
+      "rounds": 10.957,
+      "surprised": 0.387
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.74,
+      "death": 0.39,
+      "down": 0.93,
+      "inj": 3.819,
+      "fled": 0.248,
+      "rounds": 13.197,
+      "surprised": 0.33
+     }
+    ],
+    [
+     32,
+     {
+      "win": 0.997,
+      "death": 0.193,
+      "down": 0.87,
+      "inj": 0.934,
+      "fled": 0.265,
+      "rounds": 7.297,
+      "surprised": 0.207
+     }
+    ]
+   ]
+  ],
+  [
+   "Big male jackal + young jackal",
+   [
+    "Jackal (big male)",
+    "Jackal (young)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.147,
+      "down": 0.897,
+      "inj": 8.657,
+      "fled": 0.0,
+      "rounds": 1.3,
+      "surprised": 0.883
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.0,
+      "death": 0.277,
+      "down": 0.987,
+      "inj": 8.438,
+      "fled": 0.0,
+      "rounds": 2.42,
+      "surprised": 0.787
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.02,
+      "death": 0.46,
+      "down": 1.0,
+      "inj": 8.338,
+      "fled": 0.05,
+      "rounds": 4.97,
+      "surprised": 0.703
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.13,
+      "death": 0.633,
+      "down": 0.973,
+      "inj": 7.763,
+      "fled": 0.102,
+      "rounds": 9.923,
+      "surprised": 0.52
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.6,
+      "death": 0.58,
+      "down": 0.973,
+      "inj": 4.801,
+      "fled": 0.15,
+      "rounds": 14.107,
+      "surprised": 0.423
+     }
+    ],
+    [
+     32,
+     {
+      "win": 0.99,
+      "death": 0.37,
+      "down": 0.927,
+      "inj": 1.66,
+      "fled": 0.187,
+      "rounds": 10.067,
+      "surprised": 0.393
+     }
+    ]
+   ]
+  ],
+  [
+   "Three young desert wolves",
+   [
+    "Desert wolf (young)",
+    "Desert wolf (young)",
+    "Desert wolf (young)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.17,
+      "down": 0.91,
+      "inj": 8.7,
+      "fled": 0.0,
+      "rounds": 1.133,
+      "surprised": 0.78
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.0,
+      "death": 0.353,
+      "down": 0.993,
+      "inj": 8.972,
+      "fled": 0.001,
+      "rounds": 2.07,
+      "surprised": 0.67
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.0,
+      "death": 0.553,
+      "down": 1.0,
+      "inj": 8.573,
+      "fled": 0.0,
+      "rounds": 3.857,
+      "surprised": 0.447
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.01,
+      "death": 0.743,
+      "down": 1.0,
+      "inj": 8.382,
+      "fled": 0.001,
+      "rounds": 7.917,
+      "surprised": 0.33
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.41,
+      "death": 0.69,
+      "down": 0.99,
+      "inj": 6.004,
+      "fled": 0.001,
+      "rounds": 14.867,
+      "surprised": 0.213
+     }
+    ],
+    [
+     32,
+     {
+      "win": 0.967,
+      "death": 0.27,
+      "down": 0.923,
+      "inj": 1.445,
+      "fled": 0.003,
+      "rounds": 8.987,
+      "surprised": 0.103
+     }
+    ]
+   ]
+  ],
+  [
+   "Hyena pack: adult + 2 yearlings",
+   [
+    "Striped hyena",
+    "Striped hyena (yearling)",
+    "Striped hyena (yearling)"
+   ],
+   [
+    [
+     1,
+     {
+      "win": 0.0,
+      "death": 0.2,
+      "down": 0.892,
+      "inj": 9.0,
+      "fled": 0.0,
+      "rounds": 1.35,
+      "surprised": 0.0
+     }
+    ],
+    [
+     2,
+     {
+      "win": 0.0,
+      "death": 0.342,
+      "down": 1.0,
+      "inj": 8.654,
+      "fled": 0.0,
+      "rounds": 2.233,
+      "surprised": 0.0
+     }
+    ],
+    [
+     4,
+     {
+      "win": 0.0,
+      "death": 0.6,
+      "down": 1.0,
+      "inj": 8.698,
+      "fled": 0.0,
+      "rounds": 4.333,
+      "surprised": 0.0
+     }
+    ],
+    [
+     8,
+     {
+      "win": 0.042,
+      "death": 0.767,
+      "down": 1.0,
+      "inj": 8.471,
+      "fled": 0.006,
+      "rounds": 9.667,
+      "surprised": 0.0
+     }
+    ],
+    [
+     16,
+     {
+      "win": 0.6,
+      "death": 0.625,
+      "down": 0.983,
+      "inj": 4.96,
+      "fled": 0.006,
+      "rounds": 17.883,
+      "surprised": 0.0
+     }
+    ]
+   ]
+  ]
+ ],
+ "solo": [
+  [
+   "Camel calf (newborn) + donkey foal (weeks old)",
+   [
+    "Camel calf (newborn)",
+    "Donkey foal (weeks old)"
+   ],
+   {
+    "win": 0.688,
+    "death": 0.0,
+    "down": 0.186,
+    "inj": 2.585,
+    "fled": 0.651,
+    "rounds": 24.134,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Goat kid + lamb (strays)",
+   [
+    "Goat kid (weaned, strayed)",
+    "Lamb (weaned, strayed)"
+   ],
+   {
+    "win": 0.682,
+    "death": 0.0,
+    "down": 0.241,
+    "inj": 2.144,
+    "fled": 0.609,
+    "rounds": 38.597,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Two dabb lizards",
+   [
+    "Dabb lizard",
+    "Dabb lizard"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.0,
+    "down": 0.398,
+    "inj": 5.534,
+    "fled": 0.0,
+    "rounds": 11.424,
+    "surprised": 0.589
+   }
+  ],
+  [
+   "Two oryx calves (weeks old)",
+   [
+    "Oryx calf (weeks old)",
+    "Oryx calf (weeks old)"
+   ],
+   {
+    "win": 0.815,
+    "death": 0.0,
+    "down": 0.122,
+    "inj": 1.839,
+    "fled": 0.799,
+    "rounds": 20.363,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Two feral dogs",
+   [
+    "Feral dog",
+    "Feral dog"
+   ],
+   {
+    "win": 0.052,
+    "death": 0.0,
+    "down": 0.274,
+    "inj": 6.117,
+    "fled": 0.102,
+    "rounds": 4.894,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Feral donkey foal + donkey foal (weeks old)",
+   [
+    "Feral donkey foal",
+    "Donkey foal (weeks old)"
+   ],
+   {
+    "win": 0.361,
+    "death": 0.004,
+    "down": 0.389,
+    "inj": 4.447,
+    "fled": 0.393,
+    "rounds": 16.814,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Three feral dogs",
+   [
+    "Feral dog",
+    "Feral dog",
+    "Feral dog"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.0,
+    "down": 0.525,
+    "inj": 6.418,
+    "fled": 0.009,
+    "rounds": 2.986,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Gazelle doe + fawn",
+   [
+    "Sand gazelle (doe)",
+    "Gazelle fawn (newborn)"
+   ],
+   {
+    "win": 0.055,
+    "death": 0.003,
+    "down": 0.211,
+    "inj": 6.164,
+    "fled": 0.056,
+    "rounds": 7.376,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Two lappet-faced vultures",
+   [
+    "Lappet-faced vulture",
+    "Lappet-faced vulture"
+   ],
+   {
+    "win": 0.035,
+    "death": 0.086,
+    "down": 0.839,
+    "inj": 7.666,
+    "fled": 0.084,
+    "rounds": 4.55,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Feral donkey (yearling) + feral donkey foal",
+   [
+    "Feral donkey (yearling)",
+    "Feral donkey foal"
+   ],
+   {
+    "win": 0.239,
+    "death": 0.005,
+    "down": 0.465,
+    "inj": 5.463,
+    "fled": 0.324,
+    "rounds": 10.279,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Vulture + striped hyena (yearling) at a carcass",
+   [
+    "Lappet-faced vulture",
+    "Striped hyena (yearling)"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.155,
+    "down": 0.864,
+    "inj": 8.375,
+    "fled": 0.006,
+    "rounds": 2.409,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Two striped hyena yearlings",
+   [
+    "Striped hyena (yearling)",
+    "Striped hyena (yearling)"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.145,
+    "down": 0.882,
+    "inj": 8.37,
+    "fled": 0.001,
+    "rounds": 1.781,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Hyena pack: adult + 2 yearlings",
+   [
+    "Striped hyena",
+    "Striped hyena (yearling)",
+    "Striped hyena (yearling)"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.184,
+    "down": 0.905,
+    "inj": 8.764,
+    "fled": 0.0,
+    "rounds": 1.367,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Ram + lamb + goat kid",
+   [
+    "Ram (herder's, fat-tailed)",
+    "Lamb (weaned, strayed)",
+    "Goat kid (weaned, strayed)"
+   ],
+   {
+    "win": 0.094,
+    "death": 0.011,
+    "down": 0.69,
+    "inj": 5.605,
+    "fled": 0.188,
+    "rounds": 29.705,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Two young jackals",
+   [
+    "Jackal (young)",
+    "Jackal (young)"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.107,
+    "down": 0.89,
+    "inj": 7.965,
+    "fled": 0.002,
+    "rounds": 1.391,
+    "surprised": 0.85
+   }
+  ],
+  [
+   "Big male jackal + young jackal",
+   [
+    "Jackal (big male)",
+    "Jackal (young)"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.129,
+    "down": 0.919,
+    "inj": 8.428,
+    "fled": 0.0,
+    "rounds": 1.29,
+    "surprised": 0.882
+   }
+  ],
+  [
+   "Three young desert wolves",
+   [
+    "Desert wolf (young)",
+    "Desert wolf (young)",
+    "Desert wolf (young)"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.164,
+    "down": 0.902,
+    "inj": 8.655,
+    "fled": 0.0,
+    "rounds": 1.169,
+    "surprised": 0.775
+   }
+  ],
+  [
+   "Honey badger + young",
+   [
+    "Honey badger",
+    "Honey badger (young)"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.005,
+    "down": 0.459,
+    "inj": 6.55,
+    "fled": 0.001,
+    "rounds": 3.099,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Oryx calf (weeks old)",
+   [
+    "Oryx calf (weeks old)"
+   ],
+   {
+    "win": 0.934,
+    "death": 0.0,
+    "down": 0.054,
+    "inj": 0.895,
+    "fled": 0.874,
+    "rounds": 13.49,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Gazelle fawn (newborn)",
+   [
+    "Gazelle fawn (newborn)"
+   ],
+   {
+    "win": 0.701,
+    "death": 0.0,
+    "down": 0.169,
+    "inj": 2.478,
+    "fled": 0.274,
+    "rounds": 34.299,
+    "surprised": 0.73
+   }
+  ],
+  [
+   "Goat kid (weaned, strayed)",
+   [
+    "Goat kid (weaned, strayed)"
+   ],
+   {
+    "win": 0.841,
+    "death": 0.0,
+    "down": 0.102,
+    "inj": 1.205,
+    "fled": 0.65,
+    "rounds": 29.729,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Lamb (weaned, strayed)",
+   [
+    "Lamb (weaned, strayed)"
+   ],
+   {
+    "win": 0.885,
+    "death": 0.0,
+    "down": 0.085,
+    "inj": 0.955,
+    "fled": 0.765,
+    "rounds": 22.646,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Camel calf (newborn)",
+   [
+    "Camel calf (newborn)"
+   ],
+   {
+    "win": 0.884,
+    "death": 0.0,
+    "down": 0.072,
+    "inj": 1.371,
+    "fled": 0.623,
+    "rounds": 16.032,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Donkey foal (weeks old)",
+   [
+    "Donkey foal (weeks old)"
+   ],
+   {
+    "win": 0.945,
+    "death": 0.0,
+    "down": 0.051,
+    "inj": 0.504,
+    "fled": 0.9,
+    "rounds": 12.505,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Dabb lizard",
+   [
+    "Dabb lizard"
+   ],
+   {
+    "win": 0.159,
+    "death": 0.0,
+    "down": 0.297,
+    "inj": 4.994,
+    "fled": 0.0,
+    "rounds": 20.195,
+    "surprised": 0.729
+   }
+  ],
+  [
+   "Camel calf",
+   [
+    "Camel calf"
+   ],
+   {
+    "win": 0.351,
+    "death": 0.0,
+    "down": 0.048,
+    "inj": 4.74,
+    "fled": 0.3,
+    "rounds": 7.284,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Egyptian dabb",
+   [
+    "Egyptian dabb"
+   ],
+   {
+    "win": 0.31,
+    "death": 0.0,
+    "down": 0.204,
+    "inj": 4.68,
+    "fled": 0.01,
+    "rounds": 33.575,
+    "surprised": 0.689
+   }
+  ],
+  [
+   "Feral donkey foal",
+   [
+    "Feral donkey foal"
+   ],
+   {
+    "win": 0.603,
+    "death": 0.001,
+    "down": 0.275,
+    "inj": 3.051,
+    "fled": 0.487,
+    "rounds": 9.967,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Oryx calf",
+   [
+    "Oryx calf"
+   ],
+   {
+    "win": 0.405,
+    "death": 0.0,
+    "down": 0.069,
+    "inj": 4.485,
+    "fled": 0.351,
+    "rounds": 10.953,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Houbara bustard",
+   [
+    "Houbara bustard"
+   ],
+   {
+    "win": 0.43,
+    "death": 0.0,
+    "down": 0.186,
+    "inj": 4.0,
+    "fled": 0.372,
+    "rounds": 16.024,
+    "surprised": 0.545
+   }
+  ],
+  [
+   "Feral donkey (yearling)",
+   [
+    "Feral donkey (yearling)"
+   ],
+   {
+    "win": 0.674,
+    "death": 0.003,
+    "down": 0.221,
+    "inj": 2.666,
+    "fled": 0.665,
+    "rounds": 8.26,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Sand gazelle (doe)",
+   [
+    "Sand gazelle (doe)"
+   ],
+   {
+    "win": 0.204,
+    "death": 0.0,
+    "down": 0.034,
+    "inj": 5.611,
+    "fled": 0.201,
+    "rounds": 5.874,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Nubian ibex (yearling)",
+   [
+    "Nubian ibex (yearling)"
+   ],
+   {
+    "win": 0.261,
+    "death": 0.004,
+    "down": 0.422,
+    "inj": 5.164,
+    "fled": 0.236,
+    "rounds": 5.734,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Feral dog",
+   [
+    "Feral dog"
+   ],
+   {
+    "win": 0.466,
+    "death": 0.0,
+    "down": 0.107,
+    "inj": 3.954,
+    "fled": 0.445,
+    "rounds": 7.348,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Lappet-faced vulture",
+   [
+    "Lappet-faced vulture"
+   ],
+   {
+    "win": 0.305,
+    "death": 0.025,
+    "down": 0.6,
+    "inj": 5.218,
+    "fled": 0.27,
+    "rounds": 6.181,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Desert monitor (young)",
+   [
+    "Desert monitor (young)"
+   ],
+   {
+    "win": 0.028,
+    "death": 0.003,
+    "down": 0.279,
+    "inj": 6.046,
+    "fled": 0.0,
+    "rounds": 5.652,
+    "surprised": 0.802
+   }
+  ],
+  [
+   "Ostrich chick",
+   [
+    "Ostrich chick"
+   ],
+   {
+    "win": 0.043,
+    "death": 0.044,
+    "down": 0.811,
+    "inj": 7.091,
+    "fled": 0.037,
+    "rounds": 3.241,
+    "surprised": 0.491
+   }
+  ],
+  [
+   "Sand gazelle (buck)",
+   [
+    "Sand gazelle (buck)"
+   ],
+   {
+    "win": 0.106,
+    "death": 0.011,
+    "down": 0.59,
+    "inj": 6.207,
+    "fled": 0.105,
+    "rounds": 3.824,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Striped hyena (yearling)",
+   [
+    "Striped hyena (yearling)"
+   ],
+   {
+    "win": 0.036,
+    "death": 0.055,
+    "down": 0.833,
+    "inj": 7.271,
+    "fled": 0.003,
+    "rounds": 3.342,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Honey badger (young)",
+   [
+    "Honey badger (young)"
+   ],
+   {
+    "win": 0.059,
+    "death": 0.0,
+    "down": 0.306,
+    "inj": 5.87,
+    "fled": 0.001,
+    "rounds": 5.951,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Honey badger",
+   [
+    "Honey badger"
+   ],
+   {
+    "win": 0.062,
+    "death": 0.0,
+    "down": 0.364,
+    "inj": 5.939,
+    "fled": 0.001,
+    "rounds": 5.659,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Jackal (young)",
+   [
+    "Jackal (young)"
+   ],
+   {
+    "win": 0.005,
+    "death": 0.043,
+    "down": 0.82,
+    "inj": 7.338,
+    "fled": 0.003,
+    "rounds": 2.425,
+    "surprised": 0.892
+   }
+  ],
+  [
+   "Desert wolf (young)",
+   [
+    "Desert wolf (young)"
+   ],
+   {
+    "win": 0.004,
+    "death": 0.044,
+    "down": 0.805,
+    "inj": 7.256,
+    "fled": 0.0,
+    "rounds": 2.261,
+    "surprised": 0.91
+   }
+  ],
+  [
+   "Ostrich (yearling)",
+   [
+    "Ostrich (yearling)"
+   ],
+   {
+    "win": 0.044,
+    "death": 0.354,
+    "down": 0.868,
+    "inj": 10.606,
+    "fled": 0.044,
+    "rounds": 1.903,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Striped hyena",
+   [
+    "Striped hyena"
+   ],
+   {
+    "win": 0.009,
+    "death": 0.068,
+    "down": 0.831,
+    "inj": 7.564,
+    "fled": 0.001,
+    "rounds": 3.672,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Ram (herder's, fat-tailed)",
+   [
+    "Ram (herder's, fat-tailed)"
+   ],
+   {
+    "win": 0.244,
+    "death": 0.009,
+    "down": 0.58,
+    "inj": 5.086,
+    "fled": 0.158,
+    "rounds": 40.735,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Cheetah",
+   [
+    "Cheetah"
+   ],
+   {
+    "win": 0.003,
+    "death": 0.041,
+    "down": 0.799,
+    "inj": 7.14,
+    "fled": 0.003,
+    "rounds": 2.509,
+    "surprised": 0.98
+   }
+  ],
+  [
+   "Ostrich (big male)",
+   [
+    "Ostrich (big male)"
+   ],
+   {
+    "win": 0.045,
+    "death": 0.674,
+    "down": 0.876,
+    "inj": 14.929,
+    "fled": 0.045,
+    "rounds": 1.84,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Oryx (yearling)",
+   [
+    "Oryx (yearling)"
+   ],
+   {
+    "win": 0.005,
+    "death": 0.226,
+    "down": 0.925,
+    "inj": 9.232,
+    "fled": 0.004,
+    "rounds": 2.998,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Oryx bull",
+   [
+    "Oryx bull"
+   ],
+   {
+    "win": 0.01,
+    "death": 0.356,
+    "down": 0.901,
+    "inj": 11.21,
+    "fled": 0.009,
+    "rounds": 2.411,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Camel bull (in rut)",
+   [
+    "Camel bull (in rut)"
+   ],
+   {
+    "win": 0.003,
+    "death": 0.319,
+    "down": 0.904,
+    "inj": 11.139,
+    "fled": 0.0,
+    "rounds": 3.439,
+    "surprised": 0.0
+   }
+  ],
+  [
+   "Caracal",
+   [
+    "Caracal"
+   ],
+   {
+    "win": 0.001,
+    "death": 0.014,
+    "down": 0.816,
+    "inj": 6.794,
+    "fled": 0.001,
+    "rounds": 2.534,
+    "surprised": 1.0
+   }
+  ],
+  [
+   "Jackal (big male)",
+   [
+    "Jackal (big male)"
+   ],
+   {
+    "win": 0.003,
+    "death": 0.092,
+    "down": 0.868,
+    "inj": 7.933,
+    "fled": 0.003,
+    "rounds": 1.99,
+    "surprised": 0.968
+   }
+  ],
+  [
+   "Desert leopard (young)",
+   [
+    "Desert leopard (young)"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.209,
+    "down": 0.919,
+    "inj": 9.432,
+    "fled": 0.0,
+    "rounds": 1.419,
+    "surprised": 0.994
+   }
+  ],
+  [
+   "Desert leopard",
+   [
+    "Desert leopard"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.309,
+    "down": 0.941,
+    "inj": 10.768,
+    "fled": 0.0,
+    "rounds": 1.126,
+    "surprised": 1.0
+   }
+  ],
+  [
+   "Erg lioness",
+   [
+    "Erg lioness"
+   ],
+   {
+    "win": 0.0,
+    "death": 0.693,
+    "down": 0.932,
+    "inj": 15.849,
+    "fled": 0.0,
+    "rounds": 1.156,
+    "surprised": 0.996
+   }
+  ],
+  [
+   "Crested porcupine",
+   [
+    "Crested porcupine"
+   ],
+   {
+    "win": 0.068,
+    "death": 0.193,
+    "down": 0.891,
+    "inj": 8.17,
+    "fled": 0.099,
+    "rounds": 10.351,
+    "surprised": 0.0
+   }
+  ]
+ ]
+}

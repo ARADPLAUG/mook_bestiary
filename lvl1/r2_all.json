@@ -1,0 +1,189 @@
+{
+ "Addax calf (hours old)": {
+  "win": 0.927,
+  "death": 0.0,
+  "down": 0.067,
+  "inj": 0.569,
+  "fled": 0.807,
+  "rounds": 18.609,
+  "surprised": 0.0,
+  "implied": 1.8383155207731903,
+  "budget": 2
+ },
+ "Addax calf (newborn)": {
+  "win": 0.872,
+  "death": 0.0,
+  "down": 0.087,
+  "inj": 1.268,
+  "fled": 0.795,
+  "rounds": 21.202,
+  "surprised": 0.0,
+  "implied": 2.3490733243232462,
+  "budget": 2
+ },
+ "Addax calf (weeks old)": {
+  "win": 0.785,
+  "death": 0.0,
+  "down": 0.095,
+  "inj": 2.047,
+  "fled": 0.619,
+  "rounds": 20.931,
+  "surprised": 0.0,
+  "implied": 3.002896745706713,
+  "budget": 3
+ },
+ "Addax calf (months old)": {
+  "win": 0.377,
+  "death": 0.001,
+  "down": 0.089,
+  "inj": 4.7,
+  "fled": 0.327,
+  "rounds": 12.471,
+  "surprised": 0.0,
+  "implied": 6.0933276344692455,
+  "budget": 6
+ },
+ "Addax (yearling)": {
+  "win": 0.061,
+  "death": 0.047,
+  "down": 0.759,
+  "inj": 7.041,
+  "fled": 0.047,
+  "rounds": 5.283,
+  "surprised": 0.0,
+  "implied": 14.669828168779027,
+  "budget": 14
+ },
+ "Addax cow": {
+  "win": 0.04,
+  "death": 0.223,
+  "down": 0.879,
+  "inj": 8.901,
+  "fled": 0.039,
+  "rounds": 2.999,
+  "surprised": 0.0,
+  "implied": 17.472709522347387,
+  "budget": 16
+ },
+ "Addax bull": {
+  "win": 0.0,
+  "death": 0.319,
+  "down": 0.921,
+  "inj": 10.097,
+  "fled": 0.0,
+  "rounds": 2.791,
+  "surprised": 0.0,
+  "implied": 187.82614926995038,
+  "budget": 16
+ },
+ "Dorcas gazelle fawn (newborn)": {
+  "win": 0.473,
+  "death": 0.0,
+  "down": 0.271,
+  "inj": 3.6,
+  "fled": 0.278,
+  "rounds": 28.323,
+  "surprised": 0.9,
+  "implied": 5.217398985474373,
+  "budget": 5
+ },
+ "Dorcas gazelle fawn (weeks old)": {
+  "win": 0.651,
+  "death": 0.0,
+  "down": 0.151,
+  "inj": 2.438,
+  "fled": 0.431,
+  "rounds": 32.446,
+  "surprised": 0.0,
+  "implied": 3.9117701337187922,
+  "budget": 4
+ },
+ "Dorcas gazelle doe": {
+  "win": 0.35,
+  "death": 0.003,
+  "down": 0.345,
+  "inj": 4.499,
+  "fled": 0.302,
+  "rounds": 11.922,
+  "surprised": 0.0,
+  "implied": 6.379910928544613,
+  "budget": 6
+ },
+ "Dorcas gazelle buck": {
+  "win": 0.122,
+  "death": 0.01,
+  "down": 0.606,
+  "inj": 6.066,
+  "fled": 0.068,
+  "rounds": 8.091,
+  "surprised": 0.0,
+  "implied": 10.874883291190702,
+  "budget": 10
+ },
+ "Arabian bustard (hen)": {
+  "win": 0.358,
+  "death": 0.0,
+  "down": 0.257,
+  "inj": 4.315,
+  "fled": 0.266,
+  "rounds": 23.116,
+  "surprised": 0.792,
+  "implied": 6.2926415998935,
+  "budget": 6
+ },
+ "Arabian bustard (male)": {
+  "win": 0.212,
+  "death": 0.0,
+  "down": 0.271,
+  "inj": 4.941,
+  "fled": 0.166,
+  "rounds": 16.319,
+  "surprised": 0.798,
+  "implied": 8.384060367389337,
+  "budget": 8
+ },
+ "Cape hare": {
+  "win": 0.458,
+  "death": 0.0,
+  "down": 0.272,
+  "inj": 3.647,
+  "fled": 0.246,
+  "rounds": 29.891,
+  "surprised": 0.898,
+  "implied": 5.342725264849879,
+  "budget": 5
+ },
+ "Spurred tortoise (half-grown)": {
+  "win": 0.507,
+  "death": 0.0,
+  "down": 0.167,
+  "inj": 2.753,
+  "fled": 0.0,
+  "rounds": 55.418,
+  "surprised": 0.0,
+  "implied": 4.945181015124541,
+  "budget": 5
+ },
+ "Spurred tortoise (adult)": {
+  "win": 0.381,
+  "death": 0.0,
+  "down": 0.223,
+  "inj": 3.242,
+  "fled": 0.0,
+  "rounds": 76.305,
+  "surprised": 0.0,
+  "implied": 6.052692573054332,
+  "budget": 6
+ },
+ "Diadem snake": {
+  "win": 0.143,
+  "death": 0.0,
+  "down": 0.253,
+  "inj": 5.191,
+  "fled": 0.122,
+  "rounds": 14.453,
+  "surprised": 0.842,
+  "implied": 10.118808299597903,
+  "budget": 10
+ }
+}

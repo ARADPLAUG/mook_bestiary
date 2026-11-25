@@ -1,0 +1,190 @@
+{
+ "Two Camel calf": [
+  "Camel calf",
+  "Camel calf"
+ ],
+ "Two Camel calf (newborn)": [
+  "Camel calf (newborn)",
+  "Camel calf (newborn)"
+ ],
+ "Three Camel calf (newborn)": [
+  "Camel calf (newborn)",
+  "Camel calf (newborn)",
+  "Camel calf (newborn)"
+ ],
+ "Two Dabb lizard": [
+  "Dabb lizard",
+  "Dabb lizard"
+ ],
+ "Two Donkey foal (weeks old)": [
+  "Donkey foal (weeks old)",
+  "Donkey foal (weeks old)"
+ ],
+ "Three Donkey foal (weeks old)": [
+  "Donkey foal (weeks old)",
+  "Donkey foal (weeks old)",
+  "Donkey foal (weeks old)"
+ ],
+ "Two Egyptian dabb": [
+  "Egyptian dabb",
+  "Egyptian dabb"
+ ],
+ "Two Feral dog": [
+  "Feral dog",
+  "Feral dog"
+ ],
+ "Three Feral dog": [
+  "Feral dog",
+  "Feral dog",
+  "Feral dog"
+ ],
+ "Two Feral donkey (yearling)": [
+  "Feral donkey (yearling)",
+  "Feral donkey (yearling)"
+ ],
+ "Three Feral donkey (yearling)": [
+  "Feral donkey (yearling)",
+  "Feral donkey (yearling)",
+  "Feral donkey (yearling)"
+ ],
+ "Two Feral donkey foal": [
+  "Feral donkey foal",
+  "Feral donkey foal"
+ ],
+ "Three Feral donkey foal": [
+  "Feral donkey foal",
+  "Feral donkey foal",
+  "Feral donkey foal"
+ ],
+ "Two Gazelle fawn (newborn)": [
+  "Gazelle fawn (newborn)",
+  "Gazelle fawn (newborn)"
+ ],
+ "Three Gazelle fawn (newborn)": [
+  "Gazelle fawn (newborn)",
+  "Gazelle fawn (newborn)",
+  "Gazelle fawn (newborn)"
+ ],
+ "Two Goat kid (weaned, strayed)": [
+  "Goat kid (weaned, strayed)",
+  "Goat kid (weaned, strayed)"
+ ],
+ "Three Goat kid (weaned, strayed)": [
+  "Goat kid (weaned, strayed)",
+  "Goat kid (weaned, strayed)",
+  "Goat kid (weaned, strayed)"
+ ],
+ "Two Houbara bustard": [
+  "Houbara bustard",
+  "Houbara bustard"
+ ],
+ "Three Houbara bustard": [
+  "Houbara bustard",
+  "Houbara bustard",
+  "Houbara bustard"
+ ],
+ "Two Lamb (weaned, strayed)": [
+  "Lamb (weaned, strayed)",
+  "Lamb (weaned, strayed)"
+ ],
+ "Three Lamb (weaned, strayed)": [
+  "Lamb (weaned, strayed)",
+  "Lamb (weaned, strayed)",
+  "Lamb (weaned, strayed)"
+ ],
+ "Two Lappet-faced vulture": [
+  "Lappet-faced vulture",
+  "Lappet-faced vulture"
+ ],
+ "Two Nubian ibex (yearling)": [
+  "Nubian ibex (yearling)",
+  "Nubian ibex (yearling)"
+ ],
+ "Two Oryx calf": [
+  "Oryx calf",
+  "Oryx calf"
+ ],
+ "Three Oryx calf": [
+  "Oryx calf",
+  "Oryx calf",
+  "Oryx calf"
+ ],
+ "Two Oryx calf (weeks old)": [
+  "Oryx calf (weeks old)",
+  "Oryx calf (weeks old)"
+ ],
+ "Three Oryx calf (weeks old)": [
+  "Oryx calf (weeks old)",
+  "Oryx calf (weeks old)",
+  "Oryx calf (weeks old)"
+ ],
+ "Two Ram (herder's, fat-tailed)": [
+  "Ram (herder's, fat-tailed)",
+  "Ram (herder's, fat-tailed)"
+ ],
+ "Two Sand gazelle (buck)": [
+  "Sand gazelle (buck)",
+  "Sand gazelle (buck)"
+ ],
+ "Two Sand gazelle (doe)": [
+  "Sand gazelle (doe)",
+  "Sand gazelle (doe)"
+ ],
+ "Newborn camel calf + donkey foal (weeks old)": [
+  "Camel calf (newborn)",
+  "Donkey foal (weeks old)"
+ ],
+ "Goat kid + lamb": [
+  "Goat kid (weaned, strayed)",
+  "Lamb (weaned, strayed)"
+ ],
+ "Feral donkey foal + donkey foal (weeks old)": [
+  "Feral donkey foal",
+  "Donkey foal (weeks old)"
+ ],
+ "Yearling feral donkey + feral donkey foal": [
+  "Feral donkey (yearling)",
+  "Feral donkey foal"
+ ],
+ "Ram + lamb + goat kid": [
+  "Ram (herder's, fat-tailed)",
+  "Lamb (weaned, strayed)",
+  "Goat kid (weaned, strayed)"
+ ],
+ "Gazelle doe + fawn": [
+  "Sand gazelle (doe)",
+  "Gazelle fawn (newborn)"
+ ],
+ "Gazelle buck + doe": [
+  "Sand gazelle (buck)",
+  "Sand gazelle (doe)"
+ ],
+ "Vulture + yearling hyena": [
+  "Lappet-faced vulture",
+  "Striped hyena (yearling)"
+ ],
+ "Honey badger + young": [
+  "Honey badger",
+  "Honey badger (young)"
+ ],
+ "Oryx calf + oryx calf (weeks old)": [
+  "Oryx calf",
+  "Oryx calf (weeks old)"
+ ],
+ "Two ostrich chicks": [
+  "Ostrich chick",
+  "Ostrich chick"
+ ],
+ "Camel calf + newborn camel calf": [
+  "Camel calf",
+  "Camel calf (newborn)"
+ ],
+ "Dabb lizard + Egyptian dabb": [
+  "Dabb lizard",
+  "Egyptian dabb"
+ ],
+ "Two yearling hyenas": [
+  "Striped hyena (yearling)",
+  "Striped hyena (yearling)"
+ ]
+}

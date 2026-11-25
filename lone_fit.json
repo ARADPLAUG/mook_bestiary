@@ -1,0 +1,1526 @@
+{
+ "plain": {
+  "beta": 2.613037097840263,
+  "S": {
+   "Camel calf": 1.3512587276086403,
+   "Camel calf (newborn)": 0.5031427897112378,
+   "Crested porcupine": 2.7227874546460944,
+   "Dabb lizard": 2.080659690877465,
+   "Desert monitor (young)": 3.8867810419751785,
+   "Desert wolf (young)": 7.071111064400284,
+   "Donkey foal (weeks old)": 0.25571198358876135,
+   "Egyptian dabb": 1.4818400427049716,
+   "Feral dog": 1.1665085432197753,
+   "Feral donkey (yearling)": 0.7096047068111089,
+   "Feral donkey foal": 0.8644294953272034,
+   "Gazelle fawn (newborn)": 0.6130436099849985,
+   "Goat kid (weaned, strayed)": 0.4322461948301525,
+   "Honey badger": 2.8982281719413647,
+   "Honey badger (young)": 2.9629151740409445,
+   "Houbara bustard": 1.0243255850944109,
+   "Jackal (young)": 7.579528532825794,
+   "Lamb (weaned, strayed)": 0.33370075939136146,
+   "Lappet-faced vulture": 1.4313262296373555,
+   "Nubian ibex (yearling)": 1.560840698951777,
+   "Oryx (yearling)": 5.094714502727739,
+   "Oryx bull": 5.59532598621662,
+   "Oryx calf": 1.2526336625266152,
+   "Oryx calf (weeks old)": 0.2993594241860899,
+   "Ostrich (big male)": 3.2195255764691284,
+   "Ostrich (yearling)": 3.2485034845590635,
+   "Ostrich chick": 3.369591274824,
+   "Ram (herder's, fat-tailed)": 1.619659281795382,
+   "Sand gazelle (buck)": 2.452559658308798,
+   "Sand gazelle (doe)": 1.8768609242317769,
+   "Striped hyena": 6.66206330189772,
+   "Striped hyena (yearling)": 3.9916067898832375
+  },
+  "gamma": {
+   "herd": 0.0,
+   "pack": 0.0,
+   "mixed": 0.0
+  },
+  "rmse_groups": 0.0345370656443009,
+  "maxerr": 0.10291211679029941,
+  "groups": [
+   {
+    "label": "Two Camel calf",
+    "names": [
+     "Camel calf",
+     "Camel calf"
+    ],
+    "kind": "herd",
+    "sim": 0.028,
+    "pred": 0.06927763031308029,
+    "B": 2.7025174552172806,
+    "down": 0.125,
+    "death": 0.0,
+    "fled": 0.075,
+    "inj": 6.372,
+    "rounds": 5.0
+   },
+   {
+    "label": "Two Camel calf (newborn)",
+    "names": [
+     "Camel calf (newborn)",
+     "Camel calf (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.512,
+    "pred": 0.4959068292148592,
+    "B": 1.0062855794224757,
+    "down": 0.207,
+    "death": 0.0,
+    "fled": 0.502,
+    "inj": 3.722,
+    "rounds": 25.052
+   },
+   {
+    "label": "Two Dabb lizard",
+    "names": [
+     "Dabb lizard",
+     "Dabb lizard"
+    ],
+    "kind": "herd",
+    "sim": 0.002,
+    "pred": 0.02352805709558974,
+    "B": 4.16131938175493,
+    "down": 0.38,
+    "death": 0.0,
+    "fled": 0.0,
+    "inj": 5.662,
+    "rounds": 11.327
+   },
+   {
+    "label": "Three Camel calf (newborn)",
+    "names": [
+     "Camel calf (newborn)",
+     "Camel calf (newborn)",
+     "Camel calf (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.205,
+    "pred": 0.25428867610340644,
+    "B": 1.5094283691337136,
+    "down": 0.252,
+    "death": 0.0,
+    "fled": 0.319,
+    "inj": 4.968,
+    "rounds": 22.043
+   },
+   {
+    "label": "Two Donkey foal (weeks old)",
+    "names": [
+     "Donkey foal (weeks old)",
+     "Donkey foal (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.847,
+    "pred": 0.8522286386339809,
+    "B": 0.5114239671775227,
+    "down": 0.125,
+    "death": 0.002,
+    "fled": 0.826,
+    "inj": 1.328,
+    "rounds": 21.408
+   },
+   {
+    "label": "Two Egyptian dabb",
+    "names": [
+     "Egyptian dabb",
+     "Egyptian dabb"
+    ],
+    "kind": "herd",
+    "sim": 0.007,
+    "pred": 0.05525863864480914,
+    "B": 2.963680085409943,
+    "down": 0.323,
+    "death": 0.0,
+    "fled": 0.001,
+    "inj": 5.972,
+    "rounds": 22.48
+   },
+   {
+    "label": "Two Feral dog",
+    "names": [
+     "Feral dog",
+     "Feral dog"
+    ],
+    "kind": "pack",
+    "sim": 0.045,
+    "pred": 0.09852992291562984,
+    "B": 2.3330170864395505,
+    "down": 0.278,
+    "death": 0.0,
+    "fled": 0.087,
+    "inj": 6.155,
+    "rounds": 4.918
+   },
+   {
+    "label": "Three Donkey foal (weeks old)",
+    "names": [
+     "Donkey foal (weeks old)",
+     "Donkey foal (weeks old)",
+     "Donkey foal (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.713,
+    "pred": 0.666565786257904,
+    "B": 0.767135950766284,
+    "down": 0.215,
+    "death": 0.0,
+    "fled": 0.742,
+    "inj": 2.127,
+    "rounds": 29.028
+   },
+   {
+    "label": "Three Feral dog",
+    "names": [
+     "Feral dog",
+     "Feral dog",
+     "Feral dog"
+    ],
+    "kind": "pack",
+    "sim": 0.003,
+    "pred": 0.03650345701229382,
+    "B": 3.499525629659326,
+    "down": 0.458,
+    "death": 0.002,
+    "fled": 0.013,
+    "inj": 6.54,
+    "rounds": 3.045
+   },
+   {
+    "label": "Two Feral donkey (yearling)",
+    "names": [
+     "Feral donkey (yearling)",
+     "Feral donkey (yearling)"
+    ],
+    "kind": "herd",
+    "sim": 0.335,
+    "pred": 0.2860136723593327,
+    "B": 1.4192094136222178,
+    "down": 0.425,
+    "death": 0.005,
+    "fled": 0.431,
+    "inj": 4.89,
+    "rounds": 8.883
+   },
+   {
+    "label": "Three Feral donkey (yearling)",
+    "names": [
+     "Feral donkey (yearling)",
+     "Feral donkey (yearling)",
+     "Feral donkey (yearling)"
+    ],
+    "kind": "herd",
+    "sim": 0.105,
+    "pred": 0.12192567901155105,
+    "B": 2.1288141204333266,
+    "down": 0.535,
+    "death": 0.02,
+    "fled": 0.22,
+    "inj": 6.372,
+    "rounds": 7.807
+   },
+   {
+    "label": "Two Feral donkey foal",
+    "names": [
+     "Feral donkey foal",
+     "Feral donkey foal"
+    ],
+    "kind": "herd",
+    "sim": 0.213,
+    "pred": 0.19301493441396092,
+    "B": 1.7288589906544067,
+    "down": 0.483,
+    "death": 0.01,
+    "fled": 0.269,
+    "inj": 5.555,
+    "rounds": 10.073
+   },
+   {
+    "label": "Three Feral donkey foal",
+    "names": [
+     "Feral donkey foal",
+     "Feral donkey foal",
+     "Feral donkey foal"
+    ],
+    "kind": "herd",
+    "sim": 0.043,
+    "pred": 0.07655986673899068,
+    "B": 2.59328848598161,
+    "down": 0.582,
+    "death": 0.03,
+    "fled": 0.129,
+    "inj": 6.825,
+    "rounds": 7.427
+   },
+   {
+    "label": "Two Gazelle fawn (newborn)",
+    "names": [
+     "Gazelle fawn (newborn)",
+     "Gazelle fawn (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.383,
+    "pred": 0.36990833777923543,
+    "B": 1.226087219969997,
+    "down": 0.327,
+    "death": 0.0,
+    "fled": 0.176,
+    "inj": 3.672,
+    "rounds": 34.218
+   },
+   {
+    "label": "Three Gazelle fawn (newborn)",
+    "names": [
+     "Gazelle fawn (newborn)",
+     "Gazelle fawn (newborn)",
+     "Gazelle fawn (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.272,
+    "pred": 0.1690878832097006,
+    "B": 1.8391308299549955,
+    "down": 0.36,
+    "death": 0.0,
+    "fled": 0.147,
+    "inj": 4.167,
+    "rounds": 34.222
+   },
+   {
+    "label": "Two Goat kid (weaned, strayed)",
+    "names": [
+     "Goat kid (weaned, strayed)",
+     "Goat kid (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.62,
+    "pred": 0.5939916626039452,
+    "B": 0.864492389660305,
+    "down": 0.243,
+    "death": 0.0,
+    "fled": 0.562,
+    "inj": 2.458,
+    "rounds": 45.288
+   },
+   {
+    "label": "Two Houbara bustard",
+    "names": [
+     "Houbara bustard",
+     "Houbara bustard"
+    ],
+    "kind": "herd",
+    "sim": 0.208,
+    "pred": 0.13307701128034405,
+    "B": 2.0486511701888217,
+    "down": 0.273,
+    "death": 0.002,
+    "fled": 0.253,
+    "inj": 5.14,
+    "rounds": 17.195
+   },
+   {
+    "label": "Three Houbara bustard",
+    "names": [
+     "Houbara bustard",
+     "Houbara bustard",
+     "Houbara bustard"
+    ],
+    "kind": "herd",
+    "sim": 0.048,
+    "pred": 0.050521326058706406,
+    "B": 3.0729767552832326,
+    "down": 0.32,
+    "death": 0.0,
+    "fled": 0.114,
+    "inj": 5.847,
+    "rounds": 13.878
+   },
+   {
+    "label": "Three Goat kid (weaned, strayed)",
+    "names": [
+     "Goat kid (weaned, strayed)",
+     "Goat kid (weaned, strayed)",
+     "Goat kid (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.395,
+    "pred": 0.3364836846173762,
+    "B": 1.2967385844904573,
+    "down": 0.412,
+    "death": 0.0,
+    "fled": 0.451,
+    "inj": 3.488,
+    "rounds": 47.107
+   },
+   {
+    "label": "Two Lamb (weaned, strayed)",
+    "names": [
+     "Lamb (weaned, strayed)",
+     "Lamb (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.775,
+    "pred": 0.7420434542808269,
+    "B": 0.6674015187827229,
+    "down": 0.178,
+    "death": 0.0,
+    "fled": 0.708,
+    "inj": 1.77,
+    "rounds": 35.162
+   },
+   {
+    "label": "Two Lappet-faced vulture",
+    "names": [
+     "Lappet-faced vulture",
+     "Lappet-faced vulture"
+    ],
+    "kind": "herd",
+    "sim": 0.032,
+    "pred": 0.060185096840436575,
+    "B": 2.862652459274711,
+    "down": 0.835,
+    "death": 0.068,
+    "fled": 0.092,
+    "inj": 7.617,
+    "rounds": 4.767
+   },
+   {
+    "label": "Two Nubian ibex (yearling)",
+    "names": [
+     "Nubian ibex (yearling)",
+     "Nubian ibex (yearling)"
+    ],
+    "kind": "herd",
+    "sim": 0.018,
+    "pred": 0.048586287483380466,
+    "B": 3.121681397903554,
+    "down": 0.563,
+    "death": 0.022,
+    "fled": 0.06,
+    "inj": 7.018,
+    "rounds": 3.963
+   },
+   {
+    "label": "Two Oryx calf",
+    "names": [
+     "Oryx calf",
+     "Oryx calf"
+    ],
+    "kind": "herd",
+    "sim": 0.065,
+    "pred": 0.08318784432431636,
+    "B": 2.5052673250532305,
+    "down": 0.112,
+    "death": 0.002,
+    "fled": 0.118,
+    "inj": 6.048,
+    "rounds": 8.01
+   },
+   {
+    "label": "Three Lamb (weaned, strayed)",
+    "names": [
+     "Lamb (weaned, strayed)",
+     "Lamb (weaned, strayed)",
+     "Lamb (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.553,
+    "pred": 0.49928032362596375,
+    "B": 1.0011022781740844,
+    "down": 0.307,
+    "death": 0.0,
+    "fled": 0.568,
+    "inj": 2.887,
+    "rounds": 40.645
+   },
+   {
+    "label": "Three Oryx calf",
+    "names": [
+     "Oryx calf",
+     "Oryx calf",
+     "Oryx calf"
+    ],
+    "kind": "herd",
+    "sim": 0.003,
+    "pred": 0.030492816916726666,
+    "B": 3.7579009875798457,
+    "down": 0.29,
+    "death": 0.003,
+    "fled": 0.031,
+    "inj": 6.505,
+    "rounds": 5.228
+   },
+   {
+    "label": "Two Oryx calf (weeks old)",
+    "names": [
+     "Oryx calf (weeks old)",
+     "Oryx calf (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.805,
+    "pred": 0.7925543597164565,
+    "B": 0.5987188483721798,
+    "down": 0.142,
+    "death": 0.0,
+    "fled": 0.783,
+    "inj": 2.085,
+    "rounds": 21.153
+   },
+   {
+    "label": "Three Oryx calf (weeks old)",
+    "names": [
+     "Oryx calf (weeks old)",
+     "Oryx calf (weeks old)",
+     "Oryx calf (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.595,
+    "pred": 0.5697659736279522,
+    "B": 0.8980782725582697,
+    "down": 0.218,
+    "death": 0.0,
+    "fled": 0.657,
+    "inj": 3.15,
+    "rounds": 26.943
+   },
+   {
+    "label": "Two Ram (herder's, fat-tailed)",
+    "names": [
+     "Ram (herder's, fat-tailed)",
+     "Ram (herder's, fat-tailed)"
+    ],
+    "kind": "herd",
+    "sim": 0.018,
+    "pred": 0.04430814173644541,
+    "B": 3.239318563590764,
+    "down": 0.793,
+    "death": 0.02,
+    "fled": 0.04,
+    "inj": 6.575,
+    "rounds": 24.913
+   },
+   {
+    "label": "Two Sand gazelle (buck)",
+    "names": [
+     "Sand gazelle (buck)",
+     "Sand gazelle (buck)"
+    ],
+    "kind": "herd",
+    "sim": 0.0,
+    "pred": 0.0154365675564706,
+    "B": 4.905119316617596,
+    "down": 0.765,
+    "death": 0.097,
+    "fled": 0.007,
+    "inj": 7.82,
+    "rounds": 2.158
+   },
+   {
+    "label": "Two Sand gazelle (doe)",
+    "names": [
+     "Sand gazelle (doe)",
+     "Sand gazelle (doe)"
+    ],
+    "kind": "herd",
+    "sim": 0.005,
+    "pred": 0.030578890564956038,
+    "B": 3.7537218484635537,
+    "down": 0.182,
+    "death": 0.017,
+    "fled": 0.029,
+    "inj": 7.03,
+    "rounds": 3.657
+   },
+   {
+    "label": "Newborn camel calf + donkey foal (weeks old)",
+    "names": [
+     "Camel calf (newborn)",
+     "Donkey foal (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.675,
+    "pred": 0.6728391068512599,
+    "B": 0.7588547732999992,
+    "down": 0.193,
+    "death": 0.0,
+    "fled": 0.62,
+    "inj": 2.5,
+    "rounds": 25.027
+   },
+   {
+    "label": "Goat kid + lamb",
+    "names": [
+     "Goat kid (weaned, strayed)",
+     "Lamb (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.658,
+    "pred": 0.6674660092398561,
+    "B": 0.7659469542215139,
+    "down": 0.243,
+    "death": 0.0,
+    "fled": 0.611,
+    "inj": 2.267,
+    "rounds": 40.562
+   },
+   {
+    "label": "Feral donkey foal + donkey foal (weeks old)",
+    "names": [
+     "Feral donkey foal",
+     "Donkey foal (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.403,
+    "pred": 0.4264225747456101,
+    "B": 1.1201414789159647,
+    "down": 0.382,
+    "death": 0.002,
+    "fled": 0.441,
+    "inj": 4.295,
+    "rounds": 16.093
+   },
+   {
+    "label": "Yearling feral donkey + feral donkey foal",
+    "names": [
+     "Feral donkey (yearling)",
+     "Feral donkey foal"
+    ],
+    "kind": "herd",
+    "sim": 0.27,
+    "pred": 0.2340856886116023,
+    "B": 1.5740342021383122,
+    "down": 0.435,
+    "death": 0.005,
+    "fled": 0.333,
+    "inj": 5.373,
+    "rounds": 10.055
+   },
+   {
+    "label": "Gazelle doe + fawn",
+    "names": [
+     "Sand gazelle (doe)",
+     "Gazelle fawn (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.053,
+    "pred": 0.08442193409835469,
+    "B": 2.4899045342167754,
+    "down": 0.197,
+    "death": 0.0,
+    "fled": 0.058,
+    "inj": 5.945,
+    "rounds": 7.513
+   },
+   {
+    "label": "Gazelle buck + doe",
+    "names": [
+     "Sand gazelle (buck)",
+     "Sand gazelle (doe)"
+    ],
+    "kind": "herd",
+    "sim": 0.005,
+    "pred": 0.021264286594596015,
+    "B": 4.329420582540575,
+    "down": 0.58,
+    "death": 0.052,
+    "fled": 0.023,
+    "inj": 7.602,
+    "rounds": 2.845
+   },
+   {
+    "label": "Vulture + yearling hyena",
+    "names": [
+     "Lappet-faced vulture",
+     "Striped hyena (yearling)"
+    ],
+    "kind": "mixed",
+    "sim": 0.0,
+    "pred": 0.011918225007602328,
+    "B": 5.422933019520593,
+    "down": 0.898,
+    "death": 0.12,
+    "fled": 0.003,
+    "inj": 8.34,
+    "rounds": 2.435
+   },
+   {
+    "label": "Honey badger + young",
+    "names": [
+     "Honey badger",
+     "Honey badger (young)"
+    ],
+    "kind": "herd",
+    "sim": 0.0,
+    "pred": 0.009749419390691854,
+    "B": 5.86114334598231,
+    "down": 0.462,
+    "death": 0.007,
+    "fled": 0.001,
+    "inj": 6.502,
+    "rounds": 3.128
+   },
+   {
+    "label": "Oryx calf + oryx calf (weeks old)",
+    "names": [
+     "Oryx calf",
+     "Oryx calf (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.218,
+    "pred": 0.24075691182519737,
+    "B": 1.5519930867127052,
+    "down": 0.165,
+    "death": 0.0,
+    "fled": 0.269,
+    "inj": 5.202,
+    "rounds": 14.832
+   },
+   {
+    "label": "Two ostrich chicks",
+    "names": [
+     "Ostrich chick",
+     "Ostrich chick"
+    ],
+    "kind": "herd",
+    "sim": 0.003,
+    "pred": 0.0067898432000414715,
+    "B": 6.739182549648,
+    "down": 0.908,
+    "death": 0.107,
+    "fled": 0.017,
+    "inj": 8.045,
+    "rounds": 2.207
+   },
+   {
+    "label": "Ram + lamb + goat kid",
+    "names": [
+     "Ram (herder's, fat-tailed)",
+     "Lamb (weaned, strayed)",
+     "Goat kid (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.087,
+    "pred": 0.09347592487541667,
+    "B": 2.385606236016896,
+    "down": 0.683,
+    "death": 0.01,
+    "fled": 0.193,
+    "inj": 5.725,
+    "rounds": 30.455
+   },
+   {
+    "label": "Dabb lizard + Egyptian dabb",
+    "names": [
+     "Dabb lizard",
+     "Egyptian dabb"
+    ],
+    "kind": "herd",
+    "sim": 0.002,
+    "pred": 0.034899303667324445,
+    "B": 3.5624997335824364,
+    "down": 0.35,
+    "death": 0.0,
+    "fled": 0.0,
+    "inj": 5.82,
+    "rounds": 15.202
+   },
+   {
+    "label": "Two yearling hyenas",
+    "names": [
+     "Striped hyena (yearling)",
+     "Striped hyena (yearling)"
+    ],
+    "kind": "pack",
+    "sim": 0.0,
+    "pred": 0.004371930072212633,
+    "B": 7.983213579766475,
+    "down": 0.902,
+    "death": 0.137,
+    "fled": 0.002,
+    "inj": 8.45,
+    "rounds": 1.848
+   },
+   {
+    "label": "Camel calf + newborn camel calf",
+    "names": [
+     "Camel calf",
+     "Camel calf (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.153,
+    "pred": 0.16607382689986672,
+    "B": 1.8544015173198782,
+    "down": 0.153,
+    "death": 0.0,
+    "fled": 0.183,
+    "inj": 5.573,
+    "rounds": 9.927
+   }
+  ]
+ },
+ "g": {
+  "beta": 2.787692339964172,
+  "S": {
+   "Camel calf": 1.3310063735983537,
+   "Camel calf (newborn)": 0.5326760557071738,
+   "Crested porcupine": 2.5575256148681746,
+   "Dabb lizard": 1.9908464048176093,
+   "Desert monitor (young)": 3.5698523929692128,
+   "Desert wolf (young)": 6.258157042806002,
+   "Donkey foal (weeks old)": 0.28499946741735616,
+   "Egyptian dabb": 1.4486224036895743,
+   "Feral dog": 1.046554949473829,
+   "Feral donkey (yearling)": 0.7318776566662393,
+   "Feral donkey foal": 0.8799936595049899,
+   "Gazelle fawn (newborn)": 0.6399022778360159,
+   "Goat kid (weaned, strayed)": 0.46298889131938825,
+   "Honey badger": 2.712863042778384,
+   "Honey badger (young)": 2.7692767707469463,
+   "Houbara bustard": 1.0284373407702165,
+   "Jackal (young)": 6.67212514034632,
+   "Lamb (weaned, strayed)": 0.3645594117545521,
+   "Lappet-faced vulture": 1.3969500952258367,
+   "Nubian ibex (yearling)": 1.519983770610372,
+   "Oryx (yearling)": 4.599944894506331,
+   "Oryx bull": 5.021890958696163,
+   "Oryx calf": 1.244268636015886,
+   "Oryx calf (weeks old)": 0.3302172675934224,
+   "Ostrich (big male)": 2.991857132952676,
+   "Ostrich (yearling)": 3.0172190238671615,
+   "Ostrich chick": 3.1253916235406742,
+   "Ram (herder's, fat-tailed)": 1.5860688308495168,
+   "Sand gazelle (buck)": 2.3219774625122076,
+   "Sand gazelle (doe)": 1.8110884383398802,
+   "Striped hyena": 5.91357292339034,
+   "Striped hyena (yearling)": 3.2996412804712776
+  },
+  "gamma": {
+   "herd": -0.051942218247144276,
+   "pack": 0.3978822751939657,
+   "mixed": 1.5
+  },
+  "rmse_groups": 0.032938988849193676,
+  "maxerr": 0.09378064610934869,
+  "groups": [
+   {
+    "label": "Two Camel calf",
+    "names": [
+     "Camel calf",
+     "Camel calf"
+    ],
+    "kind": "herd",
+    "sim": 0.028,
+    "pred": 0.07013731995581929,
+    "B": 2.5272715707800213,
+    "down": 0.125,
+    "death": 0.0,
+    "fled": 0.075,
+    "inj": 6.372,
+    "rounds": 5.0
+   },
+   {
+    "label": "Two Camel calf (newborn)",
+    "names": [
+     "Camel calf (newborn)",
+     "Camel calf (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.512,
+    "pred": 0.4920814224498845,
+    "B": 1.01142795310927,
+    "down": 0.207,
+    "death": 0.0,
+    "fled": 0.502,
+    "inj": 3.722,
+    "rounds": 25.052
+   },
+   {
+    "label": "Two Dabb lizard",
+    "names": [
+     "Dabb lizard",
+     "Dabb lizard"
+    ],
+    "kind": "herd",
+    "sim": 0.002,
+    "pred": 0.023963333617881662,
+    "B": 3.7801543407210176,
+    "down": 0.38,
+    "death": 0.0,
+    "fled": 0.0,
+    "inj": 5.662,
+    "rounds": 11.327
+   },
+   {
+    "label": "Three Camel calf (newborn)",
+    "names": [
+     "Camel calf (newborn)",
+     "Camel calf (newborn)",
+     "Camel calf (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.205,
+    "pred": 0.2655751136434725,
+    "B": 1.4403498524624465,
+    "down": 0.252,
+    "death": 0.0,
+    "fled": 0.319,
+    "inj": 4.968,
+    "rounds": 22.043
+   },
+   {
+    "label": "Two Donkey foal (weeks old)",
+    "names": [
+     "Donkey foal (weeks old)",
+     "Donkey foal (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.847,
+    "pred": 0.8470720338184285,
+    "B": 0.5411477104682003,
+    "down": 0.125,
+    "death": 0.002,
+    "fled": 0.826,
+    "inj": 1.328,
+    "rounds": 21.408
+   },
+   {
+    "label": "Two Egyptian dabb",
+    "names": [
+     "Egyptian dabb",
+     "Egyptian dabb"
+    ],
+    "kind": "herd",
+    "sim": 0.007,
+    "pred": 0.056219110339905086,
+    "B": 2.750597059683538,
+    "down": 0.323,
+    "death": 0.0,
+    "fled": 0.001,
+    "inj": 5.972,
+    "rounds": 22.48
+   },
+   {
+    "label": "Two Feral dog",
+    "names": [
+     "Feral dog",
+     "Feral dog"
+    ],
+    "kind": "pack",
+    "sim": 0.045,
+    "pred": 0.040376039761112856,
+    "B": 3.1159473310998727,
+    "down": 0.278,
+    "death": 0.0,
+    "fled": 0.087,
+    "inj": 6.155,
+    "rounds": 4.918
+   },
+   {
+    "label": "Three Donkey foal (weeks old)",
+    "names": [
+     "Donkey foal (weeks old)",
+     "Donkey foal (weeks old)",
+     "Donkey foal (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.713,
+    "pred": 0.6739940573160746,
+    "B": 0.7706352415287219,
+    "down": 0.215,
+    "death": 0.0,
+    "fled": 0.742,
+    "inj": 2.127,
+    "rounds": 29.028
+   },
+   {
+    "label": "Three Feral dog",
+    "names": [
+     "Feral dog",
+     "Feral dog",
+     "Feral dog"
+    ],
+    "kind": "pack",
+    "sim": 0.003,
+    "pred": 0.0044615375398014984,
+    "B": 6.957920204096659,
+    "down": 0.458,
+    "death": 0.002,
+    "fled": 0.013,
+    "inj": 6.54,
+    "rounds": 3.045
+   },
+   {
+    "label": "Two Feral donkey (yearling)",
+    "names": [
+     "Feral donkey (yearling)",
+     "Feral donkey (yearling)"
+    ],
+    "kind": "herd",
+    "sim": 0.335,
+    "pred": 0.2855029437963011,
+    "B": 1.3896654679279856,
+    "down": 0.425,
+    "death": 0.005,
+    "fled": 0.431,
+    "inj": 4.89,
+    "rounds": 8.883
+   },
+   {
+    "label": "Three Feral donkey (yearling)",
+    "names": [
+     "Feral donkey (yearling)",
+     "Feral donkey (yearling)",
+     "Feral donkey (yearling)"
+    ],
+    "kind": "herd",
+    "sim": 0.105,
+    "pred": 0.12978742633661372,
+    "B": 1.978988662068337,
+    "down": 0.535,
+    "death": 0.02,
+    "fled": 0.22,
+    "inj": 6.372,
+    "rounds": 7.807
+   },
+   {
+    "label": "Two Feral donkey foal",
+    "names": [
+     "Feral donkey foal",
+     "Feral donkey foal"
+    ],
+    "kind": "herd",
+    "sim": 0.213,
+    "pred": 0.19292704330413823,
+    "B": 1.6709033121465329,
+    "down": 0.483,
+    "death": 0.01,
+    "fled": 0.269,
+    "inj": 5.555,
+    "rounds": 10.073
+   },
+   {
+    "label": "Three Feral donkey foal",
+    "names": [
+     "Feral donkey foal",
+     "Feral donkey foal",
+     "Feral donkey foal"
+    ],
+    "kind": "herd",
+    "sim": 0.043,
+    "pred": 0.08191446131221425,
+    "B": 2.379492609167847,
+    "down": 0.582,
+    "death": 0.03,
+    "fled": 0.129,
+    "inj": 6.825,
+    "rounds": 7.427
+   },
+   {
+    "label": "Two Gazelle fawn (newborn)",
+    "names": [
+     "Gazelle fawn (newborn)",
+     "Gazelle fawn (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.383,
+    "pred": 0.3675026882822273,
+    "B": 1.215025612897893,
+    "down": 0.327,
+    "death": 0.0,
+    "fled": 0.176,
+    "inj": 3.672,
+    "rounds": 34.218
+   },
+   {
+    "label": "Three Gazelle fawn (newborn)",
+    "names": [
+     "Gazelle fawn (newborn)",
+     "Gazelle fawn (newborn)",
+     "Gazelle fawn (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.272,
+    "pred": 0.17821935389065133,
+    "B": 1.730288308619156,
+    "down": 0.36,
+    "death": 0.0,
+    "fled": 0.147,
+    "inj": 4.167,
+    "rounds": 34.222
+   },
+   {
+    "label": "Two Goat kid (weaned, strayed)",
+    "names": [
+     "Goat kid (weaned, strayed)",
+     "Goat kid (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.62,
+    "pred": 0.588843496269202,
+    "B": 0.8791082340613505,
+    "down": 0.243,
+    "death": 0.0,
+    "fled": 0.562,
+    "inj": 2.458,
+    "rounds": 45.288
+   },
+   {
+    "label": "Two Houbara bustard",
+    "names": [
+     "Houbara bustard",
+     "Houbara bustard"
+    ],
+    "kind": "herd",
+    "sim": 0.208,
+    "pred": 0.13404580278930756,
+    "B": 1.9527633414935797,
+    "down": 0.273,
+    "death": 0.002,
+    "fled": 0.253,
+    "inj": 5.14,
+    "rounds": 17.195
+   },
+   {
+    "label": "Three Houbara bustard",
+    "names": [
+     "Houbara bustard",
+     "Houbara bustard",
+     "Houbara bustard"
+    ],
+    "kind": "herd",
+    "sim": 0.048,
+    "pred": 0.054621204760543746,
+    "B": 2.780882594917252,
+    "down": 0.32,
+    "death": 0.0,
+    "fled": 0.114,
+    "inj": 5.847,
+    "rounds": 13.878
+   },
+   {
+    "label": "Three Goat kid (weaned, strayed)",
+    "names": [
+     "Goat kid (weaned, strayed)",
+     "Goat kid (weaned, strayed)",
+     "Goat kid (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.395,
+    "pred": 0.3483439486381283,
+    "B": 1.2519165713546294,
+    "down": 0.412,
+    "death": 0.0,
+    "fled": 0.451,
+    "inj": 3.488,
+    "rounds": 47.107
+   },
+   {
+    "label": "Two Lamb (weaned, strayed)",
+    "names": [
+     "Lamb (weaned, strayed)",
+     "Lamb (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.775,
+    "pred": 0.736039183844712,
+    "B": 0.6922135426720296,
+    "down": 0.178,
+    "death": 0.0,
+    "fled": 0.708,
+    "inj": 1.77,
+    "rounds": 35.162
+   },
+   {
+    "label": "Two Lappet-faced vulture",
+    "names": [
+     "Lappet-faced vulture",
+     "Lappet-faced vulture"
+    ],
+    "kind": "herd",
+    "sim": 0.032,
+    "pred": 0.06183921617398619,
+    "B": 2.6524833625838524,
+    "down": 0.835,
+    "death": 0.068,
+    "fled": 0.092,
+    "inj": 7.617,
+    "rounds": 4.767
+   },
+   {
+    "label": "Two Nubian ibex (yearling)",
+    "names": [
+     "Nubian ibex (yearling)",
+     "Nubian ibex (yearling)"
+    ],
+    "kind": "herd",
+    "sim": 0.018,
+    "pred": 0.049515411180171706,
+    "B": 2.8860956999968534,
+    "down": 0.563,
+    "death": 0.022,
+    "fled": 0.06,
+    "inj": 7.018,
+    "rounds": 3.963
+   },
+   {
+    "label": "Two Oryx calf",
+    "names": [
+     "Oryx calf",
+     "Oryx calf"
+    ],
+    "kind": "herd",
+    "sim": 0.065,
+    "pred": 0.08342265699883666,
+    "B": 2.3625767784378042,
+    "down": 0.112,
+    "death": 0.002,
+    "fled": 0.118,
+    "inj": 6.048,
+    "rounds": 8.01
+   },
+   {
+    "label": "Three Lamb (weaned, strayed)",
+    "names": [
+     "Lamb (weaned, strayed)",
+     "Lamb (weaned, strayed)",
+     "Lamb (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.553,
+    "pred": 0.5099910788351326,
+    "B": 0.9857644046668451,
+    "down": 0.307,
+    "death": 0.0,
+    "fled": 0.568,
+    "inj": 2.887,
+    "rounds": 40.645
+   },
+   {
+    "label": "Three Oryx calf",
+    "names": [
+     "Oryx calf",
+     "Oryx calf",
+     "Oryx calf"
+    ],
+    "kind": "herd",
+    "sim": 0.003,
+    "pred": 0.03285515652561449,
+    "B": 3.3644879042476457,
+    "down": 0.29,
+    "death": 0.003,
+    "fled": 0.031,
+    "inj": 6.505,
+    "rounds": 5.228
+   },
+   {
+    "label": "Two Oryx calf (weeks old)",
+    "names": [
+     "Oryx calf (weeks old)",
+     "Oryx calf (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.805,
+    "pred": 0.7860525744076398,
+    "B": 0.6270057973601784,
+    "down": 0.142,
+    "death": 0.0,
+    "fled": 0.783,
+    "inj": 2.085,
+    "rounds": 21.153
+   },
+   {
+    "label": "Three Oryx calf (weeks old)",
+    "names": [
+     "Oryx calf (weeks old)",
+     "Oryx calf (weeks old)",
+     "Oryx calf (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.595,
+    "pred": 0.578295540172782,
+    "B": 0.8929036467150755,
+    "down": 0.218,
+    "death": 0.0,
+    "fled": 0.657,
+    "inj": 3.15,
+    "rounds": 26.943
+   },
+   {
+    "label": "Two Ram (herder's, fat-tailed)",
+    "names": [
+     "Ram (herder's, fat-tailed)",
+     "Ram (herder's, fat-tailed)"
+    ],
+    "kind": "herd",
+    "sim": 0.018,
+    "pred": 0.044220911963772785,
+    "B": 3.011575860955177,
+    "down": 0.793,
+    "death": 0.02,
+    "fled": 0.04,
+    "inj": 6.575,
+    "rounds": 24.913
+   },
+   {
+    "label": "Two Sand gazelle (buck)",
+    "names": [
+     "Sand gazelle (buck)",
+     "Sand gazelle (buck)"
+    ],
+    "kind": "herd",
+    "sim": 0.0,
+    "pred": 0.01573685844574506,
+    "B": 4.408895212976532,
+    "down": 0.765,
+    "death": 0.097,
+    "fled": 0.007,
+    "inj": 7.82,
+    "rounds": 2.158
+   },
+   {
+    "label": "Two Sand gazelle (doe)",
+    "names": [
+     "Sand gazelle (doe)",
+     "Sand gazelle (doe)"
+    ],
+    "kind": "herd",
+    "sim": 0.005,
+    "pred": 0.03097317670851639,
+    "B": 3.4388357660606967,
+    "down": 0.182,
+    "death": 0.017,
+    "fled": 0.029,
+    "inj": 7.03,
+    "rounds": 3.657
+   },
+   {
+    "label": "Newborn camel calf + donkey foal (weeks old)",
+    "names": [
+     "Camel calf (newborn)",
+     "Donkey foal (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.675,
+    "pred": 0.6695018035205601,
+    "B": 0.7762878317887352,
+    "down": 0.193,
+    "death": 0.0,
+    "fled": 0.62,
+    "inj": 2.5,
+    "rounds": 25.027
+   },
+   {
+    "label": "Goat kid + lamb",
+    "names": [
+     "Goat kid (weaned, strayed)",
+     "Lamb (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.658,
+    "pred": 0.6620571486676124,
+    "B": 0.78566088836669,
+    "down": 0.243,
+    "death": 0.0,
+    "fled": 0.611,
+    "inj": 2.267,
+    "rounds": 40.562
+   },
+   {
+    "label": "Feral donkey foal + donkey foal (weeks old)",
+    "names": [
+     "Feral donkey foal",
+     "Donkey foal (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.403,
+    "pred": 0.4302272513689028,
+    "B": 1.1060255113073665,
+    "down": 0.382,
+    "death": 0.002,
+    "fled": 0.441,
+    "inj": 4.295,
+    "rounds": 16.093
+   },
+   {
+    "label": "Yearling feral donkey + feral donkey foal",
+    "names": [
+     "Feral donkey (yearling)",
+     "Feral donkey foal"
+    ],
+    "kind": "herd",
+    "sim": 0.27,
+    "pred": 0.23396905126228182,
+    "B": 1.5302843900372591,
+    "down": 0.435,
+    "death": 0.005,
+    "fled": 0.333,
+    "inj": 5.373,
+    "rounds": 10.055
+   },
+   {
+    "label": "Gazelle doe + fawn",
+    "names": [
+     "Sand gazelle (doe)",
+     "Gazelle fawn (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.053,
+    "pred": 0.08672096123440433,
+    "B": 2.326930689479295,
+    "down": 0.197,
+    "death": 0.0,
+    "fled": 0.058,
+    "inj": 5.945,
+    "rounds": 7.513
+   },
+   {
+    "label": "Gazelle buck + doe",
+    "names": [
+     "Sand gazelle (buck)",
+     "Sand gazelle (doe)"
+    ],
+    "kind": "herd",
+    "sim": 0.005,
+    "pred": 0.021647272290905347,
+    "B": 3.9238654895186147,
+    "down": 0.58,
+    "death": 0.052,
+    "fled": 0.023,
+    "inj": 7.602,
+    "rounds": 2.845
+   },
+   {
+    "label": "Vulture + yearling hyena",
+    "names": [
+     "Lappet-faced vulture",
+     "Striped hyena (yearling)"
+    ],
+    "kind": "mixed",
+    "sim": 0.0,
+    "pred": 0.000204723774569654,
+    "B": 21.04866223630577,
+    "down": 0.898,
+    "death": 0.12,
+    "fled": 0.003,
+    "inj": 8.34,
+    "rounds": 2.435
+   },
+   {
+    "label": "Honey badger + young",
+    "names": [
+     "Honey badger",
+     "Honey badger (young)"
+    ],
+    "kind": "herd",
+    "sim": 0.0,
+    "pred": 0.009967114340925889,
+    "B": 5.20465430240859,
+    "down": 0.462,
+    "death": 0.007,
+    "fled": 0.001,
+    "inj": 6.502,
+    "rounds": 3.128
+   },
+   {
+    "label": "Oryx calf + oryx calf (weeks old)",
+    "names": [
+     "Oryx calf",
+     "Oryx calf (weeks old)"
+    ],
+    "kind": "herd",
+    "sim": 0.218,
+    "pred": 0.24589723656023105,
+    "B": 1.494791287898991,
+    "down": 0.165,
+    "death": 0.0,
+    "fled": 0.269,
+    "inj": 5.202,
+    "rounds": 14.832
+   },
+   {
+    "label": "Two ostrich chicks",
+    "names": [
+     "Ostrich chick",
+     "Ostrich chick"
+    ],
+    "kind": "herd",
+    "sim": 0.003,
+    "pred": 0.0069349404354515625,
+    "B": 5.934391866489955,
+    "down": 0.908,
+    "death": 0.107,
+    "fled": 0.017,
+    "inj": 8.045,
+    "rounds": 2.207
+   },
+   {
+    "label": "Ram + lamb + goat kid",
+    "names": [
+     "Ram (herder's, fat-tailed)",
+     "Lamb (weaned, strayed)",
+     "Goat kid (weaned, strayed)"
+    ],
+    "kind": "herd",
+    "sim": 0.087,
+    "pred": 0.10277986574087646,
+    "B": 2.17546420912562,
+    "down": 0.683,
+    "death": 0.01,
+    "fled": 0.193,
+    "inj": 5.725,
+    "rounds": 30.455
+   },
+   {
+    "label": "Dabb lizard + Egyptian dabb",
+    "names": [
+     "Dabb lizard",
+     "Egyptian dabb"
+    ],
+    "kind": "herd",
+    "sim": 0.002,
+    "pred": 0.03560946236837058,
+    "B": 3.2653757002022776,
+    "down": 0.35,
+    "death": 0.0,
+    "fled": 0.0,
+    "inj": 5.82,
+    "rounds": 15.202
+   },
+   {
+    "label": "Two yearling hyenas",
+    "names": [
+     "Striped hyena (yearling)",
+     "Striped hyena (yearling)"
+    ],
+    "kind": "pack",
+    "sim": 0.0,
+    "pred": 0.0017101886680099653,
+    "B": 9.824145828788659,
+    "down": 0.902,
+    "death": 0.137,
+    "fled": 0.002,
+    "inj": 8.45,
+    "rounds": 1.848
+   },
+   {
+    "label": "Camel calf + newborn camel calf",
+    "names": [
+     "Camel calf",
+     "Camel calf (newborn)"
+    ],
+    "kind": "herd",
+    "sim": 0.153,
+    "pred": 0.1692866979815167,
+    "B": 1.7693497619446454,
+    "down": 0.153,
+    "death": 0.0,
+    "fled": 0.183,
+    "inj": 5.573,
+    "rounds": 9.927
+   }
+  ]
+ }
+}

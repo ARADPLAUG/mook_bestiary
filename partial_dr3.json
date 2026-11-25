@@ -1,0 +1,129 @@
+[
+ {
+  "name": "Striped hyena",
+  "u": {
+   "LST": 9
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 9,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 9,
+  "dmg": [
+   1,
+   -2,
+   "cut"
+  ],
+  "p": 0.857,
+  "surprise": 0.0,
+  "death": 0.13,
+  "stall": 0.0,
+  "solo": 0.042,
+  "firm": 0.984
+ },
+ {
+  "name": "Striped hyena",
+  "u": {
+   "LST": 9,
+   "HP": 11
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 9,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 11,
+  "dmg": [
+   1,
+   -2,
+   "cut"
+  ],
+  "p": 0.84,
+  "surprise": 0.0,
+  "death": 0.13,
+  "stall": 0.0,
+  "solo": 0.033,
+  "firm": 0.984
+ },
+ {
+  "name": "Striped hyena",
+  "u": {
+   "LST": 9,
+   "HP": 7
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 9,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 7,
+  "dmg": [
+   1,
+   -2,
+   "cut"
+  ],
+  "p": 0.822,
+  "surprise": 0.0,
+  "death": 0.14,
+  "stall": 0.0,
+  "solo": 0.043,
+  "firm": 0.989
+ },
+ {
+  "name": "Striped hyena",
+  "u": {
+   "HP": 7
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 10,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 7,
+  "dmg": [
+   1,
+   -2,
+   "cut"
+  ],
+  "p": 0.386,
+  "surprise": 0.0,
+  "death": 0.28,
+  "stall": 0.0,
+  "solo": 0.007,
+  "firm": 0.912
+ },
+ {
+  "name": "Striped hyena",
+  "u": {
+   "LST": 8
+  },
+  "ST": 7,
+  "SST": 7,
+  "LST": 8,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 9,
+  "dmg": [
+   1,
+   -2,
+   "cut"
+  ],
+  "p": 0.859,
+  "surprise": 0.0,
+  "death": 0.13,
+  "stall": 0.0,
+  "solo": 0.032,
+  "firm": 0.981
+ }
+]

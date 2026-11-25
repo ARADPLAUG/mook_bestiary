@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Striped hyena (yearling)",
+  "tier": "Boss",
+  "knobs": {
+   "k": 4,
+   "dL": -1,
+   "dS": 0,
+   "hpx": 2,
+   "dCO": 0
+  },
+  "ST": 11,
+  "SST": 11,
+  "LST": 8,
+  "HT": 13,
+  "ATH": 13,
+  "FORT": 13,
+  "FP": 13,
+  "HP": 15,
+  "dmg": [
+   1,
+   0,
+   "cut"
+  ],
+  "p": 0.653,
+  "surprise": 0.0,
+  "death": 0.44,
+  "stall": 0.0,
+  "estimate": false,
+  "adapted": "",
+  "scan": {
+   "0/0": 0.88,
+   "1/0": 0.87,
+   "2/0": 0.77,
+   "3/0": 0.73,
+   "4/0": 0.62
+  },
+  "solo": 0.032,
+  "firm": 0.9
+ },
+ {
+  "name": "Oryx (yearling)",
+  "tier": "Boss",
+  "knobs": {
+   "k": 1,
+   "dL": 0,
+   "dS": 1,
+   "hpx": 0,
+   "dCO": 0
+  },
+  "ST": 12,
+  "SST": 12,
+  "LST": 10,
+  "HT": 12,
+  "ATH": 13,
+  "FORT": 12,
+  "FP": 13,
+  "HP": 9,
+  "dmg": [
+   1,
+   -1,
+   "imp"
+  ],
+  "p": 0.505,
+  "surprise": 0.0,
+  "death": 0.41,
+  "stall": 0.0,
+  "estimate": true,
+  "adapted": "TA",
+  "scan": {
+   "0/0": 0.85,
+   "1/0": 0.59,
+   "2/0": 0.42,
+   "3/0": 0.26,
+   "4/0": 0.25
+  },
+  "solo": 0.008,
+  "firm": 0.991
+ }
+]

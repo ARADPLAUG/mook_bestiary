@@ -1,0 +1,63 @@
+[
+ {
+  "name": "Desert leopard (young)",
+  "k": 4,
+  "p": 0.005,
+  "surprise": 0.98,
+  "death": 0.64,
+  "head": 0.38,
+  "death_head": 0.4
+ },
+ {
+  "name": "Desert leopard",
+  "k": 8,
+  "p": 0.005,
+  "surprise": 1.0,
+  "death": 0.92,
+  "head": 0.36,
+  "death_head": 0.78
+ },
+ {
+  "name": "Erg lioness",
+  "k": 8,
+  "p": 0.018,
+  "surprise": 0.97,
+  "death": 1.0,
+  "head": 0.34,
+  "death_head": 0.91
+ },
+ {
+  "name": "Desert leopard (young)",
+  "k": 8,
+  "p": 0.072,
+  "surprise": 0.98,
+  "death": 0.85,
+  "head": 0.782,
+  "death_head": 0.46
+ },
+ {
+  "name": "Desert leopard",
+  "k": 16,
+  "p": 0.382,
+  "surprise": 1.0,
+  "death": 0.97,
+  "head": 0.67,
+  "death_head": 0.8
+ },
+ {
+  "name": "Erg lioness",
+  "k": 16,
+  "p": 0.335,
+  "surprise": 0.96,
+  "death": 1.0,
+  "head": 0.848,
+  "death_head": 0.91
+ },
+ {
+  "name": "Crested porcupine",
+  "k": 16,
+  "p": 0.348,
+  "surprise": 0.0,
+  "death": 0.77
+ }
+]
