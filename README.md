@@ -14,7 +14,7 @@ GURPS 4e combat simulator used to calibrate the Sand Sea Bestiary (claude.ai doc
   switched per level with `play_model.FOOTING_ON`.
 - Surprise: ambusher's Stealth vs the PC's Vision (B393).
 - Animal tactics by IN (`gurps_sim3.POLICY`, revised in `in_tactics.py`): IN 2+ All-Out on a helpless
-  foe; IN 3 Committed Attack when its own blow is unlikely to land (< 40%); IN 4+ choose by expected harm.
+  foe; IN 3 Committed Attack when its effective attack skill is 6 or less; IN 4+ choose by expected harm.
 
 ## Layout
 - `gurps_sim.py`, `gurps_sim2.py`, `gurps_sim3.py`, `gurps_grap.py`: the engine, in layers.
