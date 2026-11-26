@@ -1,0 +1,7 @@
+[["Addax calf (months old)", "sk10", {"skill": 10}], ["Addax calf (months old)", "sst7", {"SST": 7, "skill": 10}],
+ ["Spurred tortoise (half-grown)", "sk6", {"skill": 6}], ["Spurred tortoise (half-grown)", "hp9", {"HP": 9}],
+ ["Dorcas gazelle doe", "sk10", {"skill": 10}], ["Dorcas gazelle doe", "sst7hp7", {"SST": 7, "HP": 7}],
+ ["Spurred tortoise (adult)", "sk7", {"skill": 7}], ["Spurred tortoise (adult)", "hp16", {"HP": 16}],
+ ["Addax (yearling)", "sk11", {"skill": 11}], ["Addax (yearling)", "d2", {"dmg": [1, -2, "imp"]}],
+ ["Dorcas gazelle buck", "sk12", {"skill": 12}], ["Dorcas gazelle buck", "hp9sk12", {"HP": 9, "skill": 12}],
+ ["Addax cow", "sk11", {"skill": 11}], ["Addax cow", "d1", {"dmg": [1, 1, "imp"]}], ["Addax cow", "hp14", {"HP": 14, "LST": 13}]]

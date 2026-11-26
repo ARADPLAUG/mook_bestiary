@@ -5,6 +5,7 @@ import json, random, zlib
 import sand_final
 import gurps_sim2 as G, gurps_sim3 as S3, gurps_grap as GG, roster_final as F
 import realistic_fix as RF, flanking as FL, footing, fp_rule
+import in_tactics   # IN 3 commits when its blow is unlikely to land (GM, 2026-11-26)
 G.CR_MIN = 1; S3.CAP = None; FL.FLANKING = True; FL.ON_TARGET = True; RF.PI_MODE = 'fixed'; footing.FOOTING = True
 FOOTING_ON = True   # bad footing on loose sand; a level without it sets this False
 R = json.load(open('sand_final5.json'))

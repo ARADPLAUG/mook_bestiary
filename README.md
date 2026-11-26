@@ -13,6 +13,8 @@ GURPS 4e combat simulator used to calibrate the Sand Sea Bestiary (claude.ai doc
 - Bad footing on loose sand, -2 to hit / -1 to defend unless adapted (`footing.py`),
   switched per level with `play_model.FOOTING_ON`.
 - Surprise: ambusher's Stealth vs the PC's Vision (B393).
+- Animal tactics by IN (`gurps_sim3.POLICY`, revised in `in_tactics.py`): IN 2+ All-Out on a helpless
+  foe; IN 3 Committed Attack when its own blow is unlikely to land (< 40%); IN 4+ choose by expected harm.
 
 ## Layout
 - `gurps_sim.py`, `gurps_sim2.py`, `gurps_sim3.py`, `gurps_grap.py`: the engine, in layers.
@@ -22,7 +24,8 @@ GURPS 4e combat simulator used to calibrate the Sand Sea Bestiary (claude.ai doc
 - `lone_*.py`, `play_*.py`: the encounter-budget fit (P(win) = 1/(1 + (budget/5)^2.54)).
 - `lvl1/`: Level 1 (The Open Bowls). `level1_roster.json` is the current roster;
   `roster2.py` builds and runs candidates; `nofoot.py`, `nf_tune.py`, `nf_final.py` are the
-  no-footing calibration (current). Earlier lvl1 scripts are the footing-era drafts.
+  no-footing calibration; `in3_run.py` (with `in3_v*.json` variants) and `in3_esc.py` re-tune it under
+  the revised IN tactics (current). Earlier lvl1 scripts are drafts.
 - Everything else: earlier calibration passes, kept for history.
 
 ## Running

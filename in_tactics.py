@@ -1,0 +1,30 @@
+"""IN-based tactics, revised (GM, 2026-11-26).
+
+IN 3 animals make a Committed Attack (Determined, +2) when their own blow is unlikely to land:
+chance to hit x chance the foe fails to defend below COMMIT_LAND.  The old trigger (the foe would
+probably defend, >60%) never fired against the Cripple, whose Dodge rarely succeeds, so a skill-4
+animal never committed.  Everything else in the IN table is unchanged:
+  IN 0-1 plain attacks; IN 2+ All-Out (Determined) on a helpless foe (frozen, stunned or down);
+  IN 3 also All-Out Defense below 1/3 HP; IN 4+ choose by expected harm (All-Out against a foe
+  still fighting); IN 5+ feints, Evaluate and Telegraphic Attack.
+"""
+import gurps_sim3 as S3
+from gurps_sim3 import p_success
+COMMIT_LAND = 0.40
+ENABLED = True
+_old = S3.choose_maneuver
+def choose_maneuver(c, tgt, threats):
+    t = c.t; pol = S3.policy(t)
+    if not ENABLED or pol['chooser'] != 'reflex' or 'committed_det' not in pol['menu']:
+        return _old(c, tgt, threats)
+    helpless = tgt.stunned or tgt.mstun or tgt.prone
+    if 'aod_hurt' in pol['menu'] and c.hp < t.HP / 3 and threats and c.passive_run < 2:
+        return 'aod', 'aod'
+    if 'aoa_det_helpless' in pol['menu'] and helpless:
+        return 'aoa_det', 'aoa'
+    _, dfn = tgt.defense_value(c)
+    p_land = p_success(c.base_skill(tgt)) * (1 - (p_success(dfn) if dfn is not None else 0))
+    if p_land < COMMIT_LAND:
+        return 'committed_det', 'committed'
+    return 'attack', 'attack'
+S3.choose_maneuver = choose_maneuver

@@ -1,0 +1,191 @@
+{
+ "Addax calf (hours old)|walked": {
+  "win": 0.981,
+  "death": 0.0,
+  "down": 0.029,
+  "inj": 0.152,
+  "fled": 0.908,
+  "rounds": 7.952,
+  "surprised": 0.0
+ },
+ "Addax calf (newborn)|walked": {
+  "win": 0.901,
+  "death": 0.0,
+  "down": 0.031,
+  "inj": 1.766,
+  "fled": 0.779,
+  "rounds": 7.814,
+  "surprised": 0.0
+ },
+ "Addax calf (weeks old)|walked": {
+  "win": 0.808,
+  "death": 0.0,
+  "down": 0.049,
+  "inj": 2.319,
+  "fled": 0.585,
+  "rounds": 5.892,
+  "surprised": 0.0
+ },
+ "Addax calf (months old)|walked": {
+  "win": 0.6,
+  "death": 0.0,
+  "down": 0.037,
+  "inj": 3.581,
+  "fled": 0.497,
+  "rounds": 4.824,
+  "surprised": 0.0
+ },
+ "Addax (yearling)|walked": {
+  "win": 0.148,
+  "death": 0.01,
+  "down": 0.592,
+  "inj": 5.859,
+  "fled": 0.105,
+  "rounds": 4.418,
+  "surprised": 0.0
+ },
+ "Addax cow|walked": {
+  "win": 0.104,
+  "death": 0.209,
+  "down": 0.818,
+  "inj": 8.214,
+  "fled": 0.103,
+  "rounds": 2.836,
+  "surprised": 0.0
+ },
+ "Dorcas gazelle fawn (newborn)|walked": {
+  "win": 0.28,
+  "death": 0.0,
+  "down": 0.21,
+  "inj": 4.898,
+  "fled": 0.244,
+  "rounds": 12.061,
+  "surprised": 0.916
+ },
+ "Dorcas gazelle fawn (weeks old)|walked": {
+  "win": 0.617,
+  "death": 0.0,
+  "down": 0.042,
+  "inj": 3.419,
+  "fled": 0.558,
+  "rounds": 10.368,
+  "surprised": 0.0
+ },
+ "Dorcas gazelle doe|walked": {
+  "win": 0.346,
+  "death": 0.003,
+  "down": 0.309,
+  "inj": 4.517,
+  "fled": 0.313,
+  "rounds": 3.859,
+  "surprised": 0.0
+ },
+ "Dorcas gazelle buck|walked": {
+  "win": 0.101,
+  "death": 0.013,
+  "down": 0.618,
+  "inj": 6.165,
+  "fled": 0.024,
+  "rounds": 3.924,
+  "surprised": 0.0
+ },
+ "Arabian bustard (hen)|walked": {
+  "win": 0.222,
+  "death": 0.0,
+  "down": 0.2,
+  "inj": 5.04,
+  "fled": 0.173,
+  "rounds": 10.84,
+  "surprised": 0.803
+ },
+ "Arabian bustard (male)|walked": {
+  "win": 0.162,
+  "death": 0.0,
+  "down": 0.191,
+  "inj": 5.339,
+  "fled": 0.132,
+  "rounds": 8.751,
+  "surprised": 0.805
+ },
+ "Cape hare|walked": {
+  "win": 0.405,
+  "death": 0.0,
+  "down": 0.237,
+  "inj": 4.22,
+  "fled": 0.289,
+  "rounds": 23.457,
+  "surprised": 0.912
+ },
+ "Spurred tortoise (half-grown)|walked": {
+  "win": 0.588,
+  "death": 0.0,
+  "down": 0.199,
+  "inj": 2.648,
+  "fled": 0.0,
+  "rounds": 64.346,
+  "surprised": 0.0
+ },
+ "Spurred tortoise (adult)|walked": {
+  "win": 0.283,
+  "death": 0.001,
+  "down": 0.216,
+  "inj": 4.603,
+  "fled": 0.0,
+  "rounds": 51.055,
+  "surprised": 0.0
+ },
+ "Diadem snake|walked": {
+  "win": 0.309,
+  "death": 0.0,
+  "down": 0.193,
+  "inj": 4.698,
+  "fled": 0.251,
+  "rounds": 13.309,
+  "surprised": 0.866
+ },
+ "Dorcas gazelle fawn (newborn)|seen": {
+  "win": 0.837,
+  "death": 0.0,
+  "down": 0.041,
+  "inj": 2.119,
+  "fled": 0.719,
+  "rounds": 9.503,
+  "surprised": 0.0
+ },
+ "Arabian bustard (hen)|seen": {
+  "win": 0.677,
+  "death": 0.0,
+  "down": 0.089,
+  "inj": 2.961,
+  "fled": 0.531,
+  "rounds": 16.507,
+  "surprised": 0.0
+ },
+ "Arabian bustard (male)|seen": {
+  "win": 0.555,
+  "death": 0.0,
+  "down": 0.08,
+  "inj": 3.672,
+  "fled": 0.459,
+  "rounds": 13.057,
+  "surprised": 0.0
+ },
+ "Cape hare|seen": {
+  "win": 0.904,
+  "death": 0.0,
+  "down": 0.08,
+  "inj": 1.194,
+  "fled": 0.692,
+  "rounds": 25.127,
+  "surprised": 0.0
+ },
+ "Diadem snake|seen": {
+  "win": 0.682,
+  "death": 0.0,
+  "down": 0.055,
+  "inj": 3.043,
+  "fled": 0.536,
+  "rounds": 9.428,
+  "surprised": 0.0
+ }
+}

@@ -1,0 +1,3 @@
+[["Addax calf (months old)", "sk9sst7", {"SST": 7}], ["Addax calf (months old)", "sk9hp8", {"HP": 8}],
+ ["Addax cow", "cow0", {"cow": 0}], ["Addax cow", "cow0sk11", {"cow": 0, "skill": 11}],
+ ["Addax cow", "big", {"skill": 12, "HP": 14, "LST": 13, "dmg": [1, 1, "imp"]}]]
