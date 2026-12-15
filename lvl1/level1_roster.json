@@ -31,7 +31,9 @@
   ],
   "cow": 6,
   "ST": 3,
-  "HT": 8
+  "HT": 8,
+  "body": "quadruped",
+  "tail": true
  },
  "Addax calf (newborn)": {
   "PR": 6,
@@ -65,7 +67,9 @@
   ],
   "cow": 9,
   "ST": 4,
-  "HT": 9
+  "HT": 9,
+  "body": "quadruped",
+  "tail": true
  },
  "Addax calf (weeks old)": {
   "PR": 6,
@@ -99,7 +103,9 @@
   ],
   "cow": 9,
   "ST": 5,
-  "HT": 10
+  "HT": 10,
+  "body": "quadruped",
+  "tail": true
  },
  "Addax calf (months old)": {
   "PR": 7,
@@ -133,7 +139,9 @@
   ],
   "cow": 9,
   "ST": 6,
-  "HT": 11
+  "HT": 11,
+  "body": "quadruped",
+  "tail": true
  },
  "Addax (yearling)": {
   "PR": 7,
@@ -167,7 +175,9 @@
   ],
   "cow": 12,
   "ST": 9,
-  "HT": 12
+  "HT": 12,
+  "body": "quadruped",
+  "tail": true
  },
  "Addax cow": {
   "PR": 7,
@@ -201,7 +211,9 @@
   ],
   "cow": 12,
   "ST": 12,
-  "HT": 12
+  "HT": 12,
+  "body": "quadruped",
+  "tail": true
  },
  "Dorcas gazelle fawn (newborn)": {
   "PR": 7,
@@ -235,7 +247,9 @@
   ],
   "cow": 9,
   "ST": 3,
-  "HT": 9
+  "HT": 9,
+  "body": "quadruped",
+  "tail": true
  },
  "Dorcas gazelle fawn (weeks old)": {
   "PR": 7,
@@ -269,7 +283,9 @@
   ],
   "cow": 9,
   "ST": 4,
-  "HT": 10
+  "HT": 10,
+  "body": "quadruped",
+  "tail": true
  },
  "Dorcas gazelle doe": {
   "PR": 8,
@@ -303,7 +319,9 @@
   ],
   "cow": 9,
   "ST": 6,
-  "HT": 10
+  "HT": 10,
+  "body": "quadruped",
+  "tail": true
  },
  "Dorcas gazelle buck": {
   "PR": 8,
@@ -337,7 +355,9 @@
   ],
   "cow": 12,
   "ST": 8,
-  "HT": 11
+  "HT": 11,
+  "body": "quadruped",
+  "tail": true
  },
  "Arabian bustard (hen)": {
   "PR": 7,
@@ -439,7 +459,8 @@
   ],
   "cow": 9,
   "ST": 3,
-  "HT": 9
+  "HT": 9,
+  "body": "quadruped"
  },
  "Spurred tortoise (half-grown)": {
   "PR": 4,
@@ -478,13 +499,13 @@
    "neck": 1,
    "arm": 1,
    "leg": 1,
-   "hand": 1,
    "foot": 1,
    "groin": 3
   },
   "ST": 7,
   "HT": 14,
-  "shell_bound": true
+  "shell_bound": true,
+  "body": "quadruped"
  },
  "Spurred tortoise (adult)": {
   "PR": 4,
@@ -523,13 +544,13 @@
    "neck": 2,
    "arm": 2,
    "leg": 2,
-   "hand": 2,
    "foot": 2,
    "groin": 4
   },
   "ST": 13,
   "HT": 15,
-  "shell_bound": true
+  "shell_bound": true,
+  "body": "quadruped"
  },
  "Diadem snake": {
   "PR": 7,
