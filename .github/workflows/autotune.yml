@@ -1,0 +1,47 @@
+name: Auto-tune a level
+
+on:
+  workflow_dispatch:
+    inputs:
+      targets:
+        description: "Targets file (budgets and knobs per animal)"
+        default: "lvl1/level1_targets.json"
+      animals:
+        description: "Animals to tune, comma-separated (blank = all)"
+        default: ""
+      check:
+        description: "Only measure, don't tune"
+        type: boolean
+        default: false
+      final:
+        description: "Fights for the final check (3,000 for budgets 12 and up)"
+        default: "1500"
+
+jobs:
+  autotune:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install numpy scipy
+      - name: Run the auto-tuner
+        env:
+          TARGETS: ${{ inputs.targets }}
+          ANIMALS: ${{ inputs.animals }}
+          CHECK: ${{ inputs.check }}
+          FINAL: ${{ inputs.final }}
+        run: |
+          set -- "$TARGETS" --final "$FINAL"
+          if [ -n "$ANIMALS" ]; then set -- "$@" --animals "$ANIMALS"; fi
+          if [ "$CHECK" = "true" ]; then set -- "$@" --check; fi
+          python3 autotune.py "$@"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: autotune-results
+          path: |
+            autotune_report.json
+            lvl1/*_tuned.json
+          if-no-files-found: ignore

@@ -1,0 +1,15 @@
+[
+ {
+  "animal": "Addax cow",
+  "target": 16,
+  "win": 0.054,
+  "implied": 15.44,
+  "budget": 16,
+  "ok": true,
+  "death": 0.217,
+  "surprised": 0.0,
+  "rounds": 3.2,
+  "seen": null,
+  "changes": "HP 12\u219213"
+ }
+]

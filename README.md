@@ -35,3 +35,18 @@ Run from the repository root (several modules open data files relative to the wo
     python3 lvl1/nofoot.py                   # the whole Level 1 roster, no footing
 
 Results print win rate, death rate and the budget the odds imply. Python 3, numpy and scipy (fit only).
+
+## Auto-tuner
+
+`autotune.py` adjusts each animal's stats one step at a time until the Cripple's odds against it
+alone land in the middle of its target budget, then checks the result with a full-size run.
+A level's targets file names its roster, its level module, whether it has bad footing, and each
+animal's budget and the stats the tuner may change (`knobs`, default skill, SST and HP; also LST,
+DR, dmg and cow, Cowardice's self-control number), each by at most `max_shift` (default 3).
+
+    python3 autotune.py lvl1/level1_targets.json --check              # measure every animal
+    python3 autotune.py lvl1/level1_targets.json --animals "Addax cow" # tune one
+
+It writes `<roster>_tuned.json` and `autotune_report.json` and prints a table. On GitHub, run the
+"Auto-tune a level" workflow (Actions tab, Run workflow): the table appears in the run's summary
+and the files as a downloadable artifact.

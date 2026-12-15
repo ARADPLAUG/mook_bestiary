@@ -1,0 +1,70 @@
+{
+ "roster": "lvl1/level1_roster.json",
+ "level_module": "lvl1/level1.py",
+ "footing": false,
+ "animals": {
+  "Addax calf (hours old)": {
+   "budget": 1
+  },
+  "Addax calf (newborn)": {
+   "budget": 2
+  },
+  "Addax calf (weeks old)": {
+   "budget": 3
+  },
+  "Spurred tortoise (half-grown)": {
+   "budget": 4,
+   "knobs": [
+    "skill",
+    "HP",
+    "LST"
+   ]
+  },
+  "Dorcas gazelle fawn (weeks old)": {
+   "budget": 5
+  },
+  "Addax calf (months old)": {
+   "budget": 6
+  },
+  "Cape hare": {
+   "budget": 6
+  },
+  "Dorcas gazelle fawn (newborn)": {
+   "budget": 7
+  },
+  "Diadem snake": {
+   "budget": 7
+  },
+  "Spurred tortoise (adult)": {
+   "budget": 8,
+   "knobs": [
+    "skill",
+    "HP",
+    "LST"
+   ]
+  },
+  "Dorcas gazelle doe": {
+   "budget": 8
+  },
+  "Arabian bustard (hen)": {
+   "budget": 8
+  },
+  "Arabian bustard (male)": {
+   "budget": 10
+  },
+  "Addax (yearling)": {
+   "budget": 12
+  },
+  "Dorcas gazelle buck": {
+   "budget": 14
+  },
+  "Addax cow": {
+   "budget": 16,
+   "knobs": [
+    "skill",
+    "cow",
+    "HP"
+   ]
+  }
+ }
+}
