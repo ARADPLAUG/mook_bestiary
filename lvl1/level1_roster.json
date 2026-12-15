@@ -254,7 +254,7 @@
   "CH": 3,
   "ATH": 10,
   "FORT": 10,
-  "HP": 3,
+  "HP": 2,
   "FP": 8,
   "speed": 4.25,
   "move": 12,
@@ -316,7 +316,7 @@
   "stealth": null,
   "adapted": "",
   "LST": 6,
-  "SST": 7,
+  "SST": 8,
   "CO": 10,
   "IN": 3,
   "CH": 3,
@@ -336,7 +336,7 @@
    "imp"
   ],
   "cow": 12,
-  "ST": 7,
+  "ST": 8,
   "HT": 11
  },
  "Arabian bustard (hen)": {
@@ -390,7 +390,7 @@
   "CH": 2,
   "ATH": 11,
   "FORT": 10,
-  "HP": 7,
+  "HP": 8,
   "FP": 11,
   "speed": 4.25,
   "move": 7,
@@ -424,7 +424,7 @@
   "CH": 2,
   "ATH": 12,
   "FORT": 9,
-  "HP": 2,
+  "HP": 3,
   "FP": 12,
   "speed": 5.25,
   "move": 16,
@@ -442,7 +442,7 @@
   "HT": 9
  },
  "Spurred tortoise (half-grown)": {
-  "PR": 5,
+  "PR": 4,
   "AR": 0,
   "DR": 3,
   "CR": false,
@@ -453,7 +453,7 @@
   "adapted": "",
   "LST": 7,
   "SST": 4,
-  "CO": 4,
+  "CO": 3,
   "IN": 1,
   "CH": 1,
   "ATH": 6,
@@ -483,10 +483,11 @@
    "groin": 3
   },
   "ST": 7,
-  "HT": 14
+  "HT": 14,
+  "shell_bound": true
  },
  "Spurred tortoise (adult)": {
-  "PR": 5,
+  "PR": 4,
   "AR": 0,
   "DR": 4,
   "CR": false,
@@ -495,21 +496,21 @@
   "estimate": false,
   "stealth": null,
   "adapted": "",
-  "LST": 10,
+  "LST": 13,
   "SST": 6,
-  "CO": 4,
+  "CO": 3,
   "IN": 1,
   "CH": 1,
   "ATH": 7,
   "FORT": 15,
-  "HP": 14,
+  "HP": 16,
   "FP": 7,
   "speed": 1.0,
   "move": 1,
   "dodge": 4,
   "vis": 9,
   "SM": -2,
-  "skill": 7,
+  "skill": 5,
   "dmg": [
    1,
    -3,
@@ -526,8 +527,9 @@
    "foot": 2,
    "groin": 4
   },
-  "ST": 10,
-  "HT": 15
+  "ST": 13,
+  "HT": 15,
+  "shell_bound": true
  },
  "Diadem snake": {
   "PR": 7,

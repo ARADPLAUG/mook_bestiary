@@ -8,7 +8,7 @@ a first version that committed when the blow's chance to land was under 40%).  T
   IN 3 also All-Out Defense below 1/3 HP; IN 4+ choose by expected harm (All-Out against a foe
   still fighting); IN 5+ feints, Evaluate and Telegraphic Attack.
 """
-import gurps_sim3 as S3
+import gurps_sim3 as S3, gurps_grap as GG
 from gurps_sim3 import p_success
 COMMIT_SKILL = 6
 ENABLED = True
@@ -17,6 +17,8 @@ def choose_maneuver(c, tgt, threats):
     t = c.t; pol = S3.policy(t)
     if not ENABLED or pol['chooser'] != 'reflex' or 'committed_det' not in pol['menu']:
         return _old(c, tgt, threats)
+    if GG.grapplers(c):                    # held: bite from the hold or break free (gurps_grap), as before
+        return _old(c, tgt, threats)       # (fix 2026-12-15: this check was missing, so held IN 3 animals fought on)
     helpless = tgt.stunned or tgt.mstun or tgt.prone
     if 'aod_hurt' in pol['menu'] and c.hp < t.HP / 3 and threats and c.passive_run < 2:
         return 'aod', 'aod'

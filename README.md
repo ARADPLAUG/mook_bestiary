@@ -13,6 +13,7 @@ GURPS 4e combat simulator used to calibrate the Sand Sea Bestiary (claude.ai doc
 - Bad footing on loose sand, -2 to hit / -1 to defend unless adapted (`footing.py`),
   switched per level with `play_model.FOOTING_ON`.
 - Surprise: ambusher's Stealth vs the PC's Vision (B393).
+- Shell-Bound (`shell.py`): a tortoise taken down is out of the fight (it can't right itself in time).
 - Animal tactics by IN (`gurps_sim3.POLICY`, revised in `in_tactics.py`): IN 2+ All-Out on a helpless
   foe; IN 3 Committed Attack when its effective attack skill is 6 or less; IN 4+ choose by expected harm.
 
@@ -50,3 +51,6 @@ DR, dmg and cow, Cowardice's self-control number), each by at most `max_shift` (
 It writes `<roster>_tuned.json` and `autotune_report.json` and prints a table. On GitHub, run the
 "Auto-tune a level" workflow (Actions tab, Run workflow): the table appears in the run's summary
 and the files as a downloadable artifact.
+
+`lvl1/doc_lists.py` writes the bestiary's roster table and stat lists from `level1_roster.json` and
+`level1_report.json` (the tuner's report), so a re-tune updates the doc's numbers by data, not by hand.

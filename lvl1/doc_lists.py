@@ -1,0 +1,65 @@
+"""Generate the Sand Sea Bestiary's Level 1 stat lists and roster table from the roster and report."""
+import json, itertools, os
+H = os.path.dirname(os.path.abspath(__file__))
+R = json.load(open(os.path.join(H, 'level1_roster.json')))
+REP = {r['animal']: r for r in json.load(open(os.path.join(H, 'level1_report.json')))}
+ATK = {'Addax calf (hours old)': 'Butt', 'Addax calf (newborn)': 'Butt', 'Addax calf (weeks old)': 'Butt',
+       'Spurred tortoise (half-grown)': 'Bite', 'Dorcas gazelle fawn (weeks old)': 'Kick', 'Addax calf (months old)': 'Butt',
+       'Cape hare': 'Claws', 'Dorcas gazelle fawn (newborn)': 'Kick', 'Diadem snake': 'Bite', 'Spurred tortoise (adult)': 'Bite',
+       'Dorcas gazelle doe': 'Horns', 'Arabian bustard (hen)': 'Beak', 'Arabian bustard (male)': 'Beak',
+       'Addax (yearling)': 'Horns', 'Dorcas gazelle buck': 'Horns', 'Addax cow': 'Horns'}
+DR = {'Spurred tortoise (half-grown)': '3 (shell, over the body; 1 on head, neck and limbs)',
+      'Spurred tortoise (adult)': '4 (shell, over the body; 2 on head, neck and limbs)'}
+RIGHT = {'Spurred tortoise (half-grown)': 6, 'Spurred tortoise (adult)': 4}
+SHE = {'Dorcas gazelle doe', 'Arabian bustard (hen)', 'Addax cow'}
+COMES = {1: '6.5%', 2: '18.5%', 3: '12%', 4: '12.5%', 5: '12.5%', 6: '12%', 7: '10.6%', 8: '7.9%', 10: '4.6%', 12: '1.9%', 14: '0.5%', 16: 'boss'}
+p3 = {}
+for a in itertools.product(range(1, 7), repeat=3): p3[sum(a)] = p3.get(sum(a), 0) + 1 / 216
+def le(k): return sum(v for s, v in p3.items() if s <= k)
+def pct(x): x *= 100; return ('%.0f%%' % x) if x >= 10 else ('%.1f%%' % x)
+def crest(sm): return '%d%%' % round(100 * le(8 + sm))
+def neg(v): return ('−%d' % -v) if v < 0 else ('+%d' % v if v > 0 else '0')
+def dmg(d):
+    n, a, t = d; return f"{n}d{'' if a == 0 else (('+%d' % a) if a > 0 else '−%d' % -a)} {t}"
+BEH = {1: 'plain attacks on one target.', 2: 'plain attacks at whoever last hit it; All-Out on a helpless foe.',
+       3: 'plain attacks; a Committed Attack when its attack skill is 6 or less; All-Out on a helpless foe; All-Out Defense below 1/3 HP.'}
+def stat_list(n):
+    d = R[n]; r = REP[n]; she = n in SHE; it = 'she' if she else 'it'
+    traits = []
+    if d.get('adapted'): traits.append('Terrain Adaptation (Sand)')
+    if d.get('shell_bound'):
+        traits.append(f"Shell-Bound: on its back it can't Change Posture, and rights itself only on a roll of {RIGHT[n]} or less, once a minute, so a takedown puts it out of the fight")
+    traits.append(f"Cowardice ({d['cow']})" if d['cow'] else 'no Cowardice')
+    tr = ', '.join(traits) if not d.get('shell_bound') else '; '.join(traits)
+    beh = f"**Behaviour (IN {d['IN']}):** {BEH[d['IN']]}"
+    if n == 'Addax cow':
+        res = f" From the crest he spots her {crest(d['SM'])} of the time per look."
+    elif d.get('stealth') is not None:
+        who = 'the Cripple' if n == 'Arabian bustard (male)' else 'he'
+        res = f" Walked into, {it if not she else 'she'} surprises him {pct(r['surprised'])} of the time and {who} wins {pct(r['win'])}; seen first, {pct(r['seen'])}."
+        if n == 'Arabian bustard (male)': res = res.replace(' it surprises', ' he surprises')
+    else:
+        kill = f", and {it} kills him in {pct(r['death'])} of fights" if r['death'] >= 0.0005 else ''
+        if n == 'Dorcas gazelle buck': kill = kill.replace(', and it kills', ', and the buck kills')
+        res = f" The Cripple wins {pct(r['win'])}{kill}. From the crest he spots {'her' if she else 'it'} {crest(d['SM'])} of the time per look."
+    speed = '%.2f' % d['speed']
+    return '\n'.join([
+        f"- **Lifting ST** {d['LST']} · **Striking ST** {d['SST']} · **CO** {d['CO']} · **PR** {d['PR']} · **IN** {d['IN']} · **AR** {d['AR']} · **CH** {d['CH']} · **Athleticism** {d['ATH']} · **Fortitude** {d['FORT']}",
+        f"- **HP** {d['HP']} · **FP** {d['FP']} · **Speed** {speed} · **Move** {d['move']} · **Dodge** {d['dodge']} · **Vision** {d['vis']} · **SM** {neg(d['SM'])}",
+        f"- **{ATK[n]}** {d['skill']}: {dmg(d['dmg'])} · **DR** {DR.get(n, d['DR'])}",
+        f"- **Traits:** {tr}",
+        f"- {beh}{res}"])
+def table():
+    rows = ['| Budget | Comes up (per room) | Animal | Hides | He wins | If he saw it first | Spotted from the crest, per look |',
+            '| --- | --- | --- | --- | --- | --- | --- |']
+    T = json.load(open(os.path.join(H, 'level1_targets.json')))['animals']; last = None
+    for n in REP:
+        b = T[n]['budget']; d = R[n]; r = REP[n]; hides = d.get('stealth') is not None
+        rows.append(f"| {b if b != 16 else 16} | {COMES[b] if b != last else ''} | {n} | {'yes' if hides else 'no'} | {pct(r['win'])} | "
+                    f"{pct(r['seen']) if hides else '—'} | {'under 1%' if hides else crest(d['SM'])} |")
+        last = b
+    return '\n'.join(rows)
+if __name__ == '__main__':
+    out = {'table': table(), 'lists': {n: stat_list(n) for n in REP}}
+    json.dump(out, open(os.path.join(H, 'doc_lists.json'), 'w'), indent=1, ensure_ascii=False)
+    print(out['table']); print(); print(out['lists']['Spurred tortoise (adult)']); print(); print(out['lists']['Arabian bustard (male)']); print(out['lists']['Dorcas gazelle buck'])
