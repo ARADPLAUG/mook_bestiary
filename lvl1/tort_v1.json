@@ -1,0 +1,4 @@
+[["Spurred tortoise (half-grown)", "sk6", {"speed": 1.0, "dodge": 4, "skill": 6}],
+ ["Spurred tortoise (half-grown)", "sst5", {"speed": 1.0, "dodge": 4, "SST": 5}],
+ ["Spurred tortoise (half-grown)", "hp10", {"speed": 1.0, "dodge": 4, "HP": 10}],
+ ["Spurred tortoise (half-grown)", "lst8", {"speed": 1.0, "dodge": 4, "LST": 8}]]
