@@ -28,3 +28,27 @@ def choose_maneuver(c, tgt, threats):
         return 'committed_det', 'committed'
     return 'attack', 'attack'
 S3.choose_maneuver = choose_maneuver
+
+
+# Proposal (not adopted): an IN 3 animal adds Mighty Blows to its Committed Attacks, when the FP
+# allows and the extra damage is worth it, as IN 4+ fighters do.  Off unless switched on.
+MIGHTY_COMMITTED = False
+MIGHTY_ALL_LOW_IN = False      # test only: IN 0-3 use Mighty Blows on any attack but All-Out, when worth it
+_fp_ok = S3.C3.fp_ok
+def fp_ok(s, cost=1):
+    if getattr(s, '_press', False):
+        return s.fp - cost >= s.t.FP / 3
+    return _fp_ok(s, cost)
+S3.C3.fp_ok = fp_ok
+_act = S3.act
+def act(c, tgt, o):
+    name = S3.policy(c.t)['name']
+    press = ((MIGHTY_COMMITTED and o == 'committed_det' and name == 'environmental')
+             or (MIGHTY_ALL_LOW_IN and isinstance(o, str) and not o.startswith('aoa')
+                 and name in ('mindless', 'hardcoded', 'associative', 'environmental')))
+    if press: c._press = True
+    try:
+        return _act(c, tgt, o)
+    finally:
+        if press: c._press = False
+S3.act = act
