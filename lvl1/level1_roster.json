@@ -391,7 +391,9 @@
   ],
   "cow": 9,
   "ST": 5,
-  "HT": 10
+  "HT": 10,
+  "body": "avian",
+  "tail": true
  },
  "Arabian bustard (male)": {
   "PR": 7,
@@ -425,7 +427,9 @@
   ],
   "cow": 9,
   "ST": 7,
-  "HT": 10
+  "HT": 10,
+  "body": "avian",
+  "tail": true
  },
  "Cape hare": {
   "PR": 7,
@@ -584,6 +588,7 @@
   ],
   "cow": 9,
   "ST": 4,
-  "HT": 11
+  "HT": 11,
+  "body": "vermiform"
  }
 }

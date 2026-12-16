@@ -1,4 +1,11 @@
-"""Quadruped hit locations (Basic Set p. B552; GM, 2026-12-15).
+"""Non-human hit locations (Basic Set pp. B552-553; GM, 2026-12-15/16).
+
+Avian ("body": "avian"): 'arm' is a wing (limb, -2), plus legs, feet and, with "tail": true, a
+tail; no hands.  A crippled wing grounds a flyer, which changes nothing in a fight at contact.
+A flyer's crippled tail costs -2 DX (and halves Move): -2 to its attack.
+Vermiform ("body": "vermiform"): eye, skull, face, neck, torso and vitals only.
+
+Quadruped hit locations (Basic Set p. B552; GM, 2026-12-15).
 
 An animal whose roster entry has "body": "quadruped" is hit on the quadruped table, not the
 human one.  The internal names stay the simulator's: 'arm' is a foreleg, 'leg' a hind leg,
@@ -29,11 +36,14 @@ def has_tail(t):
     return bool(F.R.get(getattr(t, 'name', None), {}).get('tail'))
 
 
+NO_LOC = {'quadruped': {'hand'}, 'avian': {'hand'},
+          'vermiform': {'arm', 'hand', 'leg', 'foot', 'groin'}}
 def target_locs(a, d):
     ls = S.locs_for(a)
-    if not ENABLED or body(d) != 'quadruped':
+    b = body(d)
+    if not ENABLED or b not in NO_LOC:
         return ls
-    out = [l for l in ls if l != 'hand']
+    out = [l for l in ls if l not in NO_LOC[b]]
     if (has_tail(d) and S.policy(a)['aim'] == 'any'
             and S.max_loc_penalty(a.PR) <= PEN['tail']):
         out.append('tail')
@@ -88,11 +98,14 @@ C3.take = take
 
 _cs = C3.cripple_side
 def cripple_side(s, loc, side):
-    if not ENABLED or body(s.t) != 'quadruped':
-        return _cs(s, loc, side)
-    if loc == 'tail':
-        s.tail_crippled = True
+    b = body(s.t)
+    if ENABLED and loc == 'tail':
+        s.tail_crippled = 2 if b == 'avian' else 1   # a flyer: -2 DX; a ground animal: -1
         return
+    if ENABLED and b == 'avian' and loc == 'arm':
+        return                                       # a crippled wing: it can't fly
+    if not ENABLED or b != 'quadruped':
+        return _cs(s, loc, side)
     limb = {'arm': 'fore', 'hand': 'fore', 'leg': 'hind'}.get(loc) or random.choice(('fore', 'hind'))
     lost = getattr(s, 'legs_lost', None)
     if lost is None:
@@ -105,5 +118,5 @@ C3.cripple_side = cripple_side
 
 _bs = C3.base_skill
 def base_skill(s, tgt=None):
-    return _bs(s, tgt) - (1 if getattr(s, 'tail_crippled', False) else 0)
+    return _bs(s, tgt) - int(getattr(s, 'tail_crippled', 0))
 C3.base_skill = base_skill
