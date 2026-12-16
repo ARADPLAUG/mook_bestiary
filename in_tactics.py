@@ -30,25 +30,43 @@ def choose_maneuver(c, tgt, threats):
 S3.choose_maneuver = choose_maneuver
 
 
-# Proposal (not adopted): an IN 3 animal adds Mighty Blows to its Committed Attacks, when the FP
-# allows and the extra damage is worth it, as IN 4+ fighters do.  Off unless switched on.
-MIGHTY_COMMITTED = False
-MIGHTY_ALL_LOW_IN = False      # test only: IN 0-3 use Mighty Blows on any attack but All-Out, when worth it
+
+# Extra effort below IN 4 (GM, 2026-12-16).  Never if it would leave the animal under 1/3 of its FP.
+#   IN 2: on a helpless foe, its All-Out Attack (Determined) is a Rapid Strike with Flurry of Blows.
+#   IN 3: the same, unless the extra blow would put its skill below 6 (then a single All-Out Attack);
+#         and its Committed Attacks carry Mighty Blows.
+EE_LOW_IN = True
+FLURRY_WITH_AOA = True         # the reading used: Flurry on the All-Out Attack, at +4 and the halved -3
+def _fp_room(c, cost):
+    return c.fp - cost >= c.t.FP / 3
+def _rs(t):
+    return (3 if t.wm else 6) // 2                     # the Rapid Strike penalty, halved by Flurry
+_choose = S3.choose_maneuver
+def choose_low_in(c, tgt, threats):
+    t = c.t; name = S3.policy(t)['name']
+    if (EE_LOW_IN and name in ('associative', 'environmental') and not GG.grapplers(c)
+            and (tgt.stunned or tgt.mstun or tgt.prone)
+            and not ('aod_hurt' in S3.policy(t)['menu'] and c.hp < t.HP / 3 and threats and c.passive_run < 2)
+            and _fp_room(c, 2)):
+        bonus = 4 if FLURRY_WITH_AOA else 0
+        if name == 'associative' or c.base_skill(tgt) + bonus - _rs(t) >= 6:
+            return ('aoa_rapid', 'aoa') if FLURRY_WITH_AOA else ('rapid', 'attack')
+    return _choose(c, tgt, threats)
+S3.choose_maneuver = choose_low_in
 _fp_ok = S3.C3.fp_ok
 def fp_ok(s, cost=1):
     if getattr(s, '_press', False):
-        return s.fp - cost >= s.t.FP / 3
+        return _fp_room(s, cost)
     return _fp_ok(s, cost)
 S3.C3.fp_ok = fp_ok
 _act = S3.act
 def act(c, tgt, o):
     name = S3.policy(c.t)['name']
-    press = ((MIGHTY_COMMITTED and o == 'committed_det' and name == 'environmental')
-             or (MIGHTY_ALL_LOW_IN and isinstance(o, str) and not o.startswith('aoa')
-                 and name in ('mindless', 'hardcoded', 'associative', 'environmental')))
-    if press: c._press = True
+    press = EE_LOW_IN and name in ('associative', 'environmental') and o in ('aoa_rapid', 'rapid')
+    always = EE_LOW_IN and name == 'environmental' and o == 'committed_det' and _fp_room(c, 1)
+    c._press = press or always; c._mighty_always = always
     try:
         return _act(c, tgt, o)
     finally:
-        if press: c._press = False
+        c._press = False; c._mighty_always = False
 S3.act = act

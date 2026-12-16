@@ -558,6 +558,8 @@ def act(c, tgt, o):
         if o.startswith('aoa') or not c.fp_ok():
             return o_dmg
         b = dmg_bonus(t, 'mighty')
+        if getattr(c, '_mighty_always', False):         # IN 3 on a Committed Attack (GM, 2026-12-16)
+            c.fp -= 1; return o_dmg + b
         _, dfn = tgt.defense_value(c)
         plain = strike_ev(t, tgt.t, c.base_skill(tgt), dfn, o_dmg)[2]
         boosted = strike_ev(t, tgt.t, c.base_skill(tgt), dfn, o_dmg + b)[2]
