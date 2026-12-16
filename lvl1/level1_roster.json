@@ -509,7 +509,8 @@
   "ST": 7,
   "HT": 14,
   "shell_bound": true,
-  "body": "quadruped"
+  "body": "quadruped",
+  "weight": 50
  },
  "Spurred tortoise (adult)": {
   "PR": 4,
@@ -521,7 +522,7 @@
   "estimate": false,
   "stealth": null,
   "adapted": "",
-  "LST": 13,
+  "LST": 12,
   "SST": 6,
   "CO": 3,
   "IN": 1,
@@ -551,10 +552,11 @@
    "foot": 2,
    "groin": 4
   },
-  "ST": 13,
+  "ST": 12,
   "HT": 15,
   "shell_bound": true,
-  "body": "quadruped"
+  "body": "quadruped",
+  "weight": 100
  },
  "Diadem snake": {
   "PR": 7,

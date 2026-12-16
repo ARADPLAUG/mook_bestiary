@@ -28,7 +28,9 @@ def stat_list(n):
     traits = []
     if d.get('adapted'): traits.append('Terrain Adaptation (Sand)')
     if d.get('shell_bound'):
-        traits.append(f"Shell-Bound: on its back it can't Change Posture, and rights itself only on a roll of {RIGHT[n]} or less, once a minute, so a takedown puts it out of the fight")
+        traits.append(f"Shell-Bound: on its back it can't Change Posture, and rights itself only on a roll of {RIGHT[n]} or less, once a minute, so turning it over puts it out of the fight. "
+                      f"Turning it over takes a grab and then a Two-Handed Lift of up to 8×BL, which takes four seconds and it may break free; it weighs about {d['weight']} lb"
+                      + (", within his 57.6 lb" if d['weight'] <= 57.6 else ", too heavy for him (57.6 lb)"))
     traits.append(f"Cowardice ({d['cow']})" if d['cow'] else 'no Cowardice')
     tr = ', '.join(traits) if not d.get('shell_bound') else '; '.join(traits)
     beh = f"**Behaviour (IN {d['IN']}):** {BEH[d['IN']]}"
