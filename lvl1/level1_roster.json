@@ -469,7 +469,7 @@
  "Spurred tortoise (half-grown)": {
   "PR": 4,
   "AR": 0,
-  "DR": 3,
+  "DR": 4,
   "CR": false,
   "HPT": false,
   "flex": false,
@@ -498,13 +498,13 @@
   ],
   "cow": 0,
   "locDR": {
-   "skull": 1,
-   "face": 1,
-   "neck": 1,
-   "arm": 1,
-   "leg": 1,
-   "foot": 1,
-   "groin": 3
+   "skull": 2,
+   "face": 2,
+   "neck": 2,
+   "arm": 2,
+   "leg": 2,
+   "foot": 2,
+   "groin": 4
   },
   "ST": 7,
   "HT": 14,
@@ -515,7 +515,7 @@
  "Spurred tortoise (adult)": {
   "PR": 4,
   "AR": 0,
-  "DR": 4,
+  "DR": 5,
   "CR": false,
   "HPT": false,
   "flex": false,
@@ -550,7 +550,7 @@
    "arm": 2,
    "leg": 2,
    "foot": 2,
-   "groin": 4
+   "groin": 5
   },
   "ST": 12,
   "HT": 15,

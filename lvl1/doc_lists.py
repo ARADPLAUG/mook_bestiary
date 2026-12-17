@@ -8,8 +8,8 @@ ATK = {'Addax calf (hours old)': 'Butt', 'Addax calf (newborn)': 'Butt', 'Addax 
        'Cape hare': 'Claws', 'Dorcas gazelle fawn (newborn)': 'Kick', 'Diadem snake': 'Bite', 'Spurred tortoise (adult)': 'Bite',
        'Dorcas gazelle doe': 'Horns', 'Arabian bustard (hen)': 'Beak', 'Arabian bustard (male)': 'Beak',
        'Addax (yearling)': 'Horns', 'Dorcas gazelle buck': 'Horns', 'Addax cow': 'Horns'}
-DR = {'Spurred tortoise (half-grown)': '3 (shell, over the body and tail; 1 on head, neck and legs)',
-      'Spurred tortoise (adult)': '4 (shell, over the body and tail; 2 on head, neck and legs)'}
+DR = {'Spurred tortoise (half-grown)': '4 (shell, over the body and tail; 2 on head, neck and legs)',
+      'Spurred tortoise (adult)': '5 (shell, over the body and tail; 2 on head, neck and legs)'}
 RIGHT = {'Spurred tortoise (half-grown)': 6, 'Spurred tortoise (adult)': 4}
 SHE = {'Dorcas gazelle doe', 'Arabian bustard (hen)', 'Addax cow'}
 COMES = {1: '6.5%', 2: '18.5%', 3: '12%', 4: '12.5%', 5: '12.5%', 6: '12%', 7: '10.6%', 8: '7.9%', 10: '4.6%', 12: '1.9%', 14: '0.5%', 16: 'boss'}
