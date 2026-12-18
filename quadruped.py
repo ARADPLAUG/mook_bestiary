@@ -39,6 +39,8 @@ def has_tail(t):
 NO_LOC = {'quadruped': {'hand'}, 'avian': {'hand'},
           'vermiform': {'arm', 'hand', 'leg', 'foot', 'groin'}}
 def target_locs(a, d):
+    if getattr(a, 'trample', False) and getattr(a, 'SM', 0) - getattr(d, 'SM', 0) >= 3:
+        return ('torso',)                 # B404: 3+ SM apart, no hit location (large-area injury)
     ls = S.locs_for(a)
     b = body(d)
     if not ENABLED or b not in NO_LOC:

@@ -160,6 +160,7 @@ def __init__(s, t, side, i):
     s.t_noparry = replace(t, parry=0) if t.parry else t
     s.t_punch = t
     s.t_kick = getattr(t, 'kick_t', None); s.t_stamp = getattr(t, 'stamp_t', None)
+    s.t_trample = getattr(t, 'trample_t', None)
 C3.__init__ = __init__
 CUR = []
 _orig_ci = C3.__init__
@@ -221,7 +222,14 @@ def morale_value(c, tgt, ev):
 
 def _with_mode(c, mode):
     c.mode = mode
-    c.t = {'punch': c.t_punch, 'kick': c.t_kick, 'stamp': c.t_stamp}[mode]
+    c.t = {'punch': c.t_punch, 'kick': c.t_kick, 'stamp': c.t_stamp, 'trample': c.t_trample}[mode]
+
+TRAMPLE = True            # B404 (GM, 2026-12-19)
+def can_trample(c, tgt):
+    """Trampling (B404): his SM exceeds the victim's by 2 or more, or by 1 if it lies prone and he doesn't."""
+    if not TRAMPLE or c.prone: return False
+    d = c.t_punch.SM - tgt.t.SM
+    return d >= 2 or (d >= 1 and tgt.prone)
 
 def pc_choose(c, tgt, threats):
     g = c.grappling
@@ -243,9 +251,10 @@ def pc_choose(c, tgt, threats):
         else:
             return (('pin' if g.prone else 'takedown'), g), 'committed'
     best = None
-    for mode in ('punch', 'kick', 'stamp'):
+    for mode in ('punch', 'kick', 'stamp', 'trample'):
         tt = getattr(c, 't_' + mode)
         if tt is None or (mode == 'stamp' and not tgt.prone): continue
+        if mode == 'trample' and not can_trample(c, tgt): continue
         _with_mode(c, mode)
         table = S.options_ev(c, tgt, threats)
         sc = {k: v[0] + morale_value(c, tgt, v[1]) for k, v in table.items()}
@@ -360,6 +369,8 @@ def pc6(kit='bare'):
     t.kick_t.human = True; t.kick_t.can_grapple = t.can_grapple
     t.stamp_t = replace(t, skill=3, add=-3)              # Stamp Kick: Brawling-3, thr+1
     t.stamp_t.human = True; t.stamp_t.can_grapple = t.can_grapple
+    t.trample_t = replace(t, skill=6, add=-4)           # Trampling (B404): Brawling, thrust cr
+    t.trample_t.human = True; t.trample_t.can_grapple = t.can_grapple; t.trample_t.trample = True
     return t
 
 def run(a, b, n=1000, **kw):
@@ -385,7 +396,7 @@ _orig_resolve = S.resolve_hit
 def resolve_hit(c, tgt, loc, crit):
     _orig_resolve(c, tgt, loc, crit)
     if getattr(c.t, 'human', False) and getattr(tgt.t, 'spines', None):
-        spine_hit(c, tgt, 'foot' if getattr(c, 'mode', 'punch') in ('kick', 'stamp') else 'hand')
+        spine_hit(c, tgt, 'foot' if getattr(c, 'mode', 'punch') in ('kick', 'stamp', 'trample') else 'hand')
 S.resolve_hit = resolve_hit
 
 _orig_act2 = S.act
