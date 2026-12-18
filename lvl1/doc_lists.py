@@ -7,7 +7,8 @@ ATK = {'Addax calf (hours old)': 'Butt', 'Addax calf (newborn)': 'Butt', 'Addax 
        'Spurred tortoise (half-grown)': 'Bite', 'Dorcas gazelle fawn (weeks old)': 'Kick', 'Addax calf (months old)': 'Butt',
        'Cape hare': 'Claws', 'Dorcas gazelle fawn (newborn)': 'Kick', 'Diadem snake': 'Bite', 'Spurred tortoise (adult)': 'Bite',
        'Dorcas gazelle doe': 'Horns', 'Arabian bustard (hen)': 'Beak', 'Arabian bustard (male)': 'Beak',
-       'Addax (yearling)': 'Horns', 'Dorcas gazelle buck': 'Horns', 'Addax cow': 'Horns'}
+       'Addax (yearling)': 'Horns', 'Dorcas gazelle buck': 'Horns', 'Addax cow': 'Horns',
+       'Egyptian spiny-tailed lizard': 'Tail'}
 DR = {'Spurred tortoise (half-grown)': '4 (shell, over the body and tail; 2 on head, neck and legs)',
       'Spurred tortoise (adult)': '5 (shell, over the body and tail; 2 on head, neck and legs)'}
 RIGHT = {'Spurred tortoise (half-grown)': 6, 'Spurred tortoise (adult)': 4}
@@ -55,7 +56,7 @@ def table():
     rows = ['| Budget | Comes up (per room) | Animal | Hides | He wins | If he saw it first | Spotted from the crest, per look |',
             '| --- | --- | --- | --- | --- | --- | --- |']
     T = json.load(open(os.path.join(H, 'level1_targets.json')))['animals']; last = None
-    for n in REP:
+    for n in sorted(REP, key=lambda n: T[n]['budget']):
         b = T[n]['budget']; d = R[n]; r = REP[n]; hides = d.get('stealth') is not None
         rows.append(f"| {b if b != 16 else 16} | {COMES[b] if b != last else ''} | {n} | {'yes' if hides else 'no'} | {pct(r['win'])} | "
                     f"{pct(r['seen']) if hides else '—'} | {'under 1%' if hides else crest(d['SM'])} |")
@@ -64,4 +65,4 @@ def table():
 if __name__ == '__main__':
     out = {'table': table(), 'lists': {n: stat_list(n) for n in REP}}
     json.dump(out, open(os.path.join(H, 'doc_lists.json'), 'w'), indent=1, ensure_ascii=False)
-    print(out['table']); print(); print(out['lists']['Spurred tortoise (adult)']); print(); print(out['lists']['Arabian bustard (male)']); print(out['lists']['Dorcas gazelle buck'])
+print(out['table'])

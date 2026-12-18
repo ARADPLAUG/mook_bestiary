@@ -12,14 +12,6 @@
   "Addax calf (weeks old)": {
    "budget": 3
   },
-  "Spurred tortoise (half-grown)": {
-   "budget": 4,
-   "knobs": [
-    "skill",
-    "HP",
-    "LST"
-   ]
-  },
   "Dorcas gazelle fawn (weeks old)": {
    "budget": 5
   },
@@ -34,14 +26,6 @@
   },
   "Diadem snake": {
    "budget": 7
-  },
-  "Spurred tortoise (adult)": {
-   "budget": 8,
-   "knobs": [
-    "skill",
-    "HP",
-    "LST"
-   ]
   },
   "Dorcas gazelle doe": {
    "budget": 8
@@ -65,6 +49,9 @@
     "cow",
     "HP"
    ]
+  },
+  "Egyptian spiny-tailed lizard": {
+   "budget": 4
   }
  }
 }
