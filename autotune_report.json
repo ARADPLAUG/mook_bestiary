@@ -41,13 +41,13 @@
  {
   "animal": "Spurred tortoise (half-grown)",
   "target": 4,
-  "win": 0.645,
-  "implied": 3.95,
+  "win": 0.604,
+  "implied": 4.23,
   "budget": 4,
   "ok": true,
   "death": 0.0,
   "surprised": 0.0,
-  "rounds": 28.1,
+  "rounds": 27.5,
   "seen": null,
   "changes": "\u2014"
  },
@@ -106,28 +106,28 @@
  {
   "animal": "Diadem snake",
   "target": 7,
-  "win": 0.279,
-  "implied": 7.27,
+  "win": 0.273,
+  "implied": 7.35,
   "budget": 7,
   "ok": true,
   "death": 0.0,
-  "surprised": 0.857,
-  "rounds": 13.7,
-  "seen": 0.637,
-  "changes": "\u2014"
+  "surprised": 0.839,
+  "rounds": 13.2,
+  "seen": 0.619,
+  "changes": "skill 9\u21927"
  },
  {
   "animal": "Spurred tortoise (adult)",
   "target": 8,
-  "win": 0.211,
-  "implied": 8.4,
+  "win": 0.258,
+  "implied": 7.58,
   "budget": 8,
   "ok": true,
   "death": 0.0,
   "surprised": 0.0,
-  "rounds": 72.3,
+  "rounds": 65.0,
   "seen": null,
-  "changes": "\u2014"
+  "changes": "LST 12\u219211"
  },
  {
   "animal": "Dorcas gazelle doe",
