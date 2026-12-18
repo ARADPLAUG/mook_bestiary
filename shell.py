@@ -16,6 +16,7 @@ and a new grab starts the count again.  Heavier, a takedown only puts it prone.
 """
 import gurps_sim3 as S, roster_final as F
 ENABLED = True
+OUT_ON_FLIP = True        # finish.py turns this off: a flipped tortoise isn't incapacitated
 FLIP = 'lift'                                     # GM, 2026-12-16
 def basic_lift(t):
     st = getattr(t, 'LST', None) or t.ST
@@ -37,19 +38,19 @@ def act(c, tgt, o):
             if not T.out and c in T.grappled_by:
                 T.lift = getattr(T, 'lift', 0) + 1
                 if T.lift >= 4:
-                    T.prone = True; T.out = True; T.flipped = True
+                    T.prone = True; T.out = OUT_ON_FLIP; T.flipped = True
             return None
         return _act(c, tgt, o)
     if sb and FLIP == 'knockover':
         w = F.R[T.t.name].get('weight')
         if w is not None and w <= 12 * basic_lift(c.t):
             if not T.out:
-                T.prone = True; T.out = True; T.flipped = True
+                T.prone = True; T.out = OUT_ON_FLIP; T.flipped = True
             return None
         return _act(c, tgt, o)                    # too heavy: a takedown only, it can get up
     was = T.prone if T is not None else None
     r = _act(c, tgt, o)
     if sb and not was and T.prone:
-        T.out = True; T.flipped = True
+        T.out = OUT_ON_FLIP; T.flipped = True
     return r
 S.act = act

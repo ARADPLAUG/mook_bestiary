@@ -8,6 +8,8 @@ import realistic_fix as RF, flanking as FL, footing, fp_rule
 import in_tactics   # IN 3 commits at attack skill 6 or less (GM, 2026-11-26)
 import shell        # Shell-Bound: a tortoise taken down is out of the fight (GM, 2026-12-15)
 import quadruped    # quadrupeds hit on the quadruped table (GM, 2026-12-15)
+import finish       # he wins only when the animal is incapacitated or flees (GM, 2026-12-19)
+MAX_ROUNDS = 600
 G.CR_MIN = 1; S3.CAP = None; FL.FLANKING = True; FL.ON_TARGET = True; RF.PI_MODE = 'fixed'; footing.FOOTING = True
 FOOTING_ON = True   # bad footing on loose sand; a level without it sets this False
 R = json.load(open('sand_final5.json'))
@@ -29,7 +31,7 @@ def play(names, k=1, n=300, tag=''):
     amb = 'B' if any(x in F.SURPRISERS for x in names) else None
     out = dict(win=0, death=0, down=0, inj=0.0, fled=0, rounds=0.0, surprised=0)
     for _ in range(n):
-        r = GG.fight([GG.pc6('bare') for _ in range(k)], [tmpl(x) for x in names], ambush=amb, max_rounds=200)
+        r = GG.fight([GG.pc6('bare') for _ in range(k)], [tmpl(x) for x in names], ambush=amb, max_rounds=MAX_ROUNDS)
         pcs = [c for c in GG.CUR if c.side == 0]; an = [c for c in GG.CUR if c.side == 1]
         out['win'] += r['winner'] == 0; out['death'] += any(c.dead for c in pcs)
         out['down'] += any(getattr(c, 'was_down', False) for c in pcs)

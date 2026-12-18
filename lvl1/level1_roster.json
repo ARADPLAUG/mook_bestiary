@@ -160,7 +160,7 @@
   "CH": 3,
   "ATH": 11,
   "FORT": 12,
-  "HP": 9,
+  "HP": 8,
   "FP": 11,
   "speed": 5.0,
   "move": 10,
@@ -510,7 +510,8 @@
   "HT": 14,
   "shell_bound": true,
   "body": "quadruped",
-  "weight": 50
+  "weight": 50,
+  "right": 6
  },
  "Spurred tortoise (adult)": {
   "PR": 4,
@@ -556,7 +557,8 @@
   "HT": 15,
   "shell_bound": true,
   "body": "quadruped",
-  "weight": 100
+  "weight": 100,
+  "right": 4
  },
  "Diadem snake": {
   "PR": 7,

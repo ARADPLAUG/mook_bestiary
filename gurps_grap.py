@@ -174,6 +174,7 @@ S.fight = fight
 
 # ------------------------------------------------------------------ decisions
 STATS = {'pins': 0, 'escapes': 0, 'grabs': 0}
+OUT_ON_PIN = True         # finish.py turns this off: a pinned animal isn't incapacitated
 GRAB_BIAS = 0.0           # test hook: +big forces grabs, -big forbids them
 FEVERISH = lambda T: 0     # extra-effort bonus on a grab defence; fp_rule replaces it
 
@@ -327,7 +328,7 @@ def act(c, tgt, o):
     if kind == 'pin':
         if not T.prone: return
         if qc(hold_side(T, c, 'pin'), target_side(T, 'pin', c)) > 0:
-            T.pinned = True; T.out = True; c.busy_pin = True; STATS['pins'] += 1
+            T.pinned = True; T.out = OUT_ON_PIN; c.busy_pin = True; STATS['pins'] += 1
         return
     if kind == 'hold':                                   # pinned target tries to escape
         if qc(target_side(T, 'break', c), hold_side(T, c, 'resist')) > 0:

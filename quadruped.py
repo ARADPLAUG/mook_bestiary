@@ -53,7 +53,7 @@ def target_locs(a, d):
 _SE = {}
 def strike_ev(a, d, base, dfn0, dmg_add=0, telegraphic=False, n=1):
     """gurps_sim3.strike_ev, with the target's own hit locations."""
-    key = (id(a), id(d), base, dfn0, dmg_add, telegraphic, ENABLED)
+    key = (id(a), id(d), base, dfn0, dmg_add, telegraphic, ENABLED, getattr(d, '_flipped', False))
     hit = _SE.get(key)
     if hit is None:
         allow_da = can_deceive(a) and not telegraphic
