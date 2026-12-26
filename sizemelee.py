@@ -1,5 +1,5 @@
 """Size in melee (Pyramid #3/77, "Combat Writ Large": Size Modifiers in Melee Combat; Grappling).
-TEST ONLY until the GM adopts it: off by default.
+Adopted by the GM 2026-12-26.
 
 Strikes: the larger fighter takes the SM difference as a penalty; the smaller one adds it as a
 bonus, to a maximum of +4.  Grapples: the larger fighter gets +1 per point of SM difference
@@ -8,7 +8,7 @@ bonus, to a maximum of +4.  Grapples: the larger fighter gets +1 per point of SM
 import gurps_sim3 as S, gurps_grap as GG
 from gurps_sim3 import C3
 
-ENABLED = False
+ENABLED = True
 
 def rel(att_t, tgt_t, grapple=False):
     d = getattr(tgt_t, 'SM', 0) - getattr(att_t, 'SM', 0)   # >0: the target is bigger

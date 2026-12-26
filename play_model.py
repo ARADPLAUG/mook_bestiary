@@ -10,7 +10,7 @@ import shell        # Shell-Bound: a tortoise taken down is out of the fight (GM
 import quadruped    # quadrupeds hit on the quadruped table (GM, 2026-12-15)
 import finish       # he wins only when the animal is incapacitated or flees (GM, 2026-12-19)
 import randloc      # everyone hits random locations (GM, 2026-12-26)
-import sizemelee    # Pyramid 3/77 size in melee: test switch, off
+import sizemelee    # Pyramid 3/77 size in melee and grappling (GM, 2026-12-26)
 MAX_ROUNDS = 600
 G.CR_MIN = 1; S3.CAP = None; FL.FLANKING = True; FL.ON_TARGET = True; RF.PI_MODE = 'fixed'; footing.FOOTING = True
 FOOTING_ON = True   # bad footing on loose sand; a level without it sets this False
