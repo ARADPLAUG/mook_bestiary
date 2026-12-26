@@ -357,19 +357,24 @@ def act(c, tgt, o):
 S.act = act
 
 # ------------------------------------------------------------------ reference PC
+BRAWLING = False          # GM, 2026-12-26: the Cripple has no Brawling (unarmed attacks at CO)
 def pc6(kit='bare'):
-    """All stats 6; Brawling-6 (1 pt).  kit: 'bare' (punch, kick, grapple) or 'rock'
+    """All stats 6; no Brawling since 2026-12-26 (punch at CO 6, kick at CO-2, unarmed parry
+    (CO/2)+3; no Stamp Kick, a Brawling technique).  kit: 'bare' (punch, kick, grapple) or 'rock'
     (fist-load punch 1d-4, kick; no grappling with the rock hand)."""
     add = -4 if kit == 'rock' else -5
     t = T3('PC6', 6, 6, 6, 6, 6, 6, 6, 6, 3.0, 6, 6, 1, add, 'cr',
            parry=6, dodge=6, DR=0, stealth=1, CO=6, PR=6, IN=6, AR=6, CH=6, natural=True)
     t.human = True
     t.can_grapple = kit == 'bare'
-    t.kick_t = replace(t, skill=4, add=-4)               # Brawling-2, thr cr
+    t.kick_t = replace(t, skill=4, add=-4)               # DX(CO)-2, thr cr (B271)
     t.kick_t.human = True; t.kick_t.can_grapple = t.can_grapple
-    t.stamp_t = replace(t, skill=3, add=-3)              # Stamp Kick: Brawling-3, thr+1
-    t.stamp_t.human = True; t.stamp_t.can_grapple = t.can_grapple
-    t.trample_t = replace(t, skill=6, add=-4)           # Trampling (B404): Brawling, thrust cr
+    if BRAWLING:
+        t.stamp_t = replace(t, skill=3, add=-3)          # Stamp Kick: Brawling-3, thr+1
+        t.stamp_t.human = True; t.stamp_t.can_grapple = t.can_grapple
+    else:
+        t.stamp_t = None
+    t.trample_t = replace(t, skill=6, add=-4)           # Trampling (B404): higher of DX or Brawling, thrust cr
     t.trample_t.human = True; t.trample_t.can_grapple = t.can_grapple; t.trample_t.trample = True
     return t
 
