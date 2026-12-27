@@ -18,7 +18,9 @@ p3 = {}
 for a in itertools.product(range(1, 7), repeat=3): p3[sum(a)] = p3.get(sum(a), 0) + 1 / 216
 def le(k): return sum(v for s, v in p3.items() if s <= k)
 def pct(x): x *= 100; return ('%.0f%%' % x) if x >= 10 else ('%.1f%%' % x)
-def crest(sm): return '%d%%' % round(100 * le(8 + sm))
+def crest(sm, cham=0):   # Vision 6 +10 -8, its SM, Chameleon while still; no roll below 3
+    k = 8 + sm - 2 * cham
+    return 'never' if k < 3 else ('under 1%' if le(k) < 0.01 else '%d%%' % round(100 * le(k)))
 def neg(v): return ('−%d' % -v) if v < 0 else ('+%d' % v if v > 0 else '0')
 def dmg(d):
     n, a, t = d; return f"{n}d{'' if a == 0 else (('+%d' % a) if a > 0 else '−%d' % -a)} {t}"
@@ -36,7 +38,7 @@ def stat_list(n):
     tr = ', '.join(traits) if not d.get('shell_bound') else '; '.join(traits)
     beh = f"**Behaviour (IN {d['IN']}):** {BEH[d['IN']]}"
     if n == 'Addax cow':
-        res = f" From the crest he spots her {crest(d['SM'])} of the time per look."
+        res = f" From the crest he spots her {crest(d['SM'], d.get('cham', 0))} of the time per look."
     elif d.get('stealth') is not None:
         who = 'the Cripple' if n == 'Arabian bustard (male)' else 'he'
         res = f" Walked into, {it if not she else 'she'} surprises him {pct(r['surprised'])} of the time and {who} wins {pct(r['win'])}; seen first, {pct(r['seen'])}."
@@ -44,7 +46,8 @@ def stat_list(n):
     else:
         kill = f", and {it} kills him in {pct(r['death'])} of fights" if r['death'] >= 0.0005 else ''
         if n == 'Dorcas gazelle buck': kill = kill.replace(', and it kills', ', and the buck kills')
-        res = f" The Cripple wins {pct(r['win'])}{kill}. From the crest he spots {'her' if she else 'it'} {crest(d['SM'])} of the time per look."
+        res = (f" Walked into unnoticed, {it} surprises him {pct(r['surprised'])} of the time. The Cripple wins {pct(r['win'])}{kill};"
+               f" seen first, {pct(r['seen'])}. From the crest he spots {'her' if she else 'it'} {crest(d['SM'], d.get('cham', 0))} of the time per look.")
     speed = '%.2f' % d['speed']
     return '\n'.join([
         f"- **Lifting ST** {d['LST']} · **Striking ST** {d['SST']} · **CO** {d['CO']} · **PR** {d['PR']} · **IN** {d['IN']} · **AR** {d['AR']} · **CH** {d['CH']} · **Athleticism** {d['ATH']} · **Fortitude** {d['FORT']}",
@@ -59,7 +62,7 @@ def table():
     for n in sorted(REP, key=lambda n: T[n]['budget']):
         b = T[n]['budget']; d = R[n]; r = REP[n]; hides = d.get('stealth') is not None
         rows.append(f"| {b if b != 16 else 16} | {COMES[b] if b != last else ''} | {n} | {'yes' if hides else 'no'} | {pct(r['win'])} | "
-                    f"{pct(r['seen']) if hides else '—'} | {'under 1%' if hides else crest(d['SM'])} |")
+                    f"{pct(r['seen'])} | {'under 1%' if hides else crest(d['SM'], d.get('cham', 0))} |")
         last = b
     return '\n'.join(rows)
 if __name__ == '__main__':

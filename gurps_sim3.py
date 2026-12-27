@@ -636,10 +636,17 @@ def fight(side_a, side_b, cap=None, ambush=None, max_rounds=3000, trace=None):
     surprised = False
     if ambush:
         amb = 0 if ambush == 'A' else 1
-        amb_m = min(c.t.stealth - r3d6() for c in cs if c.side == amb)
-        def_m = max(c.t.Per - r3d6() for c in cs if c.side != amb)
-        if amb_m > def_m:
-            surprised = apply_surprise(cs, amb)
+        nts = [c.t.notice for c in cs if c.side == amb and getattr(c.t, 'notice', None) is not None]
+        if nts:
+            # a non-hider: he notices it on a Vision roll (GM 2026-12-27); a miss lets it ambush
+            r = r3d6()
+            if not (r <= 4 or r <= min(16, max(nts))):
+                surprised = apply_surprise(cs, amb)
+        else:
+            amb_m = min(c.t.stealth - r3d6() for c in cs if c.side == amb)
+            def_m = max(c.t.Per - r3d6() for c in cs if c.side != amb)
+            if amb_m > def_m:
+                surprised = apply_surprise(cs, amb)
     rnd = 0
     while rnd < max_rounds:
         rnd += 1; C3.NOW = rnd

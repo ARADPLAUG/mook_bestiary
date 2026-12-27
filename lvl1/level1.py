@@ -27,6 +27,8 @@ L1 = {
                 vis=13, SM=-3, skill=13, dmg=[1, -3, 'cut'], cow=12, adapted='TA', CR=True, stealth=15),
 }
 
+PC_VISION = 6
+
 def register(d=L1):
     for n, o in d.items():
         o = dict(o, name=n)
@@ -35,9 +37,14 @@ def register(d=L1):
         if o.get('adapted'): footing.ADAPTED.add(n)
         else: footing.ADAPTED.discard(n)
         if o.get('stealth') is not None: F.STILL[n] = o['stealth']; F.SURPRISERS.add(n)
-        else: F.STILL.pop(n, None); F.SURPRISERS.discard(n)
+        else:
+            # a non-hider he walks into unnoticed ambushes him (GM 2026-12-27): his Vision 6, +10 for
+            # plain sight, + its SM, - 2 per level of Chameleon while it lies still (House_Rulings)
+            F.STILL.pop(n, None); F.SURPRISERS.add(n)
+            o['notice'] = PC_VISION + 10 + o['SM'] - 2 * o.get('cham', 0); P.R[n] = o; F.R[n] = o
 register()
 P.FOOTING_ON = False   # Level 1 has no bad footing (GM, 2026-11-25)
+UNNOTICED_AMBUSH = True   # non-hiders ambush when he fails to notice them (GM, 2026-12-27)
 
 def run(names, n=800, blind=None, tag=''):
     """blind=False forces head-on (he looked and saw it); True/None lets surprisers ambush."""

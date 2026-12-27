@@ -17,8 +17,9 @@ Knobs (each one step at a time, never more than max_shift from where the animal 
   number; higher is braver).  Default knobs: skill, SST, HP.  Speed, CO and the rest stay as
   designed, so Dodge keeps following Basic Speed.
 
-How an animal is measured: an animal that hides is fought as he usually meets it, walked into
-(its Stealth lying still against his Vision 6 plus its SM); one that doesn't hide, head-on.
+How an animal is measured: as he usually meets it, walked into.  One that hides gets surprise on its
+Stealth lying still against his Vision 6 plus its SM; on a level with UNNOTICED_AMBUSH, one that doesn't
+hide gets it when he fails a Vision roll to notice it (level module).  Otherwise head-on.
 Screening runs use --screen fights, the final check --final (3,000 for budgets 12 and up).
 
 Writes <roster>_tuned.json (the roster with the changes) and autotune_report.json, prints a table,
@@ -74,7 +75,8 @@ def measure(args):
     if seen: d.pop('stealth', None)
     L.register({name: d})
     tag = 'at' + json.dumps({k: get(d, k) for k in KNOBS if k in d or k == 'dmg'}, sort_keys=True) + ('s' if seen else '')
-    return L.run((name,), n, bool(hides and not seen), tag)
+    ambushes = hides or getattr(L, 'UNNOTICED_AMBUSH', False)
+    return L.run((name,), n, bool(ambushes and not seen), tag)
 
 # ---------------------------------------------------------------- the tuner
 def fights_for(budget, final): return (3000 if budget >= 12 else final)
@@ -120,6 +122,7 @@ def main():
     ap.add_argument('targets'); ap.add_argument('--animals', default='')
     ap.add_argument('--check', action='store_true'); ap.add_argument('--screen', type=int, default=600)
     ap.add_argument('--final', type=int, default=1500)
+    ap.add_argument('--seen-all', action='store_true', help='also measure every animal seen first')
     a = ap.parse_args()
     T = json.load(open(os.path.join(ROOT, a.targets)))
     roster_path = os.path.join(ROOT, T['roster']); roster = json.load(open(roster_path))
@@ -139,7 +142,7 @@ def main():
                 if a.check or nearest(implied(p)) == spec['budget']: break
                 log(f'  {n}: full check {p:.3f} -> budget {nearest(implied(p))}; tuning on')
                 screen = min(2 * screen, nf)
-            if d.get('stealth') is not None:
+            if d.get('stealth') is not None or a.seen_all:
                 res = res + pool.map(measure, [(n, d, a.final, True)])
             row = report_row(n, spec, start, d, res[0], res[1] if len(res) > 1 else None)
             rows.append(row); out[n] = d
@@ -148,7 +151,11 @@ def main():
     if not a.check:
         tuned = roster_path.replace('.json', '_tuned.json'); json.dump(out, open(tuned, 'w'), indent=1)
         log(f'wrote {os.path.relpath(tuned, ROOT)}')
-    json.dump(rows, open(os.path.join(ROOT, 'autotune_report.json'), 'w'), indent=1)
+    rp = os.path.join(ROOT, 'autotune_report.json')
+    if a.animals and os.path.exists(rp):             # a partial run updates its rows, keeping the rest
+        new = {r['animal']: r for r in rows}; old = json.load(open(rp))
+        rows = [new.pop(r['animal'], r) for r in old] + list(new.values())
+    json.dump(rows, open(rp, 'w'), indent=1)
     md = ['| Animal | Target | He wins | Seen first | Budget | Kills him | Changes |', '|---|---|---|---|---|---|---|']
     for r in rows:
         seen = '' if r['seen'] is None else '%.0f%%' % (100 * r['seen'])

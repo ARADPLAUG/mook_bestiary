@@ -33,7 +33,8 @@
   "ST": 3,
   "HT": 8,
   "body": "quadruped",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Addax calf (newborn)": {
   "PR": 6,
@@ -69,7 +70,8 @@
   "ST": 4,
   "HT": 9,
   "body": "quadruped",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Addax calf (weeks old)": {
   "PR": 6,
@@ -95,7 +97,7 @@
   "dodge": 6,
   "vis": 11,
   "SM": -1,
-  "skill": 8,
+  "skill": 6,
   "dmg": [
    1,
    -5,
@@ -105,7 +107,8 @@
   "ST": 5,
   "HT": 10,
   "body": "quadruped",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Addax calf (months old)": {
   "PR": 7,
@@ -141,7 +144,8 @@
   "ST": 6,
   "HT": 11,
   "body": "quadruped",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Addax (yearling)": {
   "PR": 7,
@@ -177,7 +181,8 @@
   "ST": 9,
   "HT": 12,
   "body": "quadruped",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Addax cow": {
   "PR": 7,
@@ -213,7 +218,8 @@
   "ST": 12,
   "HT": 12,
   "body": "quadruped",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Dorcas gazelle fawn (newborn)": {
   "PR": 7,
@@ -249,7 +255,8 @@
   "ST": 3,
   "HT": 9,
   "body": "quadruped",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Dorcas gazelle fawn (weeks old)": {
   "PR": 7,
@@ -275,7 +282,7 @@
   "dodge": 8,
   "vis": 12,
   "SM": -3,
-  "skill": 8,
+  "skill": 6,
   "dmg": [
    1,
    -5,
@@ -285,7 +292,8 @@
   "ST": 4,
   "HT": 10,
   "body": "quadruped",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Dorcas gazelle doe": {
   "PR": 8,
@@ -321,7 +329,8 @@
   "ST": 6,
   "HT": 10,
   "body": "quadruped",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Dorcas gazelle buck": {
   "PR": 8,
@@ -357,7 +366,8 @@
   "ST": 8,
   "HT": 11,
   "body": "quadruped",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Arabian bustard (hen)": {
   "PR": 7,
@@ -393,7 +403,8 @@
   "ST": 5,
   "HT": 10,
   "body": "avian",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Arabian bustard (male)": {
   "PR": 7,
@@ -429,7 +440,8 @@
   "ST": 7,
   "HT": 10,
   "body": "avian",
-  "tail": true
+  "tail": true,
+  "cham": 1
  },
  "Cape hare": {
   "PR": 7,
@@ -464,7 +476,8 @@
   "cow": 9,
   "ST": 3,
   "HT": 9,
-  "body": "quadruped"
+  "body": "quadruped",
+  "cham": 1
  },
  "Diadem snake": {
   "PR": 7,
@@ -499,7 +512,8 @@
   "cow": 9,
   "ST": 4,
   "HT": 11,
-  "body": "vermiform"
+  "body": "vermiform",
+  "cham": 1
  },
  "Egyptian spiny-tailed lizard": {
   "CR": false,
@@ -524,7 +538,7 @@
   "dodge": 7,
   "vis": 11,
   "SM": -3,
-  "skill": 7,
+  "skill": 5,
   "dmg": [
    1,
    -4,
@@ -534,6 +548,7 @@
   "ST": 3,
   "HT": 11,
   "body": "quadruped",
-  "tail": true
+  "tail": true,
+  "cham": 1
  }
 }
