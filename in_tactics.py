@@ -32,8 +32,8 @@ S3.choose_maneuver = choose_maneuver
 
 
 # Extra effort below IN 4 (GM, 2026-12-16).  Never if it would leave the animal under 1/3 of its FP.
-#   IN 2: on a helpless foe, its All-Out Attack (Determined) is a Rapid Strike with Flurry of Blows.
-#   IN 3: the same, unless the extra blow would put its skill below 6 (then a single All-Out Attack);
+#   IN 2: on a helpless foe, its All-Out Attack (Determined) carries Mighty Blows (GM, 2026-12-28; before, Flurry).
+#   IN 3: the same, or Flurry of Blows when that single blow's effective skill is FLURRY_AT or more;
 #         and its Committed Attacks carry Mighty Blows.
 EE_LOW_IN = True
 FLURRY_WITH_AOA = True         # the reading used: Flurry on the All-Out Attack, at +4 and the halved -3
@@ -41,7 +41,9 @@ def _fp_room(c, cost):
     return c.fp - cost >= c.t.FP / 3
 def _rs(t):
     return (3 if t.wm else 6) // 2                     # the Rapid Strike penalty, halved by Flurry
-HELPLESS_EE = 'flurry'         # 'flurry' (GM, 2026-12-16), 'mighty', or 'best' (whichever is expected to hurt more)
+HELPLESS_EE = 'mighty'         # GM, 2026-12-28: Mighty Blows on the All-Out; IN 3 uses Flurry at FLURRY_AT or more.
+                               # ('flurry' = the 2026-12-16 ruling; 'best' = whichever is expected to hurt more)
+FLURRY_AT = 17                 # effective skill of the single All-Out blow
 def _mighty_better(c, tgt, bonus):
     """expected injury to a foe that can't defend: one blow at +2 damage against two at the halved penalty."""
     import gurps_sim2 as G
@@ -54,11 +56,11 @@ def choose_low_in(c, tgt, threats):
     if (EE_LOW_IN and name in ('associative', 'environmental') and not GG.grapplers(c)
             and (tgt.stunned or tgt.mstun or tgt.prone)
             and not ('aod_hurt' in S3.policy(t)['menu'] and c.hp < t.HP / 3 and threats and c.passive_run < 2)
-            and _fp_room(c, 2)):
+            and _fp_room(c, 1)):
         bonus = 4 if FLURRY_WITH_AOA else 0
-        if HELPLESS_EE == 'mighty' or (HELPLESS_EE == 'best' and _mighty_better(c, tgt, bonus)):
+        if (HELPLESS_EE == 'mighty' and (name == 'associative' or c.base_skill(tgt) + 4 < FLURRY_AT)) or (HELPLESS_EE == 'best' and _mighty_better(c, tgt, bonus)):
             return 'aoa_mighty', 'aoa'
-        if name == 'associative' or c.base_skill(tgt) + bonus - _rs(t) >= 6:
+        if _fp_room(c, 2) and (name == 'associative' or c.base_skill(tgt) + bonus - _rs(t) >= 6):
             return ('aoa_rapid', 'aoa') if FLURRY_WITH_AOA else ('rapid', 'attack')
     return _choose(c, tgt, threats)
 S3.choose_maneuver = choose_low_in

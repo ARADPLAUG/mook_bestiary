@@ -26,8 +26,8 @@ def crest(sm, cryptic=0):   # Vision 6 +10 -8, its SM, Cryptic Coloration while 
 def neg(v): return ('−%d' % -v) if v < 0 else ('+%d' % v if v > 0 else '0')
 def dmg(d):
     n, a, t = d; return f"{n}d{'' if a == 0 else (('+%d' % a) if a > 0 else '−%d' % -a)} {t}"
-BEH = {1: 'plain attacks on one target.', 2: 'plain attacks at whoever last hit it; All-Out on a helpless foe, with Flurry of Blows.',
-       3: 'plain attacks; a Committed Attack with Mighty Blows when its attack skill is 6 or less; All-Out on a helpless foe, with Flurry of Blows unless a blow would fall below 6; All-Out Defense below 1/3 HP.'}
+BEH = {1: 'plain attacks on one target.', 2: 'plain attacks at whoever last hit it; All-Out on a helpless foe, with Mighty Blows, and All-Out when grabbed.',
+       3: 'plain attacks; a Committed Attack with Mighty Blows when its attack skill is 6 or less; All-Out on a helpless foe, with Mighty Blows, and All-Out when grabbed; All-Out Defense below 1/3 HP.'}
 def stat_list(n):
     d = R[n]; r = REP[n]; she = n in SHE; it = 'she' if she else 'it'
     traits = []

@@ -358,7 +358,7 @@ def act(c, tgt, o):
         S.execute_strike(c, o[1], 4 if (AOA_WHEN_HELD and c.t.IN >= 2) else 0)
         return
 S.act = act
-AOA_WHEN_HELD = False      # switch, off until the GM rules (2026-12-28)
+AOA_WHEN_HELD = True       # GM, 2026-12-28
 
 # ------------------------------------------------------------------ reference PC
 BRAWLING = False          # GM, 2026-12-26: the Cripple has no Brawling (unarmed attacks at CO)
