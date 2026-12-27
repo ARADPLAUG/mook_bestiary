@@ -19,7 +19,7 @@
   "HP": 2,
   "FP": 4,
   "speed": 2.75,
-  "move": 1,
+  "move": 0,
   "dodge": 5,
   "vis": 9,
   "SM": -2,

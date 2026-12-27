@@ -31,6 +31,7 @@ BEH = {1: 'plain attacks on one target.', 2: 'plain attacks at whoever last hit 
 def stat_list(n):
     d = R[n]; r = REP[n]; she = n in SHE; it = 'she' if she else 'it'
     traits = []
+    if d.get('cant_stand'): traits.append("Lame (Paraplegic, B141) until it finds its feet: it can't stand, kick or walk")
     if d.get('adapted'): traits.append('Terrain Adaptation (Sand)')
     if d.get('shell_bound'):
         traits.append(f"Shell-Bound: on its back it can't Change Posture, move, step or retreat, though it still dodges at −3, as anything lying down does; it rights itself only on a roll of {RIGHT[n]} or less, once a minute, so turning it over puts it out of the fight. "
@@ -47,7 +48,7 @@ def stat_list(n):
         res = f" The Cripple notices {obj} before {him} strikes {q} of the time and wins {pct(r['win'])}{kill}; seen first, {pct(r['seen'])}."
     else:
         if d.get('cant_stand'):
-            res = (f" It can't stand, so it can't come at him: it lies where it was born (−4 to hit, −3 to defend) and butts only what comes within reach."
+            res = (f" It always fights lying down: −4 to hit and −3 to defend, both on top of the figures above. Butt 2 already counts the −6 for Lame."
                    f" The Cripple sees it before he's within reach {q} of the time. He wins {pct(r['win'])}{kill}; seen first, {pct(r['seen'])}.")
         else: secs = len(approach.charge(d, approach.CREST, 0 if d.get('low') else 1))
         if not d.get('cant_stand'): res = (f" {him.capitalize()} charges on sight and reaches him in about {secs} seconds; the Cripple sees {obj} coming {q} of the time."

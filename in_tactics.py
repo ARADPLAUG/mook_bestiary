@@ -41,6 +41,13 @@ def _fp_room(c, cost):
     return c.fp - cost >= c.t.FP / 3
 def _rs(t):
     return (3 if t.wm else 6) // 2                     # the Rapid Strike penalty, halved by Flurry
+HELPLESS_EE = 'flurry'         # 'flurry' (GM, 2026-12-16), 'mighty', or 'best' (whichever is expected to hurt more)
+def _mighty_better(c, tgt, bonus):
+    """expected injury to a foe that can't defend: one blow at +2 damage against two at the halved penalty."""
+    import gurps_sim2 as G
+    p = lambda s: p_success(s) if s >= 3 else 0.0
+    sk = c.base_skill(tgt) + bonus
+    return p(sk) * S3.e_inj(c.t, tgt.t, 'torso', 2) >= 2 * p(sk - _rs(c.t)) * S3.e_inj(c.t, tgt.t, 'torso', 0)
 _choose = S3.choose_maneuver
 def choose_low_in(c, tgt, threats):
     t = c.t; name = S3.policy(t)['name']
@@ -49,6 +56,8 @@ def choose_low_in(c, tgt, threats):
             and not ('aod_hurt' in S3.policy(t)['menu'] and c.hp < t.HP / 3 and threats and c.passive_run < 2)
             and _fp_room(c, 2)):
         bonus = 4 if FLURRY_WITH_AOA else 0
+        if HELPLESS_EE == 'mighty' or (HELPLESS_EE == 'best' and _mighty_better(c, tgt, bonus)):
+            return 'aoa_mighty', 'aoa'
         if name == 'associative' or c.base_skill(tgt) + bonus - _rs(t) >= 6:
             return ('aoa_rapid', 'aoa') if FLURRY_WITH_AOA else ('rapid', 'attack')
     return _choose(c, tgt, threats)

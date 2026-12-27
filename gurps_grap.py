@@ -289,7 +289,7 @@ def animal_choose(c, tgt, threats):
     p_br = p_qc(target_side(c, 'break', holder), hold_side(c, holder, 'resist'))
     if c.wants_flee or p_br >= 0.3:
         return ('break', holder), 'attack'
-    return ('bite', random.choice(gs)), 'attack'
+    return ('bite', random.choice(gs)), ('aoa' if AOA_WHEN_HELD and c.t.IN >= 2 else 'attack')
 
 _orig_choose = S.choose_maneuver
 def choose_maneuver(c, tgt, threats):
@@ -354,9 +354,11 @@ def act(c, tgt, o):
             if c.wants_flee: c.out = True; c.fled = True
         return
     if kind == 'bite':
-        S.execute_strike(c, o[1])
+        # held, it has nothing left to dodge but the holder's contests, which allow no defense: All-Out (+4)
+        S.execute_strike(c, o[1], 4 if (AOA_WHEN_HELD and c.t.IN >= 2) else 0)
         return
 S.act = act
+AOA_WHEN_HELD = False      # switch, off until the GM rules (2026-12-28)
 
 # ------------------------------------------------------------------ reference PC
 BRAWLING = False          # GM, 2026-12-26: the Cripple has no Brawling (unarmed attacks at CO)

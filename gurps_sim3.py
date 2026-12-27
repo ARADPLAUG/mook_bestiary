@@ -602,6 +602,8 @@ def act(c, tgt, o):
     elif o == 'defensive':     [execute_strike(c, tgt, 0, mighty(dmg_bonus(t, 'defensive'))) for _ in range(n)]
     elif o == 'aoa_det':       [execute_strike(c, tgt, 4) for _ in range(n)]
     elif o == 'aoa_str':       [execute_strike(c, tgt, 0, dmg_bonus(t, 'aoa_str')) for _ in range(n)]
+    elif o == 'aoa_mighty':                             # All-Out (Determined) with Mighty Blows
+        c.fp -= 1; [execute_strike(c, tgt, 4, dmg_bonus(t, 'mighty')) for _ in range(n)]
     elif o == 'aoa_double':    [execute_strike(c, tgt) for _ in range(n + 1)]
     elif o == 'rapid':         [execute_strike(c, tgt, -rs, mighty(0)) for _ in range(n + 1)]
     elif o == 'committed_rapid': [execute_strike(c, tgt, 2 - rs, mighty(0)) for _ in range(n + 1)]
