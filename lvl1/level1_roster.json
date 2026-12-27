@@ -34,7 +34,7 @@
   "HT": 8,
   "body": "quadruped",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Addax calf (newborn)": {
   "PR": 6,
@@ -71,7 +71,7 @@
   "HT": 9,
   "body": "quadruped",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Addax calf (weeks old)": {
   "PR": 6,
@@ -108,7 +108,7 @@
   "HT": 10,
   "body": "quadruped",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Addax calf (months old)": {
   "PR": 7,
@@ -145,7 +145,7 @@
   "HT": 11,
   "body": "quadruped",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Addax (yearling)": {
   "PR": 7,
@@ -182,7 +182,7 @@
   "HT": 12,
   "body": "quadruped",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Addax cow": {
   "PR": 7,
@@ -219,7 +219,7 @@
   "HT": 12,
   "body": "quadruped",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Dorcas gazelle fawn (newborn)": {
   "PR": 7,
@@ -256,7 +256,7 @@
   "HT": 9,
   "body": "quadruped",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Dorcas gazelle fawn (weeks old)": {
   "PR": 7,
@@ -293,7 +293,7 @@
   "HT": 10,
   "body": "quadruped",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Dorcas gazelle doe": {
   "PR": 8,
@@ -330,7 +330,7 @@
   "HT": 10,
   "body": "quadruped",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Dorcas gazelle buck": {
   "PR": 8,
@@ -367,7 +367,7 @@
   "HT": 11,
   "body": "quadruped",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Arabian bustard (hen)": {
   "PR": 7,
@@ -404,7 +404,7 @@
   "HT": 10,
   "body": "avian",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Arabian bustard (male)": {
   "PR": 7,
@@ -441,7 +441,7 @@
   "HT": 10,
   "body": "avian",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  },
  "Cape hare": {
   "PR": 7,
@@ -477,7 +477,7 @@
   "ST": 3,
   "HT": 9,
   "body": "quadruped",
-  "cham": 1
+  "cryptic": 1
  },
  "Diadem snake": {
   "PR": 7,
@@ -513,7 +513,7 @@
   "ST": 4,
   "HT": 11,
   "body": "vermiform",
-  "cham": 1
+  "cryptic": 1
  },
  "Egyptian spiny-tailed lizard": {
   "CR": false,
@@ -549,6 +549,6 @@
   "HT": 11,
   "body": "quadruped",
   "tail": true,
-  "cham": 1
+  "cryptic": 1
  }
 }

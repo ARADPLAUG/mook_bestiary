@@ -39,9 +39,9 @@ def register(d=L1):
         if o.get('stealth') is not None: F.STILL[n] = o['stealth']; F.SURPRISERS.add(n)
         else:
             # a non-hider he walks into unnoticed ambushes him (GM 2026-12-27): his Vision 6, +10 for
-            # plain sight, + its SM, - 2 per level of Chameleon while it lies still (House_Rulings)
+            # plain sight, + its SM, - 2 per level of Cryptic Coloration while it lies still (House_Rulings)
             F.STILL.pop(n, None); F.SURPRISERS.add(n)
-            o['notice'] = PC_VISION + 10 + o['SM'] - 2 * o.get('cham', 0); P.R[n] = o; F.R[n] = o
+            o['notice'] = PC_VISION + 10 + o['SM'] - 2 * o.get('cryptic', 0); P.R[n] = o; F.R[n] = o
 register()
 P.FOOTING_ON = False   # Level 1 has no bad footing (GM, 2026-11-25)
 UNNOTICED_AMBUSH = True   # non-hiders ambush when he fails to notice them (GM, 2026-12-27)
