@@ -319,13 +319,15 @@ def act(c, tgt, o):
         if T.out: return
         _, dfn = T.defense_value(c)
         sk = grab_skill(c, T)
+        if sk < 3: return   # no roll below effective skill 3 (House Rulings)
         roll = r3d6()
         if G.crit_fail(roll, sk):
             G.crit_miss(c); return
         if not G.succ(roll, sk): return
         if not G.crit_success(roll, sk):
             kind_d, val = T.defense_value(c, mutate=True)
-            if kind_d is not None and G.succ(r3d6(), val + FEVERISH(T)):
+            fv = FEVERISH(T) if kind_d is not None else 0
+            if kind_d is not None and val + fv >= 3 and G.succ(r3d6(), val + fv):
                 return
         T.grappled_by.add(c); c.grappling = T; STATS['grabs'] += 1
         return

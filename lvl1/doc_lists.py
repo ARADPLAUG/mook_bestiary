@@ -5,7 +5,7 @@ import approach
 H = os.path.dirname(os.path.abspath(__file__))
 R = json.load(open(os.path.join(H, 'level1_roster.json')))
 REP = {r['animal']: r for r in json.load(open(os.path.join(H, 'level1_report.json')))}
-ATK = {'Addax calf (hours old)': 'Butt', 'Addax calf (newborn)': 'Butt', 'Addax calf (weeks old)': 'Butt',
+ATK = {'Addax calf (just born)': 'Butt', 'Addax calf (hours old)': 'Butt', 'Addax calf (newborn)': 'Butt', 'Addax calf (weeks old)': 'Butt',
        'Spurred tortoise (half-grown)': 'Bite', 'Dorcas gazelle fawn (weeks old)': 'Kick', 'Addax calf (months old)': 'Butt',
        'Cape hare': 'Claws', 'Dorcas gazelle fawn (newborn)': 'Kick', 'Diadem snake': 'Bite', 'Spurred tortoise (adult)': 'Bite',
        'Dorcas gazelle doe': 'Horns', 'Arabian bustard (hen)': 'Beak', 'Arabian bustard (male)': 'Beak',
@@ -46,8 +46,11 @@ def stat_list(n):
     if d.get('stealth') is not None:
         res = f" The Cripple notices {obj} before {him} strikes {q} of the time and wins {pct(r['win'])}{kill}; seen first, {pct(r['seen'])}."
     else:
-        secs = len(approach.charge(d, approach.CREST, 0 if d.get('low') else 1))
-        res = (f" {him.capitalize()} charges on sight and reaches him in about {secs} seconds; the Cripple sees {obj} coming {q} of the time."
+        if d.get('cant_stand'):
+            res = (f" It can't stand, so it can't come at him: it lies where it was born (−4 to hit, −3 to defend) and butts only what comes within reach."
+                   f" The Cripple sees it before he's within reach {q} of the time. He wins {pct(r['win'])}{kill}; seen first, {pct(r['seen'])}.")
+        else: secs = len(approach.charge(d, approach.CREST, 0 if d.get('low') else 1))
+        if not d.get('cant_stand'): res = (f" {him.capitalize()} charges on sight and reaches him in about {secs} seconds; the Cripple sees {obj} coming {q} of the time."
                f" He wins {pct(r['win'])}{kill}; seen first, {pct(r['seen'])}.")
     speed = '%.2f' % d['speed']
     return '\n'.join([
@@ -59,7 +62,6 @@ def stat_list(n):
 def table():
     rows = ['| Budget | Comes up (per room) | Animal | Hides | He wins | If he saw it first | Sees it coming |',
             '| --- | --- | --- | --- | --- | --- | --- |']
-    rows.append(f"| 1 | {COMES[1]} | None yet | — | — | — | — |")
     T = json.load(open(os.path.join(H, 'level1_targets.json')))['animals']; last = None
     for n in sorted(REP, key=lambda n: T[n]['budget']):
         b = T[n]['budget']; d = R[n]; r = REP[n]; hides = d.get('stealth') is not None

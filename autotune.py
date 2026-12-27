@@ -84,7 +84,7 @@ def measure_approach(name, d, n, seen, group=None):
     An animal that doesn't hide charges and catches him on the slope, bad footing for everyone; a hider waits
     on the firm floor."""
     import approach, play_model
-    q = approach.notices(d); slope = d.get('stealth') is None
+    q = approach.notices(d); slope = d.get('stealth') is None and not d.get('cant_stand')
     play_model.FOOTING_ON = slope
     e = dict(d)
     if slope: e['adapted'] = ''                    # Terrain Adaptation covers the sand, not the slope

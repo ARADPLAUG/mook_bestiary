@@ -68,5 +68,7 @@ def hider(d, burrow=False, look_from=CREST, reset=False):
 
 def notices(d):
     """chance he notices this animal before it strikes, by the GM's rulings of 2026-12-27."""
+    if d.get('cant_stand'):                            # it can't come to him: a still animal in plain sight
+        return seen_seq([PCV + 10 + d['SM'] - 2 * d.get('cryptic', 0) + rng(x) for x in range(CREST, 1, -1)])
     if d.get('stealth') is None: return nonhider(d, 0 if d.get('low') else 1)
     return hider(d, burrow=bool(d.get('burrow')))

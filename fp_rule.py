@@ -22,6 +22,7 @@ def defend(s, da, attacker, telegraphic=False, threat=0.0):
     val -= da
     if fp_left_ok(s):
         s.fp -= 1; val += 2                             # Feverish Defense
+    if val < 3: return False   # no roll below effective skill 3 (House Rulings)
     roll = r3d6()
     if crit_fail(roll, val):
         return 'crit'                                   # house rule

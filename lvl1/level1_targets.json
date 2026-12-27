@@ -3,6 +3,9 @@
  "level_module": "lvl1/level1.py",
  "footing": false,
  "animals": {
+  "Addax calf (just born)": {
+   "budget": 1
+  },
   "Addax calf (hours old)": {
    "budget": 2
   },

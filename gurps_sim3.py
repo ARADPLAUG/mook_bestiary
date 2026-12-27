@@ -526,6 +526,7 @@ def execute_strike(c, tgt, mod=0, dmg=0, tel=False, feint_now=0):
     tgt.recent[c.name] = C3.NOW
     if c.eval_target == tgt.name:
         c.eval_target = None; c.eval_bonus = 0          # Evaluate bonus is spent
+    if net < 3: return   # no roll below effective skill 3 (House Rulings)
     roll = r3d6()
     if crit_fail(roll, net):
         tgt.feinted.pop(c.name, None); crit_miss(c); return
@@ -685,7 +686,7 @@ def fight(side_a, side_b, cap=None, ambush=None, max_rounds=3000, trace=None):
                 continue
             if c.lose_turns > 0:
                 c.lose_turns -= 1; continue
-            if c.prone and not c.leg and not getattr(c, 'grappled_by', None):
+            if c.prone and not c.leg and not getattr(c, 'grappled_by', None) and not getattr(t, 'cant_stand', False):
                 c.getting_up += 1
                 if c.getting_up >= posture_turns(t):
                     c.prone = False; c.getting_up = 0

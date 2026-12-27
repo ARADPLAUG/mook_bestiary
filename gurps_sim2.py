@@ -275,7 +275,7 @@ class C:
         s.shock = 0; s.shock_cap = 4; s.cur_shock = 0
         s.parries = 0; s.blocked = s.retreated = False
         s.dthresh = 1
-        s.prone = False; s.getting_up = 0
+        s.prone = bool(getattr(s.t, 'cant_stand', False)); s.getting_up = 0   # a calf too new to stand fights lying
         s.lose_turns = 0                 # Ready / recovery turns owed
         s.def_pen_until_turn = 0         # temporary defence penalty (lose balance etc.)
         s.atk_pen_next = 0               # one-turn attack penalty, applies next turn

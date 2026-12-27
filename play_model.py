@@ -18,7 +18,7 @@ R = json.load(open('sand_final5.json'))
 KEYS = ('ST', 'SST', 'LST', 'HT', 'ATH', 'FORT', 'FP', 'HP', 'dmg', 'CO', 'speed', 'dodge', 'skill')
 seed = lambda *a: zlib.crc32(repr(a).encode()) % 10**6
 def tmpl(n):
-    o = R[n]; t = F.mk(n, **{k: o[k] for k in KEYS}); t.sand = n in footing.ADAPTED; t.notice = o.get('notice'); return t
+    o = R[n]; t = F.mk(n, **{k: o[k] for k in KEYS}); t.sand = n in footing.ADAPTED; t.notice = o.get('notice'); t.cant_stand = bool(o.get('cant_stand')); return t
 _kd = S3.C3.knockdown_roll
 def knockdown_roll(s, loc, major):
     _kd(s, loc, major)
