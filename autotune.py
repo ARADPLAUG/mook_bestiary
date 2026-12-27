@@ -18,8 +18,9 @@ Knobs (each one step at a time, never more than max_shift from where the animal 
   designed, so Dodge keeps following Basic Speed.
 
 How an animal is measured: as he usually meets it, walked into.  One that hides gets surprise on its
-Stealth lying still against his Vision 6 plus its SM; on a level with UNNOTICED_AMBUSH, one that doesn't
-hide gets it when he fails a Vision roll to notice it (level module).  Otherwise head-on.
+Stealth lying still against his Vision 6 plus its SM; one that doesn't hide
+is fought head-on.  On a level with
+APPROACH, both kinds follow approach.py: rolls each second on the way in, chargers fought on the slope.
 Screening runs use --screen fights, the final check --final (3,000 for budgets 12 and up).
 
 Writes <roster>_tuned.json (the roster with the changes) and autotune_report.json, prints a table,
@@ -69,14 +70,35 @@ def put(d, k, v):
 def measure(args):
     """args: (name, stats, n, seen).  Returns the fight summary."""
     name, d, n, seen = args
+    if getattr(L, 'APPROACH', False): return measure_approach(name, d, n, seen)
     d = dict(d)
     hides = d.get('stealth') is not None
     if hides and not seen: d['stealth'] = d['stealth'] - d['SM']     # his Vision 6 + SM vs Stealth
     if seen: d.pop('stealth', None)
     L.register({name: d})
     tag = 'at' + json.dumps({k: get(d, k) for k in KNOBS if k in d or k == 'dmg'}, sort_keys=True) + ('s' if seen else '')
-    ambushes = hides or getattr(L, 'UNNOTICED_AMBUSH', False)
-    return L.run((name,), n, bool(ambushes and not seen), tag)
+    return L.run((name,), n, bool(hides and not seen), tag)
+
+def measure_approach(name, d, n, seen, group=None):
+    """The fight he saw coming and the one that ambushes him, mixed by the chance he notices it (approach.py).
+    An animal that doesn't hide charges and catches him on the slope, bad footing for everyone; a hider waits
+    on the firm floor."""
+    import approach, play_model
+    q = approach.notices(d); slope = d.get('stealth') is None
+    play_model.FOOTING_ON = slope
+    e = dict(d)
+    if slope: e['adapted'] = ''                    # Terrain Adaptation covers the sand, not the slope
+    names = group or (name,)
+    tag = 'ap' + json.dumps({k: get(d, k) for k in KNOBS if k in d or k == 'dmg'}, sort_keys=True)
+    out = {}
+    for sur in ((False,) if seen else (False, True)):
+        e['stealth'] = 99 if sur else None
+        L.register({name: e})
+        out[sur] = L.run(names, n, sur, tag + ('b' if sur else 's'))
+    if seen: return out[False]
+    r = {k: round(q * out[False][k] + (1 - q) * out[True][k], 4) for k in out[False]}
+    r['seen'] = out[False]['win']; r['blind'] = out[True]['win']; r['seen_death'] = out[False]['death']
+    return r
 
 # ---------------------------------------------------------------- the tuner
 def fights_for(budget, final): return (3000 if budget >= 12 else final)
@@ -115,7 +137,7 @@ def report_row(name, spec, start, d, r, seen_r):
                         if (k in d or k == 'dmg') and get(start, k) != get(d, k))
     return dict(animal=name, target=spec['budget'], win=r['win'], implied=round(b, 2), budget=nearest(b),
                 ok=nearest(b) == spec['budget'], death=r['death'], surprised=r['surprised'], rounds=round(r['rounds'], 1),
-                seen=(seen_r['win'] if seen_r else None), changes=changes or '—')
+                seen=(seen_r['win'] if seen_r else None), blind=r.get('blind'), changes=changes or '—')
 
 def main():
     ap = argparse.ArgumentParser()
@@ -142,7 +164,8 @@ def main():
                 if a.check or nearest(implied(p)) == spec['budget']: break
                 log(f'  {n}: full check {p:.3f} -> budget {nearest(implied(p))}; tuning on')
                 screen = min(2 * screen, nf)
-            if d.get('stealth') is not None or a.seen_all:
+            if 'seen' in res[0]: res = res + [dict(res[0], win=res[0]['seen'])]
+            elif d.get('stealth') is not None or a.seen_all:
                 res = res + pool.map(measure, [(n, d, a.final, True)])
             row = report_row(n, spec, start, d, res[0], res[1] if len(res) > 1 else None)
             rows.append(row); out[n] = d

@@ -4,7 +4,7 @@ Bowl: the animal lies at the centre, 30 yards from the crest: 19 yards of loose 
 He covers 1 yard a second on the slope.  Looking takes a Ready, which still allows a step (1 yard).
 A non-hider looks each second (Vision +10 plain sight, range, -1 per failed look); once it notices him it gets up
 and goes straight for him.  From then on he rolls each second: Vision 6 +10 + SM + range - Cryptic Coloration
-(1/level moving, 2/level still) - 1 per earlier roll.  A roll that can't be made (under 3) isn't an attempt.
+(1/level moving, 2/level still) - 1 per earlier roll.  A roll that can't be made (under 3) isn't an attempt.  The penalty never resets (GM).
 A hider waits: Stealth (lying still) once, at -5 unless it has a burrow.  Hidden, he rolls a Quick Contest
 (no +10, no Cryptic); not hidden, it's in plain sight and he rolls as above, against a still animal.
 """
@@ -65,3 +65,8 @@ def hider(d, burrow=False, look_from=CREST, reset=False):
             k += 1; miss *= 1 - sum(v for s, v in P3.items() if tn - s > m)
         tot += pr * (1 - miss)
     return tot
+
+def notices(d):
+    """chance he notices this animal before it strikes, by the GM's rulings of 2026-12-27."""
+    if d.get('stealth') is None: return nonhider(d, 0 if d.get('low') else 1)
+    return hider(d, burrow=bool(d.get('burrow')))

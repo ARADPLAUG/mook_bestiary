@@ -1,5 +1,7 @@
 """Generate the Sand Sea Bestiary's Level 1 stat lists and roster table from the roster and report."""
-import json, itertools, os
+import json, itertools, os, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import approach
 H = os.path.dirname(os.path.abspath(__file__))
 R = json.load(open(os.path.join(H, 'level1_roster.json')))
 REP = {r['animal']: r for r in json.load(open(os.path.join(H, 'level1_report.json')))}
@@ -37,17 +39,16 @@ def stat_list(n):
     traits.append(f"Cowardice ({d['cow']})" if d['cow'] else 'no Cowardice')
     tr = ', '.join(traits) if not d.get('shell_bound') else '; '.join(traits)
     beh = f"**Behaviour (IN {d['IN']}):** {BEH[d['IN']]}"
-    if n == 'Addax cow':
-        res = f" From the crest he spots her {crest(d['SM'], d.get('cryptic', 0))} of the time per look."
-    elif d.get('stealth') is not None:
-        who = 'the Cripple' if n == 'Arabian bustard (male)' else 'he'
-        res = f" Walked into, {it if not she else 'she'} surprises him {pct(r['surprised'])} of the time and {who} wins {pct(r['win'])}; seen first, {pct(r['seen'])}."
-        if n == 'Arabian bustard (male)': res = res.replace(' it surprises', ' he surprises')
+    q = pct(approach.notices(d)); him = {'Arabian bustard (male)': 'he', 'Dorcas gazelle buck': 'he'}.get(n, it)
+    obj = {'she': 'her', 'he': 'him', 'it': 'it'}[him]
+    kill = f", and {'the buck' if him == 'he' else him} kills him in {pct(r['death'])} of fights" if r['death'] >= 0.0005 else ''
+    if n == 'Arabian bustard (male)': kill = f", and the cock kills him in {pct(r['death'])} of fights"
+    if d.get('stealth') is not None:
+        res = f" The Cripple notices {obj} before {him} strikes {q} of the time and wins {pct(r['win'])}{kill}; seen first, {pct(r['seen'])}."
     else:
-        kill = f", and {it} kills him in {pct(r['death'])} of fights" if r['death'] >= 0.0005 else ''
-        if n == 'Dorcas gazelle buck': kill = kill.replace(', and it kills', ', and the buck kills')
-        res = (f" Walked into unnoticed, {it} surprises him {pct(r['surprised'])} of the time. The Cripple wins {pct(r['win'])}{kill};"
-               f" seen first, {pct(r['seen'])}. From the crest he spots {'her' if she else 'it'} {crest(d['SM'], d.get('cryptic', 0))} of the time per look.")
+        secs = len(approach.charge(d, approach.CREST, 0 if d.get('low') else 1))
+        res = (f" {him.capitalize()} charges on sight and reaches him in about {secs} seconds; the Cripple sees {obj} coming {q} of the time."
+               f" He wins {pct(r['win'])}{kill}; seen first, {pct(r['seen'])}.")
     speed = '%.2f' % d['speed']
     return '\n'.join([
         f"- **Lifting ST** {d['LST']} · **Striking ST** {d['SST']} · **CO** {d['CO']} · **PR** {d['PR']} · **IN** {d['IN']} · **AR** {d['AR']} · **CH** {d['CH']} · **Athleticism** {d['ATH']} · **Fortitude** {d['FORT']}",
@@ -56,13 +57,14 @@ def stat_list(n):
         f"- **Traits:** {tr}",
         f"- {beh}{res}"])
 def table():
-    rows = ['| Budget | Comes up (per room) | Animal | Hides | He wins | If he saw it first | Spotted from the crest, per look |',
+    rows = ['| Budget | Comes up (per room) | Animal | Hides | He wins | If he saw it first | Sees it coming |',
             '| --- | --- | --- | --- | --- | --- | --- |']
+    rows.append(f"| 1 | {COMES[1]} | None yet | — | — | — | — |")
     T = json.load(open(os.path.join(H, 'level1_targets.json')))['animals']; last = None
     for n in sorted(REP, key=lambda n: T[n]['budget']):
         b = T[n]['budget']; d = R[n]; r = REP[n]; hides = d.get('stealth') is not None
         rows.append(f"| {b if b != 16 else 16} | {COMES[b] if b != last else ''} | {n} | {'yes' if hides else 'no'} | {pct(r['win'])} | "
-                    f"{pct(r['seen'])} | {'under 1%' if hides else crest(d['SM'], d.get('cryptic', 0))} |")
+                    f"{pct(r['seen'])} | {pct(approach.notices(d))} |")
         last = b
     return '\n'.join(rows)
 if __name__ == '__main__':

@@ -23,7 +23,7 @@
   "dodge": 6,
   "vis": 10,
   "SM": -2,
-  "skill": 3,
+  "skill": 1,
   "dmg": [
    1,
    -5,
@@ -60,7 +60,7 @@
   "dodge": 6,
   "vis": 11,
   "SM": -2,
-  "skill": 6,
+  "skill": 3,
   "dmg": [
    1,
    -5,
@@ -97,7 +97,7 @@
   "dodge": 6,
   "vis": 11,
   "SM": -1,
-  "skill": 6,
+  "skill": 5,
   "dmg": [
    1,
    -5,
@@ -134,7 +134,7 @@
   "dodge": 7,
   "vis": 11,
   "SM": -1,
-  "skill": 9,
+  "skill": 8,
   "dmg": [
    1,
    -3,
@@ -171,7 +171,7 @@
   "dodge": 8,
   "vis": 11,
   "SM": 0,
-  "skill": 10,
+  "skill": 11,
   "dmg": [
    1,
    -3,
@@ -208,7 +208,7 @@
   "dodge": 8,
   "vis": 11,
   "SM": 1,
-  "skill": 12,
+  "skill": 13,
   "dmg": [
    1,
    0,
@@ -282,7 +282,7 @@
   "dodge": 8,
   "vis": 12,
   "SM": -3,
-  "skill": 6,
+  "skill": 5,
   "dmg": [
    1,
    -5,
@@ -319,7 +319,7 @@
   "dodge": 8,
   "vis": 13,
   "SM": -1,
-  "skill": 11,
+  "skill": 10,
   "dmg": [
    1,
    -4,
@@ -356,7 +356,7 @@
   "dodge": 8,
   "vis": 13,
   "SM": -1,
-  "skill": 15,
+  "skill": 13,
   "dmg": [
    1,
    -3,
@@ -500,7 +500,7 @@
   "FP": 9,
   "speed": 5.0,
   "move": 3,
-  "dodge": 7,
+  "dodge": 6,
   "vis": 9,
   "SM": -2,
   "skill": 6,
@@ -513,7 +513,9 @@
   "ST": 4,
   "HT": 11,
   "body": "vermiform",
-  "cryptic": 1
+  "cryptic": 1,
+  "burrow": 1,
+  "low": 1
  },
  "Egyptian spiny-tailed lizard": {
   "CR": false,
@@ -538,7 +540,7 @@
   "dodge": 7,
   "vis": 11,
   "SM": -3,
-  "skill": 5,
+  "skill": 3,
   "dmg": [
    1,
    -4,
@@ -549,6 +551,7 @@
   "HT": 11,
   "body": "quadruped",
   "tail": true,
-  "cryptic": 1
+  "cryptic": 1,
+  "low": 1
  }
 }

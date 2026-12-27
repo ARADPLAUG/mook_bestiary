@@ -44,7 +44,7 @@ def register(d=L1):
             o['notice'] = PC_VISION + 10 + o['SM'] - 2 * o.get('cryptic', 0); P.R[n] = o; F.R[n] = o
 register()
 P.FOOTING_ON = False   # Level 1 has no bad footing (GM, 2026-11-25)
-UNNOTICED_AMBUSH = True   # non-hiders ambush when he fails to notice them (GM, 2026-12-27)
+APPROACH = True   # approach.py: who notices whom on the way in; chargers fight on the slope (GM, 2026-12-27)
 
 def run(names, n=800, blind=None, tag=''):
     """blind=False forces head-on (he looked and saw it); True/None lets surprisers ambush."""
