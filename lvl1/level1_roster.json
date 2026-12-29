@@ -74,7 +74,7 @@
   "body": "quadruped",
   "tail": true,
   "cryptic": 1,
-  "plan": "neck_eager"
+  "plan": "torso_eager"
  },
  "Addax calf (newborn)": {
   "PR": 6,
@@ -454,7 +454,7 @@
   "body": "avian",
   "tail": true,
   "cryptic": 1,
-  "plan": "strike"
+  "plan": "neck_down"
  },
  "Arabian bustard (male)": {
   "PR": 7,
@@ -492,7 +492,7 @@
   "body": "avian",
   "tail": true,
   "cryptic": 1,
-  "plan": "opening"
+  "plan": "neck_down"
  },
  "Cape hare": {
   "PR": 7,
@@ -529,7 +529,7 @@
   "HT": 9,
   "body": "quadruped",
   "cryptic": 1,
-  "plan": "torso_down"
+  "plan": "neck_down"
  },
  "Diadem snake": {
   "PR": 7,

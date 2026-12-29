@@ -3,12 +3,13 @@ no flat -4 DX, no takedown/pin/Quick Contest to break free.
 
   Control Points (TG5): a grappling attack that hits rolls thrust for Trained ST as CP (0 still grips).
     The CP kept can't exceed Trained ST (TG6).  The Cripple has no grappling skill, so no training bonus.
-  Active control (TG5, 9): -1 ST and DX per ST/5 CP on the target (rounded normally), on the held part; half
+  Active control (TG5, 9), on the held part: -1 ST per full 2 CP; -1 DX per ST/5 CP (rounded normally), or for
+    ST 5 or less -5/ST DX per CP (rounded normally, so ST 1: -5, ST 2-3: -2, ST 4-5: -1 per CP).  Half
     the CP elsewhere (referred control); torso + head together for whole-body actions and Dodge, which
     loses a quarter of the DX penalty (rounded up) (TG6, 22).  It lowers the target's skill, ST and damage.
   Size (TG9): each point of SM gives the larger fighter +1 DX (already in sizemelee) and +15% Trained ST.
   Bare skin (TG7): the Cripple is naked, so 1 comes off every CP roll, his and the animal's; a total under 0
-    comes off the grip.
+    comes off the grip.  Not against an animal with a significant pelt (PELT).
   Break Free (TG35) is an attack on the grip at DX; the holder may dodge; CP rolled come off the grip, and
     below 0 it's gone.
   Finishing (TG34, 36): spend CP to cap the injury, then a Quick Contest of ST against the higher of its ST
@@ -22,7 +23,7 @@ against that animal; autotune tries them all.
     standing to lying and +1 because he drops to his knees with it to keep the hold.  CP can be spent on it.
     Kneeling he's at -2 to grapple and defend, and can only punch or squeeze.
   All-Out (TG20-21): an animal that attacks All-Out has no active defence and no ST or DX roll in a Contest;
-    it keeps its HT roll, and ST-4 where its ST stands for its mass (Force Posture Change).  Committed: -2.
+    it keeps its HT roll, ST to resist injury, and ST-4 where its ST stands for its mass (Force Posture Change).  Committed: -2.
   Shell-Bound: once held, a tortoise he can lift is turned over by the GM's four-second lift (shell.py).
 Not modelled: Change Position (getting behind it), Wrench Limb and Neck Snap (ST-4: hopeless at ST 6), Grab and
 Smash, reversals by animals (no hands), animals that grapple, the optional Weight and Grappling table (except
@@ -32,11 +33,14 @@ a hand to punch.
 import math, random
 import gurps_sim2 as G, gurps_sim3 as S, gurps_grap as GG, roster_final as F
 from gurps_sim3 import C3, p_success, crit_fail, crit_success, succ, r3d6
-import fp_rule, sizemelee, finish
+import fp_rule, sizemelee, finish, footing
 from finish import _margin_dist
 
 ENABLED = True
-CR = 1                                    # Control Resistance on both sides: he's naked (TG7; sweaty would be 2)
+BARE_SKIN = 1                             # Control Resistance on both sides: he's naked (TG7; sweaty would be 2)
+PELT = {'Cape hare', 'Arabian bustard (hen)', 'Arabian bustard (male)'}   # thick fur or feathers: something to hold,
+def cr(c, T):                             # so it doesn't count (GM, 2026-12-30); short hair and scales do count
+    return 0 if any(getattr(x.t, 'name', '') in PELT or F.R.get(x.t.name, {}).get('pelt') for x in (c, T)) else BARE_SKIN
 PLANS = ('strike', 'opening', 'torso', 'torso_eager', 'torso_down', 'neck', 'neck_eager', 'neck_down')
 SPEND = 0.2                               # what a CP kept is worth to him, in HP of injury, when he chooses how many to spend
 PLAN = {}                                 # PLAN['*'] overrides the roster's "plan" (his best against that animal)
@@ -54,31 +58,36 @@ rn = lambda x: math.floor(x + 0.5)
 def sm_diff(a, b): return getattr(a, 'SM', 0) - getattr(b, 'SM', 0)
 def tr_st(c, other):
     """current Trained ST: Lifting ST, less active control on it, +15% per SM he's larger."""
-    st = GG.LST(c.t) - (pen(c, 'body') if held(c) else 0)
+    st = GG.LST(c.t) - (st_pen(c, 'body') if held(c) else 0)
     return max(0, rn(st * (1 + 0.15 * max(0, sm_diff(c.t, other.t)))))
 def held(s): return bool(GG.grapplers(s)) and getattr(s, 'cp', None) is not None
-def pen(s, part):
-    """ST and DX penalty of active control for an action with this part of the body."""
+def dx_loss(eff, st):
+    if st <= 5: return eff * math.ceil(5 / max(1, st) - 0.5)
+    return eff // rn(st / 5)
+def pen(s, part): return dx_loss(eff_cp(s, part), GG.LST(s.t))          # DX penalty of active control
+def st_pen(s, part): return eff_cp(s, part) // 2                         # and the ST penalty
+def eff_cp(s, part):
+    """the CP that count for an action with this part of the body."""
     cp = s.cp; loc = s.cp_loc
     if part == 'whole': eff = cp + cp // 2             # torso + head: the held one and half on the other
     elif part == 'body': eff = cp if loc == 'torso' else cp // 2
     elif part == 'head': eff = cp if loc == 'neck' else cp // 2
     else: eff = cp // 2
-    return rn(eff * 5 / max(1, GG.LST(s.t)))
+    return eff
 def strike_part(t): return VIA.get(t.name, 'head')
 def thr(st):
     return G.thrust(max(1, st)) if st >= 1 else None
-def roll_cp(st, add=0):
+def roll_cp(st, add=0, cr=0):
     d = thr(st)
-    return 0 if d is None else max(0, G.roll_dice(d[0], d[1] + add)) - CR
-def e_cp(st, add=0):
-    d = thr(st)
-    if d is None: return 0.0
-    return sum(p * (max(0, s + d[1] + add) - CR) for s, p in G.dice_dist(d[0]).items())
-def p_over(st, cp, add=0):
+    return 0 if d is None else max(0, G.roll_dice(d[0], d[1] + add)) - cr
+def e_cp(st, add=0, cr=0):
     d = thr(st)
     if d is None: return 0.0
-    return sum(p for s, p in G.dice_dist(d[0]).items() if max(0, s + d[1] + add) - CR > cp)
+    return sum(p * (max(0, s + d[1] + add) - cr) for s, p in G.dice_dist(d[0]).items())
+def p_over(st, cp, add=0, cr=0):
+    d = thr(st)
+    if d is None: return 0.0
+    return sum(p for s, p in G.dice_dist(d[0]).items() if max(0, s + d[1] + add) - cr > cp)
 
 def drop(T):
     GG.release(T); T.cp = None; T.suff = False
@@ -123,7 +132,7 @@ def best_grapple(c, T, loc_pen=0):
             if sk < 3: continue
             k, d = T.defense_value(c, telegraphic=tel)
             pl = p_success(sk) * (1 - (p_success(d) if k is not None and d >= 3 else 0))
-            v = w * pl * (1 + e_cp(st, add + 2))
+            v = w * pl * (1 + e_cp(st, add + 2, cr(c, T)))
             if best is None or v > best[0]: best = (v, m, tel, sk, add, prof)
     return best
 
@@ -134,7 +143,7 @@ def grapple(c, T, m, loc, new):
     if not succ(roll, sk): return
     if not crit_success(roll, sk - (4 if tel else 0)) and defend(T, c, tel): return
     if fp_rule.fp_left_ok(c): c.fp -= 1; add += 2             # Mighty Blows: All-Out (Strong)
-    st = tr_st(c, T); cp = roll_cp(st, add)
+    st = tr_st(c, T); cp = roll_cp(st, add, cr(c, T))
     if new:
         if cp < 0: return
         T.grappled_by.add(c); c.grappling = T; T.cp = 0; T.cp_loc = loc; T.suff = False; T.lift = 0; CT['grab'] += 1
@@ -153,14 +162,13 @@ def squeeze_opts(c, T):
     if T.cp_loc == 'neck': return [('choke', st)]
     return [('hug', st + hug_pen(c, T))] if d >= 1 else []
 def its_number(T):
-    """what it resists a choke or bear hug with: ST or HT (HT only after an All-Out Attack)."""
-    if T.maneuver == 'aoa': return S.FORT(T.t)
-    return max(GG.LST(T.t) - pen(T, 'whole') - (2 if T.maneuver == 'committed' else 0), S.FORT(T.t))
+    """what it resists a choke or bear hug with: ST or HT, even after an All-Out Attack (it's resisting injury, TG20)."""
+    return max(GG.LST(T.t) - st_pen(T, 'whole') - (2 if T.maneuver == 'committed' else 0), S.FORT(T.t))
 def down_numbers(c, T):
-    d = sm_diff(c.t, T.t); p = pen(T, 'whole')
-    a = max(tr_st(c, T), c.t.CO + c.attack_skill_mod() + max(0, d)) + 2 - 3
-    if T.maneuver == 'aoa': b = GG.LST(T.t) - p - 4
-    else: b = max(tr_st(T, c) if not held(T) else rn((GG.LST(T.t) - p) * (1 + .15 * max(0, -d))),
+    d = sm_diff(c.t, T.t); p = pen(T, 'whole'); q = st_pen(T, 'whole')
+    a = max(tr_st(c, T), c.t.CO + c.attack_skill_mod() + (footing.ATK if footing.bad(c) else 0) + max(0, d)) + 2 - 3   # GM: footing doesn't count
+    if T.maneuver == 'aoa': b = GG.LST(T.t) - q - 4
+    else: b = max(tr_st(T, c) if not held(T) else rn((GG.LST(T.t) - q) * (1 + .15 * max(0, -d))),
                   T.t.CO + max(0, -d) - p) - (2 if T.maneuver == 'committed' else 0)
     return a, b
 _SQ = {}
@@ -229,7 +237,7 @@ def animal_turn(c, holder):
     aoa = 4 if c.t.IN >= 2 else 0; prof = 'aoa' if aoa else 'attack'
     bk = break_skill(c, holder) + aoa; st = max(0, tr_st(c, holder))
     k, d = holder.defense_value(c)
-    p = (p_success(bk) if bk >= 3 else 0) * (1 - (p_success(d) if k is not None and d >= 3 else 0)) * p_over(st, c.cp)
+    p = (p_success(bk) if bk >= 3 else 0) * (1 - (p_success(d) if k is not None and d >= 3 else 0)) * p_over(st, c.cp, 0, cr(c, holder))
     can_hit = c.base_skill(holder) + aoa >= 3
     if bk >= 3 and st >= 1 and (c.wants_flee or p >= 0.3 or not can_hit): return ('tg_break', holder, bk), prof
     if can_hit and not c.wants_flee: return ('tg_bite', holder, aoa), prof
@@ -288,13 +296,13 @@ def act(c, tgt, o):
         if not succ(roll, sk): return
         crit = crit_success(roll, sk)
         if not crit and defend(T, c, False): return
-        c.cp -= max(0, roll_cp(tr_st(c, T))) * (2 if crit else 1)
+        c.cp -= max(0, roll_cp(tr_st(c, T), 0, cr(c, T))) * (2 if crit else 1)
         if c.cp < 0:
             CT['broke'] += 1; drop(c)
             if c.wants_flee: c.out = True; c.fled = True
         return
     if k == 'tg_bite':
-        less = pen(c, strike_part(c.t)) // 2; c.dmg_mod += less            # lower ST, weaker blows
+        less = st_pen(c, strike_part(c.t)) // 2; c.dmg_mod += less            # lower ST, weaker blows
         try: S.execute_strike(c, T, o[2])
         finally: c.dmg_mod -= less
         return
