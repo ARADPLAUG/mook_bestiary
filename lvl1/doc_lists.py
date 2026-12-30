@@ -19,7 +19,7 @@ COMES = {1: '6.5%', 2: '18.5%', 3: '12%', 4: '12.5%', 5: '12.5%', 6: '12%', 7: '
 p3 = {}
 for a in itertools.product(range(1, 7), repeat=3): p3[sum(a)] = p3.get(sum(a), 0) + 1 / 216
 def le(k): return sum(v for s, v in p3.items() if s <= k)
-def pct(x): x *= 100; return ('%.0f%%' % x) if x >= 10 else ('%.1f%%' % x)
+def pct(x): x *= 100; return 'over 99%' if x >= 99.5 else ('%.0f%%' % x) if x >= 10 else ('%.1f%%' % x)
 def crest(sm, cryptic=0):   # Vision 6 +10 -8, its SM, Cryptic Coloration while still; no roll below 3
     k = 8 + sm - 2 * cryptic
     return 'never' if k < 3 else ('under 1%' if le(k) < 0.01 else '%d%%' % round(100 * le(k)))

@@ -11,6 +11,7 @@ def go(k):
         return k, r
     R = json.load(open(os.path.join(ROOT, 'lvl1/level1_roster.json')))
     c = dict(R['Addax calf (newborn)'], adapted=''); A.L.register({'Addax calf (newborn)': c})   # on the slope
+    import techgrap; techgrap.PLAN = {'*': 'strike'}          # against several he strikes: holding one leaves him open to the rest
     r = A.measure_approach('Addax cow', R['Addax cow'], 3000, False, ('Addax cow',) + ('Addax calf (newborn)',) * k)
     return k, r
 if __name__ == '__main__':
